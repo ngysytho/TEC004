@@ -1,0 +1,50 @@
+[
+    {
+        "prop_id": 201,
+        "address": "Ocean Park, Gia Lam",
+        "price_bil_vnd": 3.1,
+        "sqm": 55,
+        "floor_level": 15,
+        "type": "Apartment"
+    },
+    {
+        "prop_id": 202,
+        "address": "Masteri West Heights",
+        "price_bil_vnd": 4.2,
+        "sqm": 70,
+        "floor_level": 22,
+        "type": "Apartment"
+    },
+    {
+        "prop_id": 301,
+        "address": "Vinhomes Riverside",
+        "price_bil_vnd": 35.0,
+        "sqm": 300,
+        "has_pool": true,
+        "type": "Villa"
+    },
+    {
+        "prop_id": 302,
+        "address": "Ecopark Grand",
+        "price_bil_vnd": 28.0,
+        "sqm": 260,
+        "has_pool": false,
+        "type": "Villa"
+    },
+    {
+        "prop_id": 401,
+        "address": "Keangnam Landmark 72",
+        "price_bil_vnd": 15.5,
+        "sqm": 250,
+        "has_private_elevator": true,
+        "type": "Penthouse"
+    },
+    {
+        "prop_id": 402,
+        "address": "The Matrix One",
+        "price_bil_vnd": 12.8,
+        "sqm": 180,
+        "has_private_elevator": false,
+        "type": "Penthouse"
+    }
+]

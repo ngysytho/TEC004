@@ -1,0 +1,162 @@
+[
+    {
+        "prop_id": 5001,
+        "address": "Đường Lĩnh Nam , Phường Vĩnh Hưng , Hà Nội Đường Lĩnh Nam, Phường Vĩnh Hưng, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 6.8,
+        "sqm": 28,
+        "title": "Phố Lĩnh Nam- Quận HM, 6,8TỶ ,6 Tầng Ở Ngay, Ngõ Rộng 3m, Nói Ko Với Nhà Kém Chất Lượng",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5002,
+        "address": "Đường Minh Khai , Phường Vĩnh Tuy , Hà Nội Đường Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.7,
+        "sqm": 31,
+        "title": "Nhà Đẹp Phố Minh Khai - HBT , Nhà Mới 6 Tầng 1 Tum Thang Máy, Cực Gần Phố",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5003,
+        "address": "Phố Võ Thị Sáu , Phường Bạch Mai , Hà Nội Phố Võ Thị Sáu, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 45,
+        "title": "Võ Thị Sáu - HBT, chỉ 11,5tỷ/50m2 ,10m ra ôtô , 40m ra phố, 6ngủ, giá tốt nhất thị trường",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5004,
+        "address": "Phố Giang Văn Minh , Phường Ba Đình , Hà Nội Phố Giang Văn Minh, Phường Điện Biên, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 346.0,
+        "sqm": 300,
+        "title": "Bán nhà mặt phố Giang Văn Minh 300m2, 11 tầng giá: 346 tỷ. Ba Đình",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5005,
+        "address": "Đường Lê Trọng Tấn , Phường Dương Nội , Hà Nội Đường Lê Trọng Tấn, Phường La Khê, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 31.0,
+        "sqm": 80,
+        "title": "Bán nhà mặt phố Lê Trọng Tấn, Hà Đông, 80m2, MT 6m, 3 mặt thoáng, 31 tỷ",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5006,
+        "address": "Đường Phú Cát , Xã Phú Cát , Hà Nội Đường Phú Cát, Xã Phú Cát, Huyện Quốc Oai, Hà Nội (cũ)",
+        "price_bil_vnd": 3.1,
+        "sqm": 100,
+        "title": "🔥 BÁN ĐẤT PHÚ CÁT, HÒA LẠC, 100M2 FULL THỔ CƯ, MẶT TIỀN 10M, GIÁ 3.1 TỶ.",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5007,
+        "address": "Đường Quốc lộ 32 , Xã Hoài Đức , Hà Nội Đường Quốc lộ 32, Thị trấn Trạm Trôi, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 25.5,
+        "sqm": 144,
+        "title": "Bán gấp biệt thự KĐT LiDeCo Trạm Trôi, QL32, 145m, 5 tầng, full nội thất 25.5 tỷ",
+        "property_type": "Villa"
+    },
+    {
+        "prop_id": 5008,
+        "address": "Đường Trần Kim Xuyến , Phường Cầu Giấy , Hà Nội Đường Trần Kim Xuyến, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 13.49,
+        "sqm": 35,
+        "title": "Chủ ngộp bank - Bán Gấp Nhà Phân Lô Trần Kim Xuyến - 20m ra phố - 35m 7 Tầng Thang Máy",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5009,
+        "address": "Phố Trung Kính , Phường Cầu Giấy , Hà Nội Phố Trung Kính, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 31.0,
+        "sqm": 80,
+        "title": "Chính chủ bán nhà LK VIP Cầu Giấy - ô tô tránh vỉa hè - Trung Kính Đôi - 80m 5 tầng",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5010,
+        "address": "Đường Nguyễn Duy Trinh , Phường Hoàng Liệt , Hà Nội Đường Nguyễn Duy Trinh, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 0.256,
+        "sqm": 254,
+        "title": "Biệt thự Linh Đàm, mặt đường đôi, ngộp bank giá chỉ 256tr/m2",
+        "property_type": "Villa"
+    },
+    {
+        "prop_id": 5011,
+        "address": "Đường Quốc lộ 21 , Xã Hạ Bằng , Hà Nội Đường Quốc lộ 21, Xã Hạ Bằng, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.95,
+        "sqm": 100,
+        "title": "BÁN ĐẤT, HOÀ  LẠC , THẠCH HOÀ – PHÚ CÁT –100M, MT 6M, 2, 95 TỶ ,  HOÀ LẠC",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5012,
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Tân Xã, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.03,
+        "sqm": 100,
+        "title": "LÔ ĐẤT ĐỒNG TRẠNG – CỔ ĐÔNG | 100M² FULL THỔ CƯ – MẶT TIỀN 6M – GIÁ NHỈNH 3 TỶ",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5013,
+        "address": "Đường Quốc lộ 21 , Xã Yên Bài , Hà Nội Đường Quốc lộ 21, Xã Thạch Hòa, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.579,
+        "sqm": 100,
+        "title": "BÁN ĐẤT HOÀ LẠC,  THẠCH HOÀ – PHÚ CÁT –100M, MT 6,2M, 2 Tỷ 579Tr,  HOÀ LẠC",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5014,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 420.0,
+        "sqm": 758,
+        "title": "Bán tòa nhà 10 tầng, phố Lạc Long Quân Tây Hồ 758m2, mặt tiền 20m, Wiu Hồ Tây",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5015,
+        "address": "Đường La Thành , Phường Đống Đa , Hà Nội Đường La Thành, Phường Đống Đa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 140.0,
+        "sqm": 400,
+        "title": "BÁN LÔ ĐẤT HIẾM TẠI THÀNH CÔNG – BA ĐÌNH",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5016,
+        "address": "Đường Khương Trung , Phường Khương Đình , Hà Nội Đường Khương Trung, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 7.5,
+        "sqm": 90,
+        "title": "NGÃ TƯ SỞ - 90m² 3PN 2WC - CHUNG CƯ BỘ CÔNG AN - CHÍNH CHỦ",
+        "property_type": "Apartment"
+    },
+    {
+        "prop_id": 5017,
+        "address": "Đường Nghĩa Lộ , Phường Yên Nghĩa , Hà Nội Đường Nghĩa Lộ, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 6.6,
+        "sqm": 31,
+        "title": "bán nhà 4 tầng tổ 5 phường yên nghĩa, tp. hà nội",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5018,
+        "address": "Đường Sài Đồng , Phường Phúc Lợi , Hà Nội Đường Sài Đồng, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.486,
+        "sqm": 55,
+        "title": "Siêu Phẩm SÀI ĐỒNG DÂN XÂY LÔ GÓC",
+        "property_type": "House"
+    },
+    {
+        "prop_id": 5019,
+        "address": "Phố Hoàng Cầu , Phường Ô Chợ Dừa , Hà Nội Phố Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 20.5,
+        "sqm": 42,
+        "title": "Bán Đất Mặt Đường Hoàng Cầu - Voi Phục, 41.6m x mặt tiền 6.5m, 20.5 tỷ",
+        "property_type": "Land"
+    },
+    {
+        "prop_id": 5020,
+        "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Thượng Thanh, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 20.6,
+        "sqm": 90,
+        "title": "Phân lô, vỉa hè Thanh Am, Long Biên, 90m*5T. BÁN NHANH!",
+        "property_type": "House"
+    }
+]
