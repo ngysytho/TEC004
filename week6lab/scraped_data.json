@@ -1,43 +1,48 @@
 [
     {
         "prop_id": 5001,
-        "address": "Đường Lĩnh Nam , Phường Vĩnh Hưng , Hà Nội Đường Lĩnh Nam, Phường Vĩnh Hưng, Quận Hoàng Mai, Hà Nội (cũ)",
-        "price_bil_vnd": 6.8,
-        "sqm": 28,
-        "title": "Phố Lĩnh Nam- Quận HM, 6,8TỶ ,6 Tầng Ở Ngay, Ngõ Rộng 3m, Nói Ko Với Nhà Kém Chất Lượng",
-        "property_type": "House"
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Tân Xã, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.03,
+        "sqm": 100,
+        "title": "LÔ ĐẤT ĐỒNG TRẠNG – CỔ ĐÔNG | 100M² FULL THỔ CƯ – MẶT TIỀN 6M – GIÁ NHỈNH 3 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/lo-dat-dong-trang-co-dong-100m-full-tho-cu-mat-tien-6m-gia-nhinh-3-ty-18583336.html"
     },
     {
         "prop_id": 5002,
-        "address": "Đường Minh Khai , Phường Vĩnh Tuy , Hà Nội Đường Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
-        "price_bil_vnd": 9.7,
-        "sqm": 31,
-        "title": "Nhà Đẹp Phố Minh Khai - HBT , Nhà Mới 6 Tầng 1 Tum Thang Máy, Cực Gần Phố",
-        "property_type": "House"
+        "address": "Đường Quốc lộ 21 , Xã Yên Bài , Hà Nội Đường Quốc lộ 21, Xã Thạch Hòa, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.579,
+        "sqm": 100,
+        "title": "BÁN ĐẤT HOÀ LẠC, THẠCH HOÀ – PHÚ CÁT –100M, MT 6,2M, 2 Tỷ 579Tr, HOÀ LẠC",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-hoa-lac-thach-hoa-phu-cat-100m-mt-6-2m-2-ty-579tr-hoa-lac-18618682.html"
     },
     {
         "prop_id": 5003,
-        "address": "Phố Võ Thị Sáu , Phường Bạch Mai , Hà Nội Phố Võ Thị Sáu, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội (cũ)",
-        "price_bil_vnd": 11.5,
-        "sqm": 45,
-        "title": "Võ Thị Sáu - HBT, chỉ 11,5tỷ/50m2 ,10m ra ôtô , 40m ra phố, 6ngủ, giá tốt nhất thị trường",
-        "property_type": "House"
+        "address": "Quốc lộ 21A , Xã Yên Bài , Hà Nội Quốc lộ 21A, Xã Thạch Hòa, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.55,
+        "sqm": 100,
+        "title": "ĐẤT F0 HÒA LẠC, FULL THỔ CƯ KHU ĐỒNG TRẠNG, 100M2, GIÁ 3,55 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-f0-hoa-lac-full-tho-cu-khu-metro-100m2-gia-3-55-ty-18574038.html"
     },
     {
         "prop_id": 5004,
-        "address": "Phố Giang Văn Minh , Phường Ba Đình , Hà Nội Phố Giang Văn Minh, Phường Điện Biên, Quận Ba Đình, Hà Nội (cũ)",
-        "price_bil_vnd": 346.0,
-        "sqm": 300,
-        "title": "Bán nhà mặt phố Giang Văn Minh 300m2, 11 tầng giá: 346 tỷ. Ba Đình",
-        "property_type": "House"
-    },
-    {
-        "prop_id": 5005,
         "address": "Đường Lê Trọng Tấn , Phường Dương Nội , Hà Nội Đường Lê Trọng Tấn, Phường La Khê, Quận Hà Đông, Hà Nội (cũ)",
         "price_bil_vnd": 31.0,
         "sqm": 80,
-        "title": "Bán nhà mặt phố Lê Trọng Tấn, Hà Đông, 80m2, MT 6m, 3 mặt thoáng, 31 tỷ",
-        "property_type": "House"
+        "title": "BÁN NHÀ MP LÊ TRỌNG TẤN, HÀ ĐÔNG, 80m2, MT 6m, 3 MẶT THOÁNG, CHỈ 31 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-mat-pho-le-trong-tan-80m2-mt-6m-3-mat-thoang-31-ty-15792665.html"
+    },
+    {
+        "prop_id": 5005,
+        "address": "Đường Quốc lộ 32 , Xã Hoài Đức , Hà Nội Đường Quốc lộ 32, Thị trấn Trạm Trôi, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 25.5,
+        "sqm": 144,
+        "title": "BIỆT THỰ SONG LẬP KĐT LIDECO TRẠM TRÔI, QL32, 145M2, 5 TẦNG, FULL NỘI THẤT, CHỈ 25.5 tỷ",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-gap-biet-thu-song-lap-kdt-lideco-tram-troi-144m2-5-tang-26-ty-16941825.html"
     },
     {
         "prop_id": 5006,
@@ -45,118 +50,3067 @@
         "price_bil_vnd": 3.1,
         "sqm": 100,
         "title": "🔥 BÁN ĐẤT PHÚ CÁT, HÒA LẠC, 100M2 FULL THỔ CƯ, MẶT TIỀN 10M, GIÁ 3.1 TỶ.",
-        "property_type": "Land"
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/-ban-dat-phu-cat-hoa-lac-100m2-full-tho-cu-mat-tien-10m-gia-3-1-ty--18446394.html"
     },
     {
         "prop_id": 5007,
-        "address": "Đường Quốc lộ 32 , Xã Hoài Đức , Hà Nội Đường Quốc lộ 32, Thị trấn Trạm Trôi, Huyện Hoài Đức, Hà Nội (cũ)",
-        "price_bil_vnd": 25.5,
-        "sqm": 144,
-        "title": "Bán gấp biệt thự KĐT LiDeCo Trạm Trôi, QL32, 145m, 5 tầng, full nội thất 25.5 tỷ",
-        "property_type": "Villa"
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Hòa Lạc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.9,
+        "sqm": 100,
+        "title": "ĐẤT NỀN HÒA LẠC, CỔ ĐÔNG 100M2, FULL THỔ CƯ, ÔTÔ TRÁNH, chỉ 2.9 tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-nen-hoa-lac-gia-re-100m2-full-tho-cu-chi-2-1-ty-18493267.html"
     },
     {
         "prop_id": 5008,
-        "address": "Đường Trần Kim Xuyến , Phường Cầu Giấy , Hà Nội Đường Trần Kim Xuyến, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
-        "price_bil_vnd": 13.49,
-        "sqm": 35,
-        "title": "Chủ ngộp bank - Bán Gấp Nhà Phân Lô Trần Kim Xuyến - 20m ra phố - 35m 7 Tầng Thang Máy",
-        "property_type": "House"
+        "address": "Đường Quốc lộ 21 , Xã Hạ Bằng , Hà Nội Đường Quốc lộ 21, Xã Hạ Bằng, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.05,
+        "sqm": 100,
+        "title": "ĐẤT NỀN HÒA LẠC 100M2, FULL THỔ CƯ, NHỈNH 3 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-nen-hoa-lac-100m2-full-tho-cu-nhinh-3-ty-18588294.html"
     },
     {
         "prop_id": 5009,
-        "address": "Phố Trung Kính , Phường Cầu Giấy , Hà Nội Phố Trung Kính, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
-        "price_bil_vnd": 31.0,
-        "sqm": 80,
-        "title": "Chính chủ bán nhà LK VIP Cầu Giấy - ô tô tránh vỉa hè - Trung Kính Đôi - 80m 5 tầng",
-        "property_type": "House"
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Hòa Lạc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.15,
+        "sqm": 100,
+        "title": "TIỀM NĂNG ĐẤT NỀN HÒA LẠC, CỔ ĐÔNG, ĐỒNG MÔ, QL21",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/tiem-nang-dat-nen-hoa-lac-dong-mo-son-dong-ql21-18614647.html"
     },
     {
         "prop_id": 5010,
-        "address": "Đường Nguyễn Duy Trinh , Phường Hoàng Liệt , Hà Nội Đường Nguyễn Duy Trinh, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
-        "price_bil_vnd": 0.256,
-        "sqm": 254,
-        "title": "Biệt thự Linh Đàm, mặt đường đôi, ngộp bank giá chỉ 256tr/m2",
-        "property_type": "Villa"
-    },
-    {
-        "prop_id": 5011,
-        "address": "Đường Quốc lộ 21 , Xã Hạ Bằng , Hà Nội Đường Quốc lộ 21, Xã Hạ Bằng, Huyện Thạch Thất, Hà Nội (cũ)",
-        "price_bil_vnd": 2.95,
-        "sqm": 100,
-        "title": "BÁN ĐẤT, HOÀ  LẠC , THẠCH HOÀ – PHÚ CÁT –100M, MT 6M, 2, 95 TỶ ,  HOÀ LẠC",
-        "property_type": "Land"
-    },
-    {
-        "prop_id": 5012,
-        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Tân Xã, Huyện Thạch Thất, Hà Nội (cũ)",
-        "price_bil_vnd": 3.03,
-        "sqm": 100,
-        "title": "LÔ ĐẤT ĐỒNG TRẠNG – CỔ ĐÔNG | 100M² FULL THỔ CƯ – MẶT TIỀN 6M – GIÁ NHỈNH 3 TỶ",
-        "property_type": "Land"
-    },
-    {
-        "prop_id": 5013,
-        "address": "Đường Quốc lộ 21 , Xã Yên Bài , Hà Nội Đường Quốc lộ 21, Xã Thạch Hòa, Huyện Thạch Thất, Hà Nội (cũ)",
-        "price_bil_vnd": 2.579,
-        "sqm": 100,
-        "title": "BÁN ĐẤT HOÀ LẠC,  THẠCH HOÀ – PHÚ CÁT –100M, MT 6,2M, 2 Tỷ 579Tr,  HOÀ LẠC",
-        "property_type": "Land"
-    },
-    {
-        "prop_id": 5014,
-        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
-        "price_bil_vnd": 420.0,
-        "sqm": 758,
-        "title": "Bán tòa nhà 10 tầng, phố Lạc Long Quân Tây Hồ 758m2, mặt tiền 20m, Wiu Hồ Tây",
-        "property_type": "House"
-    },
-    {
-        "prop_id": 5015,
         "address": "Đường La Thành , Phường Đống Đa , Hà Nội Đường La Thành, Phường Đống Đa, Quận Đống Đa, Hà Nội (cũ)",
         "price_bil_vnd": 140.0,
         "sqm": 400,
         "title": "BÁN LÔ ĐẤT HIẾM TẠI THÀNH CÔNG – BA ĐÌNH",
-        "property_type": "Land"
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-lo-dat-hiem-tai-thanh-cong-ba-dinh-18613575.html"
     },
     {
-        "prop_id": 5016,
-        "address": "Đường Khương Trung , Phường Khương Đình , Hà Nội Đường Khương Trung, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
-        "price_bil_vnd": 7.5,
-        "sqm": 90,
-        "title": "NGÃ TƯ SỞ - 90m² 3PN 2WC - CHUNG CƯ BỘ CÔNG AN - CHÍNH CHỦ",
-        "property_type": "Apartment"
+        "prop_id": 5011,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 420.0,
+        "sqm": 758,
+        "title": "Bán tòa nhà 10 tầng, phố Lạc Long Quân Tây Hồ 758m2, mặt tiền 20m, Wiu Hồ Tây",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-pho-lac-long-quan-tay-ho-758m2-mat-tien-20m-wiu-ho-tay-18395437.html"
     },
     {
-        "prop_id": 5017,
-        "address": "Đường Nghĩa Lộ , Phường Yên Nghĩa , Hà Nội Đường Nghĩa Lộ, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội (cũ)",
-        "price_bil_vnd": 6.6,
-        "sqm": 31,
-        "title": "bán nhà 4 tầng tổ 5 phường yên nghĩa, tp. hà nội",
-        "property_type": "House"
+        "prop_id": 5012,
+        "address": "Đường Quốc lộ 32 , Xã Hoài Đức , Hà Nội Đường Quốc lộ 32, Xã Kim Chung, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 8.86,
+        "sqm": 55,
+        "title": "CHỦ THỞ OXY - CẦN TRẢ BANK - GIÁ SẬP SÀN NHỈNH 8 TỶ NHÀ GẦN NHỔN - 55M 7 TẦNG THANG MÁY",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chu-tho-oxy-can-tra-bank-gia-sap-san-nhinh-8-ty-nha-gan-nhon-55m-7-tang-thang-may-18550059.html"
     },
     {
-        "prop_id": 5018,
+        "prop_id": 5013,
         "address": "Đường Sài Đồng , Phường Phúc Lợi , Hà Nội Đường Sài Đồng, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
         "price_bil_vnd": 11.486,
         "sqm": 55,
         "title": "Siêu Phẩm SÀI ĐỒNG DÂN XÂY LÔ GÓC",
-        "property_type": "House"
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-sai-dong-dan-xay-lo-goc-18598624.html"
+    },
+    {
+        "prop_id": 5014,
+        "address": "Đường Bùi Xương Trạch , Phường Khương Đình , Hà Nội Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 4.2,
+        "sqm": 37,
+        "title": "CHÍNH CHỦ BÁN NHÀ BÙI XƯƠNG TRẠCH, P. KHƯƠNG ĐÌNH, Q. THANH XUÂN, HN. DT 37M2 GIÁ 4TỶ200TR",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-bui-xuong-trach-p-khuong-dinh-q-thanh-xuan-hn-dt-37m2-gia-4-2-ty-18624651.html"
+    },
+    {
+        "prop_id": 5015,
+        "address": "Phố Xã Đàn , Phường Kim Liên , Hà Nội Phố Xã Đàn, Phường Phương Liên, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 13.5,
+        "sqm": 30,
+        "title": "Bán gấp nhà ngõ 29 Xã Đàn chính chủ Phân lô Ô tô Kinh doanh DT 30m MT 3.75m giá 13.5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-nha-ngo-29-xa-dan-chinh-chu-phan-lo-o-to-kinh-doanh-dt-30m-mt-3-75m-gia-13-5-ty-18623526.html"
+    },
+    {
+        "prop_id": 5016,
+        "address": "Đường Vạn Phúc , Phường Hà Đông , Hà Nội Đường Vạn Phúc, Phường Vạn Phúc, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 13.9,
+        "sqm": 60,
+        "title": "GIẢM SỐC 3 TỶ! BÁN NHANH NHÀ VẠN PHÚC HÀ ĐÔNG - PHÂN LÔ VỈA HÈ - 60M2 NHỈNH 13 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-van-phuc-ha-dong-phan-lo-via-he-o-to-tranh-chay-vong-quanh-60m2-nhinh-13-ty-18623510.html"
+    },
+    {
+        "prop_id": 5017,
+        "address": "Đường Trần Kim Xuyến , Phường Cầu Giấy , Hà Nội Đường Trần Kim Xuyến, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 13.49,
+        "sqm": 35,
+        "title": "Chủ ngộp bank - Bán Gấp Nhà Phân Lô Trần Kim Xuyến - 20m ra phố - 35m 7 Tầng Thang Máy",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chu-ngop-bank-ban-gap-nha-phan-lo-tran-kim-xuyen-20m-ra-pho-35m-7-tang-thang-may-18611184.html"
+    },
+    {
+        "prop_id": 5018,
+        "address": "Phố Trung Kính , Phường Cầu Giấy , Hà Nội Phố Trung Kính, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 31.0,
+        "sqm": 80,
+        "title": "Chính chủ bán nhà LK VIP Cầu Giấy - ô tô tránh vỉa hè - Trung Kính Đôi - 80m 5 tầng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-lk-vip-cau-giay-o-to-tranh-via-he-trung-kinh-doi-80m-5-tang-18611292.html"
     },
     {
         "prop_id": 5019,
+        "address": "Đường Khương Trung , Phường Khương Đình , Hà Nội Đường Khương Trung, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 7.5,
+        "sqm": 90,
+        "title": "NGÃ TƯ SỞ - 90m² 3PN 2WC - CHUNG CƯ BỘ CÔNG AN - CHÍNH CHỦ",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/nga-tu-so-chung-cu-90m-3pn-2wc-full-noi-that-khu-an-ninh-cao-chinh-chu-18036640.html"
+    },
+    {
+        "prop_id": 5020,
+        "address": "Đường Nghĩa Lộ , Phường Yên Nghĩa , Hà Nội Đường Nghĩa Lộ, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 6.6,
+        "sqm": 31,
+        "title": "bán nhà 4 tầng tổ 5 phường yên nghĩa, tp. hà nội",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-4-tang-to-5-phuong-yen-nghia-tp-ha-noi-18613240.html"
+    },
+    {
+        "prop_id": 5021,
         "address": "Phố Hoàng Cầu , Phường Ô Chợ Dừa , Hà Nội Phố Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
         "price_bil_vnd": 20.5,
         "sqm": 42,
         "title": "Bán Đất Mặt Đường Hoàng Cầu - Voi Phục, 41.6m x mặt tiền 6.5m, 20.5 tỷ",
-        "property_type": "Land"
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-mat-duong-hoang-cau-voi-phuc-41-6m-x-mat-tien-6-5m-20-5-ty-18610876.html"
     },
     {
-        "prop_id": 5020,
+        "prop_id": 5022,
         "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Thượng Thanh, Quận Long Biên, Hà Nội (cũ)",
         "price_bil_vnd": 20.6,
         "sqm": 90,
         "title": "Phân lô, vỉa hè Thanh Am, Long Biên, 90m*5T. BÁN NHANH!",
-        "property_type": "House"
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/phan-lo-via-he-thanh-am-long-bien-90m-5t-ban-nhanh--18606754.html"
+    },
+    {
+        "prop_id": 5023,
+        "address": "Đường Cổ Linh , Phường Long Biên , Hà Nội Đường Cổ Linh, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.5,
+        "sqm": 50,
+        "title": "Bán nhà Thạch Bàn - Cổ Linh, gần AEON, 6 tầng thang máy, Gara ô tô - nhỉnh 10 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-thach-ban-co-linh-gan-aeon-6-tang-thang-may-nhinh-10-ty-18620188.html"
+    },
+    {
+        "prop_id": 5024,
+        "address": "Đường Hòa Thạch , Xã Phú Cát , Hà Nội Đường Hòa Thạch, Xã Phú Cát, Huyện Quốc Oai, Hà Nội (cũ)",
+        "price_bil_vnd": 3.0,
+        "sqm": 100,
+        "title": "( BÁN ĐẤT) ANH,CHỊ CÓ 2,5 TỶ - 3 TỶ NHÀN RỖI TÌM BẤT ĐỘNG SẢN ĐẦU TƯ - LH em",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/-ban-dat-anh-chi-co-2-5-ty-3-ty-nhan-roi-tim-bat-dong-san-dau-tu-lh-em-18298061.html"
+    },
+    {
+        "prop_id": 5025,
+        "address": "Phố Triệu Việt Vương , Phường Hai Bà Trưng , Hà Nội Phố Triệu Việt Vương, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 28.0,
+        "sqm": 35,
+        "title": "MẶT PHỐ TRIỆU VIỆT VƯƠNG, KINH DOANH TỐT 7 Tầng Thang Máy 28 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-trieu-viet-vuong-gan-vincom-vi-he-rong-kinh-doanh-tot-35m2-x-5-tang-mt4m-28-ty-17921045.html"
+    },
+    {
+        "prop_id": 5026,
+        "address": "Đường Nguyễn Chí Thanh , Phường Láng , Hà Nội Đường Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 20.0,
+        "sqm": 40,
+        "title": "VIP NGÕ 91 NGUYỄN TRÍ THANH, PHÂN LÔ, VỈ HÈ, Ô TÔ, KINH DOANH 40m2 x 6 Tầng Thang Máy,",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/vip-ngo-91-nguyen-tri-thanh-phan-lo-vi-he-o-to-kinh-doanh-40m2-x-6-tang-thang-may--18039665.html"
+    },
+    {
+        "prop_id": 5027,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 420.0,
+        "sqm": 788,
+        "title": "Bán biệt thự Lạc Long Quân Tây Hồ 788m2, MT 18m, gần Hồ Tây, khu Vip",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-biet-thu-lac-long-quan-tay-ho-788m2-mt-18m-gan-ho-tay-khu-vip-18395356.html"
+    },
+    {
+        "prop_id": 5028,
+        "address": "Đường Kiến Hưng , Phường Hà Đông , Hà Nội Đường Kiến Hưng, Phường Hà Đông, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 6.8,
+        "sqm": 31,
+        "title": "Bán nhà Kiến Hưng Hà Đông Lô góc 31m2 5 tầng thoáng sáng gần đường lớn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-kien-hung-ha-dong-lo-goc-31m2-5-tang-thoang-sang-gan-duong-lon-18531936.html"
+    },
+    {
+        "prop_id": 5029,
+        "address": "Đường Hoàng Đạo Thành , Phường Khương Đình , Hà Nội Đường Hoàng Đạo Thành, Phường Kim Giang, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 24.8,
+        "sqm": 63,
+        "title": "ÔTÔ TRÁNH - VỈA HÈ KINH DOANH. 63M2 x 6 TẦNG THANG MÁY. LÔ GÓC 2 MẶT THOÁNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/oto-tranh-via-he-kinh-doanh-63m2-x-6-tang-thang-may-lo-goc-2-mat-thoang-18323057.html"
+    },
+    {
+        "prop_id": 5030,
+        "address": "Phố Phạm Tuấn Tài , Phường Nghĩa Đô , Hà Nội Phố Phạm Tuấn Tài, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 26.8,
+        "sqm": 68,
+        "title": "BÁN NHÀ PHẠM TUẤN TÀI 68m2 × 5T THANG MÁY + 2 THOÁNG - 2 Ô TÔ TRÁNH ĐỖ TRƯỚC NHÀ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pham-tuan-tai-68m2-nha-moi-5t-thang-may-gara-o-to-2-o-to-tranh-truoc-nha-16808114.html"
+    },
+    {
+        "prop_id": 5031,
+        "address": ", Xã Hạ Bằng , Hà Nội , Xã Bình Yên, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.25,
+        "sqm": 62,
+        "title": "hàng hiếm, ngon- mềm nhất thị trường 62,8m tại cánh chủ sát trục chính đang đổ nhựa",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hang-hiem-ngon-mem-nhat-thi-truong-62-8m-tai-canh-chu-sat-truc-chinh-dang-do-nhua-18627531.html"
+    },
+    {
+        "prop_id": 5032,
+        "address": "Đường Bùi Xương Trạch , Phường Khương Đình , Hà Nội Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 6.95,
+        "sqm": 25,
+        "title": "🏡 BÁN NHÀ PHỐ BÙI XƯƠNG TRẠCH - PHÂN LÔ - Ô TÔ ĐỖ CỬA - GIÁ 6.95 TỶ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/-ban-nha-phan-lo-o-to-do-cua-pho-bui-xuong-trach-18427392.html"
+    },
+    {
+        "prop_id": 5033,
+        "address": ", Xã Hạ Bằng , Hà Nội , Xã Hạ Bằng, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.3,
+        "sqm": 64,
+        "title": "Bán gấp trong tuần 64,6m hạ bằng sát chợ, trường mầm non, cnc hòa lạc",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-trong-tuan-64-6m-ha-bang-sat-cho-truong-mam-non-cnc-hoa-lac-16837202.html"
+    },
+    {
+        "prop_id": 5034,
+        "address": "Đường Đại Kim , Phường Định Công , Hà Nội Đường Đại Kim, Phường Định Công, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 7.7,
+        "sqm": 95,
+        "title": "Bán CC Đại Kim X2 Nguyễn Xiển – Lô góc - 95m2, 3PN – Nội thất 5 sao - Ở ngay",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-cc-dai-kim-x2-nguyen-xien-lo-goc-95m2-3pn-noi-that-5-sao-o-ngay-18609619.html"
+    },
+    {
+        "prop_id": 5035,
+        "address": "Đường Lưu Hữu Phước , Phường Từ Liêm , Hà Nội Đường Lưu Hữu Phước, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 50.0,
+        "sqm": 100,
+        "title": "Bán nhà riêng biệt thự đơn lập trung tâm Mỹ Đình, 100m2, 5 tầng, thang máy, MT 8m, 50 tỷ",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-nha-rieng-biet-thu-don-lap-trung-tam-my-dinh-100m2-5-tang-thang-may-mt-8m-50-ty-18615566.html"
+    },
+    {
+        "prop_id": 5036,
+        "address": "Đường An Đào A , Xã Gia Lâm , Hà Nội Đường An Đào A, Thị trấn Trâu Quỳ, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 48,
+        "title": "Bán nhà Trâu Quỳ, Ô tô tránh, Kinh doanh, Full nội thất, 48m2, 5 tầng, giá chỉ 12 tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-trau-quy-o-to-tranh-kinh-doanh-full-noi-that-48m2-5-tang-gia-chi-12-ty--18622039.html"
+    },
+    {
+        "prop_id": 5037,
+        "address": "Phố An Trạch , Phường Văn Miếu - Quốc Tử Giám , Hà Nội Phố An Trạch, Phường Quốc Tử Giám, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 25.9,
+        "sqm": 88,
+        "title": "GIÁ MỚI - GIẢM SỐC 2 TỶ NHÀ AN TRẠCH - LÕI ĐỐNG ĐA Xây mới, gara ô tô, giá chỉ nhỉnh 290tr",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/gia-moi-giam-soc-2-ty-nha-an-trach-loi-dong-da-xay-moi-gara-o-to-gia-chi-nhinh-300tr-18622907.html"
+    },
+    {
+        "prop_id": 5038,
+        "address": "Đường Nguyễn Duy Trinh , Phường Hoàng Liệt , Hà Nội Đường Nguyễn Duy Trinh, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 77.0,
+        "sqm": 254,
+        "title": "CHỦ CẦN BÁN GẤP GIẢM 33 TỶ - SIÊU BIỆT THỰ BÁN ĐẢO LINH ĐÀM - MẶT PHỐ NGUYỄN DUY TRINH",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/chu-can-ban-gap-giam-33-ty-sieu-biet-thu-ban-dao-linh-dam-mat-pho-nguyen-duy-trinh-18609441.html"
+    },
+    {
+        "prop_id": 5039,
+        "address": "Đường Mễ Trì Thượng , Phường Từ Liêm , Hà Nội Đường Mễ Trì Thượng, Phường Từ Liêm, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 22.5,
+        "sqm": 80,
+        "title": "CHÍNH CHỦ BÁN NHÀ PHỐ MỄ TRÌ THƯỢNG, P. TỪ LIÊM, HÀ NỘI. DT 80M2. GIÁ 22.5 TỶ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-pho-me-tri-thuong-p-tu-liem-ha-noi-dt-80m2-gia-22-5-ty-18608199.html"
+    },
+    {
+        "prop_id": 5040,
+        "address": ", Xã Hạ Bằng , Hà Nội , Xã Đồng Trúc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.75,
+        "sqm": 62,
+        "title": "62m trục chính thôn tại đồng trúc sát ga metro 5 và đại lộ thăng long, giá giảm sâu",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/62m-truc-chinh-thon-tai-dong-truc-sat-ga-metro-5-va-dai-lo-thang-long-gia-giam-sau-18332317.html"
+    },
+    {
+        "prop_id": 5041,
+        "address": "Đường Vĩnh Hưng , Phường Vĩnh Hưng , Hà Nội Đường Vĩnh Hưng, Phường Vĩnh Hưng, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 3.9,
+        "sqm": 70,
+        "title": "Căn góc chung cư Vĩnh Hưng, Hoàng Mai, 5x/m",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/can-goc-chung-cu-vinh-hung-hoang-mai-5x-m-18624369.html"
+    },
+    {
+        "prop_id": 5042,
+        "address": "Đường Nguyễn Văn Linh , Phường Phúc Lợi , Hà Nội Đường Nguyễn Văn Linh, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.0,
+        "sqm": 50,
+        "title": "Bán nhà Nguyễn van linh Long biên hn cực hiếm 50m2 mặt tiền 6m oto vào nhà.lô góc",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-nguyen-van-linh-long-bien-hn-cuc-hiem-50m2-mat-tien-6m-oto-vao-nha-lo-goc-18514725.html"
+    },
+    {
+        "prop_id": 5043,
+        "address": "Đường Dương Văn Bé , Phường Vĩnh Tuy , Hà Nội Đường Dương Văn Bé, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 20.0,
+        "sqm": 60,
+        "title": "Mặt Phố Dương Văn Bé - Hai Bà Trưng -60M2 - 4 TẦNG- MT 7.3M- GIÁ 2X TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-duong-van-be-hai-ba-trung-60m2-4-tang-mt-7-3m-gia-2x-ty-18623027.html"
+    },
+    {
+        "prop_id": 5044,
+        "address": "Đường Kim Chung , Xã Thiên Lộc , Hà Nội Đường Kim Chung, Xã Kim Chung, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 3.0,
+        "sqm": 45,
+        "title": "Bán nhà 45M Đông Anh, nhỉnh 3 tỷ gần Chợ Mun, Cầu Thăng Long",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-45m-dong-anh-nhinh-3-ty-gan-cho-mun-cau-thang-long-18495630.html"
+    },
+    {
+        "prop_id": 5045,
+        "address": "Đường Lĩnh Nam , Phường Lĩnh Nam , Hà Nội Đường Lĩnh Nam, Phường Lĩnh Nam, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 7.4,
+        "sqm": 45,
+        "title": "BÁN NHÀ LĨNH NAM Ô TÔ QUA NHÀ 45M2X4 TẦNG GIÁ MỀM NHẤT KHU VỰC 7. TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-linh-nam-o-to-qua-nha-45m2x4-tang-gia-mem-nhat-khu-vuc-7-ty-18619269.html"
+    },
+    {
+        "prop_id": 5046,
+        "address": "Đường Cổ Đông , Xã Đoài Phương , Hà Nội Đường Cổ Đông, Phường Cổ Đông, Thị xã Sơn Tây, Hà Nội (cũ)",
+        "price_bil_vnd": 2.15,
+        "sqm": 61,
+        "title": "Hàng NGỘP Thật - Ai nhanh thì còn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-lo-dat-vi-tri-dep-gia-re-hon-thi-truong-18366669.html"
+    },
+    {
+        "prop_id": 5047,
+        "address": "Đường Mỹ Đình , Phường Từ Liêm , Hà Nội Đường Mỹ Đình, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 24.5,
+        "sqm": 101,
+        "title": "BÁN GẤP TÒA CCMN TẠI MỸ ĐÌNH GIÁ TỐT - DOANH THU CAO",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-toa-ccmn-tai-my-dinh-gia-tot-doanh-thu-cao-18595212.html"
+    },
+    {
+        "prop_id": 5048,
+        "address": "Đường Trương Định , Phường Hoàng Mai , Hà Nội Đường Trương Định, Phường Hoàng Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 10.6,
+        "sqm": 55,
+        "title": "10.6 TỶ –45/55M2 – 6 TẦNG THANG MÁY – 10M RA Ô TÔ–TRƯƠNG ĐỊNH –KIM ĐỒNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/10-6-ty-45-55m2-6-tang-thang-may-10m-ra-o-to-truong-dinh-kim-dong-18587418.html"
+    },
+    {
+        "prop_id": 5049,
+        "address": "Đường Nguyễn Tuân , Phường Thanh Xuân , Hà Nội Đường Nguyễn Tuân, Phường Thanh Xuân Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 52.5,
+        "sqm": 100,
+        "title": "LK Nguyễn Tuân,HN.100m²x5 tầng+hầm, mặt tiền 7.2m, 2 thoáng, 2 vỉa hè,view sảnh chung cư.",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/lk-nguyen-tuan-hn-100m2x5-tang-ham-mat-tien-7-2m-2-thoang-2-via-he-view-sanh-chung-cu--17855431.html"
+    },
+    {
+        "prop_id": 5050,
+        "address": "Đường Phạm Tu , Phường Hoàng Liệt , Hà Nội Đường Phạm Tu, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 33.0,
+        "sqm": 75,
+        "title": "Bán nhà mặt phố Phạm Tu KĐT The Manor Central Park 75m²x5 tầng,MT5m 33 tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-mat-pho-pham-tu-kdt-the-manor-central-park-75m-x5-tang-mt5m-33-ty--18220890.html"
+    },
+    {
+        "prop_id": 5051,
+        "address": "Đường Cầu Bây , Phường Phúc Lợi , Hà Nội Đường Cầu Bây, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 50,
+        "title": "Bán nhà Long Biên. 50m. 6 tầng, lô.góc. 11 tỷ hơn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/50m-6-tang-loi-goc-11-ty-hon-18574638.html"
+    },
+    {
+        "prop_id": 5052,
+        "address": "Phố Vạn Phúc , Phường Ngọc Hà , Hà Nội Phố Vạn Phúc, Phường Ngọc Hà, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 15.9,
+        "sqm": 40,
+        "title": "NHÀ ĐẸP BA ĐÌNH- VÀI BƯỚC RA MẶT PHỐ- Ô TÔ ĐỖ CỬA- KHU ĐOÀN NGOẠI GIAO VẠN PHÚC",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-ba-dinh-vai-buoc-ra-mat-pho-o-to-do-cua-khu-doan-ngoai-giao-van-phuc-18603814.html"
+    },
+    {
+        "prop_id": 5053,
+        "address": "Đường Tư Đình , Phường Long Biên , Hà Nội Đường Tư Đình, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 21.0,
+        "sqm": 60,
+        "title": "Nhà Tư Đình- Long Biên - 7 tầng thang máy- View hồ- Kinh Doanh- Ô tô vào nhà.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-tu-dinh-long-bien-7-tang-thang-may-view-ho-kinh-doanh-o-to-vao-nha--18598485.html"
+    },
+    {
+        "prop_id": 5054,
+        "address": "Đường Thượng Thanh , Phường Việt Hưng , Hà Nội Đường Thượng Thanh, Phường Thượng Thanh, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 40,
+        "title": "Siêu phẩm Thương Thanh hơn 11 tỷ nhà thang máy - ô tô 7 chỗ thông - full nội thất",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-thuong-thanh-hon-11-ty-nha-thang-may-o-to-7-cho-thong-full-noi-that-18492258.html"
+    },
+    {
+        "prop_id": 5055,
+        "address": "Đường Xuân Thủy , Phường Cầu Giấy , Hà Nội Đường Xuân Thủy, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 420.0,
+        "sqm": 400,
+        "title": "Bán nhà MP Xuân Thủy 400mx11T, MT 14m, 2 thang máy, 2 hầm, vỉa hè, KD, 420 tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-mp-xuan-thuy-318mx10t-mt-14m-thong-san-thang-may-ham-via-he-kd-318-ty--14741382.html"
+    },
+    {
+        "prop_id": 5056,
+        "address": "Đường Phú Diễn , Phường Phú Diễn , Hà Nội Đường Phú Diễn, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 61.0,
+        "sqm": 205,
+        "title": "🏙️ MẶT PHỐ PHÚ DIỄN - BẮC TỪ LIÊM GIÁ TRỊ KHAI THÁC CAO - LÔ GÓC - DÒNG TIỀN ỔN ĐỊNH 💰 ━",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-mat-pho-phu-dien-bac-tu-liem-gia-tri-khai-thac-cao-lo-goc-dong-tien-on-dinh--18628131.html"
+    },
+    {
+        "prop_id": 5057,
+        "address": "Đường Nguyễn Khánh Toàn , Phường Nghĩa Đô , Hà Nội Đường Nguyễn Khánh Toàn, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 22.5,
+        "sqm": 300,
+        "title": "CẦU GIẤY PHÂN LÔ - Ô TÔ VÀO NHÀ - THANG MÁY - KINH DOANH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/cau-giay-phan-lo-o-to-vao-nha-thang-may-kinh-doanh-18627993.html"
+    },
+    {
+        "prop_id": 5058,
+        "address": "Đường Láng Hạ , Phường Ô Chợ Dừa , Hà Nội Đường Láng Hạ, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 8.4,
+        "sqm": 175,
+        "title": "Gia đình cần bán nhà Láng Hạ- Đê La Thành, 36m, 5 tầng, giá 8.4 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/gia-dinh-can-ban-nha-lang-ha-de-la-thanh-36m-5-tang-gia-8-4-ty-18627027.html"
+    },
+    {
+        "prop_id": 5059,
+        "address": "Đường Nguyễn Khang , Phường Yên Hòa , Hà Nội Đường Nguyễn Khang, Phường Trung Hòa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 40.8,
+        "sqm": 110,
+        "title": "PHân lô Bàn Cờ -Phố Hoa Bằng -Quận Cầu Giấy -Vỉa Hè rộng 10 M -Lô Góc -Dòng Tiền -110 m2-",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/phan-lo-ban-co-pho-hoa-bang-quan-cau-giay-via-he-rong-10-m-lo-goc-dong-tien-110-m2--18628049.html"
+    },
+    {
+        "prop_id": 5060,
+        "address": "Phố Trần Thái Tông , Phường Cầu Giấy , Hà Nội Phố Trần Thái Tông, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 140.0,
+        "sqm": 220,
+        "title": "Bán Gấp Căn Góc mặt phố Trần Thái Tông, Cầu Giấy, Hai mặt Phố 6 Tầng thang máy 220m 140 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-can-goc-mat-pho-tran-thai-tong-cau-giay-hai-mat-pho-6-tang-thang-may-220m-140-ty-18267714.html"
+    },
+    {
+        "prop_id": 5061,
+        "address": "Phố Triệu Việt Vương , Phường Hai Bà Trưng , Hà Nội Phố Triệu Việt Vương, Phường Bùi Thị Xuân, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 109.0,
+        "sqm": 130,
+        "title": "Bán gấp toà nhà Mặt Phố Triệu Việt Vương, 8 nổi 1 hầm giảm gấp 15 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-gap-toa-nha-mat-pho-trieu-viet-vuong-8-noi-1-ham-giam-gap-15-ty-17893037.html"
+    },
+    {
+        "prop_id": 5062,
+        "address": "Đường Mạc Thái Tông , Phường Yên Hòa , Hà Nội Đường Mạc Thái Tông, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 5.28,
+        "sqm": 60,
+        "title": "Bán căn hộ CC phố Mạc Thái Tổ - 60m - Sổ đỏ chính chủ - Trung tâm Cầu Giấy",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/ban-can-ho-cc-pho-mac-thai-to-60m-so-do-chinh-chu-trung-tam-cau-giay-18301300.html"
+    },
+    {
+        "prop_id": 5063,
+        "address": "Đường Cầu Giấy , Phường Cầu Giấy , Hà Nội Đường Cầu Giấy, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 15.0,
+        "sqm": 56,
+        "title": "🔔CẦU GIẤY - 8 TẦNG THANG MÁY – MẶT TIỀN 12M - SỬ DỤNG 56M - 15TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-cau-giay-8-tang-thang-may-mat-tien-12m-su-dung-56m-15ty-18625143.html"
+    },
+    {
+        "prop_id": 5064,
+        "address": "Phố Văn Cao , Phường Ngọc Hà , Hà Nội Phố Văn Cao, Phường Liễu Giai, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 79.0,
+        "sqm": 90,
+        "title": "NHÀ MẶT PHỐ VĂN CAO - BA ĐÌNH - VỊ TRÍ VÀNG ĐỂ KINH DOANH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-mat-pho-van-cao-ba-dinh-vi-tri-vang-de-kinh-doanh-18625332.html"
+    },
+    {
+        "prop_id": 5065,
+        "address": "Đường Cầu Giấy , Phường Nghĩa Đô , Hà Nội Đường Cầu Giấy, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 9.8,
+        "sqm": 32,
+        "title": "🔔 CẦU GIẤY - SIÊU PHẨM PHÂN LÔ - 5 TẦNG - 32M - 9.8 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-cau-giay-sieu-pham-phan-lo-5-tang-32m-9-8-ty-18625909.html"
+    },
+    {
+        "prop_id": 5066,
+        "address": "Đường Cầu Giấy , Phường Nghĩa Đô , Hà Nội Đường Cầu Giấy, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 11.6,
+        "sqm": 39,
+        "title": "🏡CẦU GIẤY BA ĐÌNH - SIÊU PHẨM PHÂN LÔ - 5 TẦNG - 45M - 11.6 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-cau-giay-ba-dinh-sieu-pham-phan-lo-5-tang-45m-11-6-ty-18626656.html"
+    },
+    {
+        "prop_id": 5067,
+        "address": "Đường Phú Diễn , Phường Phú Diễn , Hà Nội Đường Phú Diễn, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 33.0,
+        "sqm": 100,
+        "title": "MẶT PHỐ PHÚ DIỄN, VIEW CÔNG VIÊN, CẠNH ĐẠI DỰ ÁN 8.7 Ha, 100m MT 7m 6 TẦNG THANG MÁY 33 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-phu-dien-view-cong-vien-canh-dai-du-an-8-7-ha-100m-mt-7m-6-tang-thang-may-33-ty-18626050.html"
+    },
+    {
+        "prop_id": 5068,
+        "address": "Phố Tân Mai , Phường Hoàng Mai , Hà Nội Phố Tân Mai, Phường Hoàng Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 5.25,
+        "sqm": 20,
+        "title": "Tân Mai / 4 Tầng Lô Góc / Cách 5M ÔTÔ Đỗ / Nhỉnh 5 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/tan-mai-4-tang-lo-goc-cach-5m-oto-do-nhinh-5-ty-18615019.html"
+    },
+    {
+        "prop_id": 5069,
+        "address": "Đường Thụy Khuê , Phường Tây Hồ , Hà Nội Đường Thụy Khuê, Phường Thụy Khuê, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 10.6,
+        "sqm": 45,
+        "title": "CCMN Thụy Khuê 6 Tầng - Hơn 10 tỷ - 10 phòng full đồ - dòng tiền 500tr/năm",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ccmn-thuy-khue-hon-10-ty-10-phong-full-do-dong-tien-500tr-nam-18442153.html"
+    },
+    {
+        "prop_id": 5071,
+        "address": "Đường Phúc Lợi , Phường Long Biên , Hà Nội Đường Phúc Lợi, Phường Long Biên, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 5.95,
+        "sqm": 30,
+        "title": "Bán nhà Phúc Lợi 4 Tầng Ô Tô Chạy Qua giá tốt nhất khu vực 5.95 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phuc-loi-4-tang-o-to-chay-qua-gia-tot-nhat-khu-vuc-6-2-ty-18478425.html"
+    },
+    {
+        "prop_id": 5072,
+        "address": "Đường Nguyễn Văn Cừ , Phường Bồ Đề , Hà Nội Đường Nguyễn Văn Cừ, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 21.0,
+        "sqm": 82,
+        "title": "Bán tòa nhà Nguyễn Văn Cừ 82m2 7 Tầng dòng tiền 1 Tỷ/Năm giá 22.5 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-nguyen-van-cu-82m2-7-tang-dong-tien-1-ty-nam-gia-22-5-ty-18474549.html"
+    },
+    {
+        "prop_id": 5073,
+        "address": "Đường Việt Hưng , Phường Việt Hưng , Hà Nội Đường Việt Hưng, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 70,
+        "title": "Giảm 1 tỷ giá bán đất sẵn nhà 4 tầng sân vườn phố Việt Hưng DT 70m2 mt 4.2m 11.x tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/giam-1-ty-gia-ban-dat-san-nha-4-tang-san-vuon-pho-viet-hung-dt-70m2-mt-4-2m-11-x-ty-18627048.html"
+    },
+    {
+        "prop_id": 5074,
+        "address": "Đường Tứ Hiệp , Xã Thanh Trì , Hà Nội Đường Tứ Hiệp, Xã Tứ Hiệp, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 4.7,
+        "sqm": 72,
+        "title": ", CẦN BÁN CĂN CHUNG CƯ IEC TỨ HIỆP,CT3,TẦNG 4,DT 72M2,HƯỚNG ĐÔNG NAM,2 NGỦ",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/toi-chinh-chu-can-ban-can-chung-cu-iec-tu-hiep-ct3-tang-4-dt-72m2-huong-dong-nam-2-ngu-18537149.html"
+    },
+    {
+        "prop_id": 5075,
+        "address": "Đường Dương Khuê , Phường Phú Diễn , Hà Nội Đường Dương Khuê, Phường Mai Dịch, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 91.0,
+        "sqm": 180,
+        "title": "PHÂN LÔ BÀN CỜ -PHỐ DƯƠNG KHUÊ -QUẬN CẦU GIẤY--LÔ GÓC -Ô TÔ -KINH DOANH -THANG MÁY -180 m2",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/phan-lo-ban-co-pho-duong-khue-quan-cau-giay-lo-goc-o-to-kinh-doanh-thang-may-180-m2-18627666.html"
+    },
+    {
+        "prop_id": 5076,
+        "address": "Đường Thiên Hiền , Phường Từ Liêm , Hà Nội Đường Thiên Hiền, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 38.5,
+        "sqm": 135,
+        "title": "BÁN NHÀ MỸ ĐÌNH 135m2 × 4T × MT 10m + HẦM - 2 Ô TÔ TRÁNH ĐỖ + VỈA HÈ - SÂN VƯỜN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-my-dinh-135m2-4t-mt-10m-ham-2-o-to-tranh-do-via-he-san-vuon-18594589.html"
+    },
+    {
+        "prop_id": 5077,
+        "address": "Đường Phúc Lợi , Phường Phúc Lợi , Hà Nội Đường Phúc Lợi, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 6.15,
+        "sqm": 30,
+        "title": "🏡✨ NHÀ MỚI CỨNG PHÚC LỢI – 5 TẦNG – NGÕ RỘNG THOÁNG – GIÁ TỐT NHẤT KHU VỰC – CHỈ 6,15 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-nha-moi-cung-phuc-loi-5-tang-ngo-rong-thoang-gia-tot-nhat-khu-vuc-chi-6-15-ty-18622789.html"
+    },
+    {
+        "prop_id": 5078,
+        "address": "Đường Tam Trinh , Phường Vĩnh Tuy , Hà Nội Đường Tam Trinh, Phường Mai Động, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 4.95,
+        "sqm": 25,
+        "title": "Tôi cần bán nhà cấp 4 đầu ngõ 174 Đường Tam Trinh. SĐ25m2, MT4.5m. Vị trí đẹp",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dau-ngo-goc-de-minh-khai-mb50m2-nha-4t-moi-vi-tri-dep-full-noi-that-18065927.html"
+    },
+    {
+        "prop_id": 5079,
+        "address": "Đường Tam Trinh , Phường Hoàng Mai , Hà Nội Đường Tam Trinh, Phường Hoàng Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 4.95,
+        "sqm": 25,
+        "title": "Chính chủ tôi cần bán nhà cấp 4 Ngõ 174 Tam Trinh. Vị trí đẹp, SĐ riêng quyển.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dau-ngo-goc-de-minh-khai-mb50m2-nha-4t-moi-full-noi-that-vi-tri-dep-18065894.html"
+    },
+    {
+        "prop_id": 5080,
+        "address": "Đường Tân Triều , Phường Thanh Liệt , Hà Nội Đường Tân Triều, Xã Tân Triều, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 8.4,
+        "sqm": 37,
+        "title": "NHÀ ĐẸP Ở NGAY - VF3 ĐỖ CỬA - NGÕ THÔNG. 37M2 x 5 TẦNG. TẶNG NỘI THẤT",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-o-ngay-vf3-do-cua-ngo-thong-37m2-x-5-tang-tang-noi-that-18329157.html"
+    },
+    {
+        "prop_id": 5081,
+        "address": "Phố Trần Quốc Hoàn , Phường Cầu Giấy , Hà Nội Phố Trần Quốc Hoàn, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 23.6,
+        "sqm": 58,
+        "title": "BÁN NHÀ TRẦN QUỐC HOÀN 58m2 × 5T. GARA Ô TÔ + Ô TÔ TRÁNH - GẦN MẶT PHỐ + VĂN PHÒNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-tran-quoc-hoan-58m2-5t-gara-o-to-o-to-tranh-gan-mat-pho-van-phong-18378121.html"
+    },
+    {
+        "prop_id": 5082,
+        "address": "Đường Nguyễn Sơn , Phường Bồ Đề , Hà Nội Đường Nguyễn Sơn, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 26.0,
+        "sqm": 85,
+        "title": "BÁN NHÀ PHÂN LÔ NGUYỄN SƠN, LONG BIÊN, 85.1M², 7 TẦNG THANG MÁY, MẶT TIỀN ~8M, GARA ÔTÔ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phan-lo-nguyen-son-long-bien-85-1m-7-tang-thang-may-mat-tien-8m-gara-oto-18620299.html"
+    },
+    {
+        "prop_id": 5083,
+        "address": "Đường Tô Ngọc Vân , Phường Tây Hồ , Hà Nội Đường Tô Ngọc Vân, Phường Quảng An, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 105.0,
+        "sqm": 136,
+        "title": "🏡 CẬP NHẬT QUỸ NHÀ ĐẤT BÁN KHU TÂY HỒ – HÀ NỘI",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/-cap-nhat-quy-nha-dat-ban-khu-tay-ho-ha-noi-18625211.html"
+    },
+    {
+        "prop_id": 5084,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 90.0,
+        "sqm": 180,
+        "title": "TỔNG HỢP QUỸ BIỆT THỰ ĐANG BÁN – KĐT CIPUTRA TÂY HỒ – HÀ NỘI",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/tong-hop-quy-biet-thu-dang-ban-kdt-ciputra-tay-ho-ha-noi-18278828.html"
+    },
+    {
+        "prop_id": 5085,
+        "address": "Phố Nông Quốc Chấn , Phường Hà Đông , Hà Nội Phố Nông Quốc Chấn, Phường Vạn Phúc, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 50,
+        "title": "NHỈNH 12 TỶ, DỌC BÚN – HÀ ĐÔNG : PHÂN LÔ Ô TÔ TRÁNH - SỔ ĐỎ 50M2, MT 4M",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nhinh-12-ty-doc-bun-ha-dong-phan-lo-o-to-tranh-so-do-50m2-mt-4m-18624685.html"
+    },
+    {
+        "prop_id": 5086,
+        "address": "Đại lộ Thăng Long , Xã Hạ Bằng , Hà Nội Đại lộ Thăng Long, Xã Hạ Bằng, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.8,
+        "sqm": 100,
+        "title": "Chính chủ cần tiền gấp bán cắt lỗ 500tr đất giáp FPT Hòa Lạc",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-can-tien-gap-ban-cat-lo-500tr-dat-giap-fpt-hoa-lac-18615044.html"
+    },
+    {
+        "prop_id": 5087,
+        "address": "Đường Định Công , Phường Định Công , Hà Nội Đường Định Công, Phường Định Công, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 18.5,
+        "sqm": 50,
+        "title": "BÁN NHÀ KDT ĐỊNH CÔNG - TRẦN ĐIỀN - PHÂN LÔ - VỈA HÈ - Ô TÔ TRÁNH - 50M - GIÁ 18.5 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-dien-kdt-dinh-cong-phan-lo-2-thoang-via-he-o-to-52m-gia-16-5-ty-16467079.html"
+    },
+    {
+        "prop_id": 5088,
+        "address": "Đường Định Công Thượng , Phường Định Công , Hà Nội Đường Định Công Thượng, Phường Định Công, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 55,
+        "title": "BÁN NHÀ PHỐ ĐỊNH CÔNG - Ô TÔ ĐỖ CỬA - 20M RA PHỐ - DT 55M - GIÁ 12.5 TỶ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-dinh-cong-kim-giang-gan-pho-dt-45m-gia-8-5-ty-17052325.html"
+    },
+    {
+        "prop_id": 5089,
+        "address": "Phố Vũ Tông Phan , Phường Khương Đình , Hà Nội Phố Vũ Tông Phan, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 39,
+        "title": "BÁN NHÀ PHỐ VŨ TÔNG PHAN - THANH XUÂN - Ô TÔ - KINH DOANH - DT 39m - GIÁ 11.8 TỶ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phan-lo-o-to-thong-pho-vu-tong-phan-kinh-doanh-o-cho-thang-may-18204875.html"
+    },
+    {
+        "prop_id": 5090,
+        "address": "Phố Bùi Quốc Khái , Phường Hoàng Liệt , Hà Nội Phố Bùi Quốc Khái, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 8.3,
+        "sqm": 91,
+        "title": "Chính chủ bán căn hộ 91 m2 căn góc tầng trung, full nội thất xịn tòa Rainbow, Tây Nam Linh",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-can-ho-91-m2-can-goc-tang-trung-full-noi-that-xin-toa-rainbow-tay-nam-linh-18402064.html"
+    },
+    {
+        "prop_id": 5091,
+        "address": "Đường Lĩnh Nam , Phường Vĩnh Hưng , Hà Nội Đường Lĩnh Nam, Phường Vĩnh Hưng, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 17.7,
+        "sqm": 107,
+        "title": "GIA ĐÌNH TOÀN HÀ NỘI - BÁN THỬA ĐẤT CỦA GIA ĐÌNH MẶT PHỐ LĨNH NAM 106.8M GIÁ 17.7 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/gia-dinh-toan-ha-noi-ban-thua-dat-mat-pho-linh-nam-106-8m-gia-19-7-ty-18546872.html"
+    },
+    {
+        "prop_id": 5092,
+        "address": "Đường Phú Thượng , Phường Phú Thượng , Hà Nội Đường Phú Thượng, Phường Phú Thượng, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 9.5,
+        "sqm": 32,
+        "title": "BÁN NHÀ NHẬT TẢO TÂY HỒ 32M2 6 TẦNG LÔ GÓC 2 THOÁNG FULL NỘI THẤT CHỈ 9.5 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-nhat-tao-tay-ho-32m2-6-tang-lo-goc-2-thoang-full-noi-that-chi-9-5-ty-18620353.html"
+    },
+    {
+        "prop_id": 5093,
+        "address": "Đường An Dương Vương , Phường Phú Thượng , Hà Nội Đường An Dương Vương, Phường Phú Thượng, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 19.6,
+        "sqm": 60,
+        "title": "BÁN NHÀ AN DƯƠNG VƯƠNG TÂY HỒ 60M 3 TẦNG LÔ GÓC 2 MẶT TIỀN Ô TÔ TRÁNH VỈA HÈ KD GIÁ 19.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-an-duong-vuong-tay-ho-60m-3-tang-lo-goc-2-mat-tien-o-to-tranh-via-he-kd-gia-19--18625606.html"
+    },
+    {
+        "prop_id": 5094,
+        "address": "Đường Nguyễn Chánh , Phường Yên Hòa , Hà Nội Đường Nguyễn Chánh, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 31.9,
+        "sqm": 70,
+        "title": "NGUYỄN CHÁNH - HIẾM NHÀ BÁN - ÔTÔ TRÁNH - KINH DOANH SẦM UẤT -ĐẸP NHẤT PHỐ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nguyen-chanh-hiem-nha-ban-oto-tranh-kinh-doanh-sam-uat-dep-nhat-pho-18615905.html"
+    },
+    {
+        "prop_id": 5095,
+        "address": "Đường Dương Đức Hiền , Xã Thuận An , Hà Nội Đường Dương Đức Hiền, Xã Phú Thị, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 5.8,
+        "sqm": 80,
+        "title": "Bán đất Đường Phú Thị 80m kinh doanh ô tô tải thông chỉ 5.8 tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-duong-phu-thi-80m-kinh-doanh-o-to-tai-thong-chi-5-8-ty-18616958.html"
+    },
+    {
+        "prop_id": 5096,
+        "address": "Phố Hàm Long , Phường Hoàn Kiếm , Hà Nội Phố Hàm Long, Phường Hoàn Kiếm, Quận Hoàn Kiếm, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 38,
+        "title": "Bán nhà Phố Hàm Long 38m 4 tầng 10m ra Mặt Phố nhỉnh 11 tỷ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-ham-long-38m-4-tang-10m-ra-mat-pho-nhinh-11-ty-18623362.html"
+    },
+    {
+        "prop_id": 5097,
+        "address": "Đường Dương Văn Bé , Phường Vĩnh Tuy , Hà Nội Đường Dương Văn Bé, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 29.9,
+        "sqm": 68,
+        "title": "BÁN NHÀ MẶT PHỐ DƯƠNG VĂN BÉ, VỈA HÈ, KINH DOANH, MẶT TIỀN 7.2M, DT 68M, GIÁ 29.9 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-mat-pho-duong-van-be-via-he-kinh-doanh-mat-tien-7-2m-dt-68m-gia-29-9-ty-18619470.html"
+    },
+    {
+        "prop_id": 5098,
+        "address": "Phố Hàng Bồ , Phường Hoàn Kiếm , Hà Nội Phố Hàng Bồ, Phường Hàng Bồ, Quận Hoàn Kiếm, Hà Nội (cũ)",
+        "price_bil_vnd": 53.0,
+        "sqm": 52,
+        "title": "Mặt phố cổ Hàng Bồ 52m2/6 tầng-MT4,5m-Giá 53 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-co-hang-bo-52m2-6-tang-mt4-5m-gia-53-ty-17611474.html"
+    },
+    {
+        "prop_id": 5099,
+        "address": "Đường Nguyễn Cao Luyện , Phường Việt Hưng , Hà Nội Đường Nguyễn Cao Luyện, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 5.0,
+        "sqm": 97,
+        "title": "Bán Chung cư Việt Hừng căn Góc, View đẹp, Full nội thất, 97 m2, 3PN, giá chỉ nhỉnh 5 tỷ.",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/ban-chung-cu-viet-hung-can-goc-view-dep-full-noi-that-97-m2-3pn-gia-chi-nhinh-5-ty--18593271.html"
+    },
+    {
+        "prop_id": 5100,
+        "address": "Đường Sài Đồng , Phường Phúc Lợi , Hà Nội Đường Sài Đồng, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.9,
+        "sqm": 61,
+        "title": "Bán đất phố Sài Đồng, Ô tô, Gần Phố, 61 m2, mặt tiền 4 m, giá chỉ 10.9 tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-pho-sai-dong-o-to-gan-pho-60m2-mat-tien-4m-chi-nhinh-11-ty-18531155.html"
+    },
+    {
+        "prop_id": 5101,
+        "address": "Đường Sài Đồng , Phường Phúc Lợi , Hà Nội Đường Sài Đồng, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 50,
+        "title": "Bán nhà phường Sài Đồng, Gara Ô Tô, Lô Góc, 50 m2, 6 tầng, thang máy, giá chỉ 11.8 tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phuong-sai-dong-gara-o-to-lo-goc-40-m2-6-tang-thang-may-gia-chi-11-8-ty--18593303.html"
+    },
+    {
+        "prop_id": 5102,
+        "address": "Phố Đông Các , Phường Ô Chợ Dừa , Hà Nội Phố Đông Các, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 11.9,
+        "sqm": 22,
+        "title": "Chính chủ bán nhà mặt phố Đông Các, Lô góc, Kinh doanh đỉnh, DT 22m2, MT 3.3m, Giá 11.9 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-dong-cac-dong-da-lo-goc-kinh-doanh-sam-uat-dt-22m2-mt-3-3-gia-11-9-ty-18594294.html"
+    },
+    {
+        "prop_id": 5103,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 13.6,
+        "sqm": 35,
+        "title": "Bán nhà 6 tầng TM Lạc Long Quân Tây Hồ giá hợp lý",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-6-tang-tm-lac-long-quan-tay-ho-gia-hop-ly-18626758.html"
+    },
+    {
+        "prop_id": 5104,
+        "address": "Đường Nguyễn Văn Linh , Phường Phúc Lợi , Hà Nội Đường Nguyễn Văn Linh, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.75,
+        "sqm": 60,
+        "title": "SIÊU PHẨM SÀI ĐỒNG DÂN XÂY LÔ GÓC ÔTÔ THANG MÁY XỊN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-sai-dong-dan-xay-lo-goc-oto-thang-may-xin-18563185.html"
+    },
+    {
+        "prop_id": 5105,
+        "address": "Phố Ái Mộ , Phường Bồ Đề , Hà Nội Phố Ái Mộ, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 15.85,
+        "sqm": 48,
+        "title": "Nhà Gara, Thang máy Ái Mộ, Long Biên, 48m*6T, 15,85 tỷ. BÁN GẤP!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-gara-thang-may-ai-mo-long-bien-48m-6t-15-85-ty-ban-gap--18626030.html"
+    },
+    {
+        "prop_id": 5106,
+        "address": "Đường Nguyễn Chí Thanh , Phường Ba Đình , Hà Nội Đường Nguyễn Chí Thanh, Phường Ba Đình, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 33.0,
+        "sqm": 69,
+        "title": "BÁN SIÊU PHẨM BA ĐÌNH - NGUYỄN CHÍ THANH Ô TÔ - VỈA HÈ - KINH DOANH CAFE - GIÁ ĐẦU TƯ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-sieu-pham-ba-dinh-nguyen-chi-thanh-o-to-via-he-kinh-doanh-cafe-gia-dau-tu-18612872.html"
+    },
+    {
+        "prop_id": 5107,
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Hòa Lạc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.359,
+        "sqm": 101,
+        "title": "Đất hoà lạc 101m2, mặt 8m, sẵn sổ hồng riêng sát ql21 giao trục hồ tây ba vì giá 2,359 tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-hoa-lac-101m2-mat-5-2m-san-so-hong-rieng-sat-quoc-lo-21-giao-truc-ho-tay-ba-vi-17948767.html"
+    },
+    {
+        "prop_id": 5108,
+        "address": "Đường Cương Kiên , Phường Đại Mỗ , Hà Nội Đường Cương Kiên, Phường Trung Văn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 6.05,
+        "sqm": 70,
+        "title": "💎 70M² CĂN GÓC SIÊU THOÁNG – VIEW TRIỆU ĐÔ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-70m-can-goc-sieu-thoang-view-trieu-do-18619807.html"
+    },
+    {
+        "prop_id": 5109,
+        "address": "Phố Minh Khai , Phường Vĩnh Tuy , Hà Nội Phố Minh Khai, Phường Mai Động, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 5.78,
+        "sqm": 22,
+        "title": "5.78 TỶ – 22M2 – 5 TẦNG – 3 NGỦ – NGÕ NÔNG THOÁNG – MINH KHAI",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/5-78-ty-22m2-5-tang-3-ngu-ngo-nong-thoang-minh-khai-18538863.html"
+    },
+    {
+        "prop_id": 5110,
+        "address": "Đường Đặng Thai Mai , Phường Tây Hồ , Hà Nội Đường Đặng Thai Mai, Phường Tây Hồ, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 21.2,
+        "sqm": 105,
+        "title": "Bán căn hộ CC cao cầp D’ Le Roi Soleil, Xuân Diệu-Đặng Thai Mai, 3 ngủ full nội thất, SĐCC",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/ban-can-ho-cc-cao-cap-d-le-roi-soleil-xuan-dieu-dang-thai-mai-3-ngu-full-noi-that-sdcc-18607951.html"
+    },
+    {
+        "prop_id": 5111,
+        "address": ", Phường Long Biên , Hà Nội , Phường Cự Khối, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 20.6,
+        "sqm": 91,
+        "title": "HIẾM NHÀ LONG BIÊN, MẶT TIỀN 7M, Ô TÔ TRÁNH, KINH DOANH - VĂN PHÒNG RẤT ĐẸP GIÁ 20,6 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-mt--18350590.html"
+    },
+    {
+        "prop_id": 5112,
+        "address": "Phố Giáp Nhị , Phường Tương Mai , Hà Nội Phố Giáp Nhị, Phường Tương Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 10.5,
+        "sqm": 75,
+        "title": "Bán Đất Quận Hoàng Mai, Mặt Ngõ Thông Rộng 75M- MT 5M gần ô tô tránh chỉ 10,5 tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-quan-hoang-mai-mat-ngo-thong-rong-75m-mt-5m-gan-o-to-tranh-chi-10-5-ty-18625136.html"
+    },
+    {
+        "prop_id": 5113,
+        "address": "Đường Kim Mã , Phường Ngọc Hà , Hà Nội Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 14.8,
+        "sqm": 48,
+        "title": "BÁN NHÀ PHỐ KIM MÃ 48M2 - 5 TẦNG - 14,8 TỶ - Ô TÔ ĐỖ CỬA",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-kim-ma-48m2-5-tang-14-8-ty-o-to-do-cua-18625061.html"
+    },
+    {
+        "prop_id": 5114,
+        "address": "Phố Võng Thị , Phường Tây Hồ , Hà Nội Phố Võng Thị, Phường Thụy Khuê, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 5.0,
+        "sqm": 54,
+        "title": "Bán nhà Võng Thị – Tây Hồ – 53.5m2 – 4 tầng – 4PN – 5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-vong-thi-tay-ho-53-5m2-4-tang-4pn-5-ty-18546409.html"
+    },
+    {
+        "prop_id": 5115,
+        "address": "Đường Tứ Hiệp , Xã Thanh Trì , Hà Nội Đường Tứ Hiệp, Xã Tứ Hiệp, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 6.9,
+        "sqm": 46,
+        "title": "Chính chủ bán nhà xã thanh trì - Gần bệnh viện nội tiết- 46m2 Giá siêu rẻ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-xa-thanh-tri-gan-benh-vien-noi-tiet-46m2-gia-sieu-re-18624794.html"
+    },
+    {
+        "prop_id": 5116,
+        "address": "Đường Quốc lộ 21 , Xã Hòa Lạc , Hà Nội Đường Quốc lộ 21, Xã Hòa Lạc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.6,
+        "sqm": 60,
+        "title": "TÔI CHÍNH CHỦ BÁN LÔ ĐẤT 60,6M2 - 2 MẶT THOÁNG",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/toi-chinh-chu-ban-lo-dat-60-6m2-2-mat-thoang-18500019.html"
+    },
+    {
+        "prop_id": 5117,
+        "address": "Đường Quốc lộ 21 , Xã Thạch Thất , Hà Nội Đường Quốc lộ 21, Xã Thạch Thất, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 1.8,
+        "sqm": 75,
+        "title": "CHỈ NHỈNH 1 TỶ – SỞ HỮU NGAY ĐẤT VEN ĐÔ HÀ NỘI",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/chi-nhinh-1-ty-so-huu-ngay-dat-ven-do-ha-noi-18611900.html"
+    },
+    {
+        "prop_id": 5118,
+        "address": "Đại lộ Thăng Long , Xã Hạ Bằng , Hà Nội Đại lộ Thăng Long, Xã Đồng Trúc, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.65,
+        "sqm": 68,
+        "title": "BÁN ĐẤT SỔ ĐỎ 68M2 ĐỒNG TRÚC THẠCH THẤT . ĐÓN SÓNG TUYẾN METRO 05 HÒA LẠC",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-nen-hoa-gia-tot-vi-tri-dep-cach-dai-lo-thang-long-200m-14174249.html"
+    },
+    {
+        "prop_id": 5119,
+        "address": ", Xã Nội Bài , Hà Nội , Xã Nội Bài, Huyện Sóc Sơn, Hà Nội (cũ)",
+        "price_bil_vnd": 3.168,
+        "sqm": 132,
+        "title": "Bán lô đất chính chủ tại Chùa Nấu, xã Nội Bài",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-lo-dat-chinh-chu-tai-chua-nau-xa-noi-bai-18613957.html"
+    },
+    {
+        "prop_id": 5120,
+        "address": "Phố Nguyễn Lương Bằng , Phường Đống Đa , Hà Nội Phố Nguyễn Lương Bằng, Phường Đống Đa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 28.7,
+        "sqm": 41,
+        "title": "BÁN NHÀ MẶT PHỐ NGUYỄN LƯƠNG BẰNG – TRUNG TÂM QUẬN ĐỐNG ĐA, HÀ NỘI",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-ban-nha-mat-pho-nguyen-luong-bang-trung-tam-quan-dong-da-ha-noi--18411429.html"
+    },
+    {
+        "prop_id": 5122,
+        "address": ", Xã Sóc Sơn , Hà Nội , Xã Đông Xuân, Huyện Sóc Sơn, Hà Nội (cũ)",
+        "price_bil_vnd": 5.076,
+        "sqm": 108,
+        "title": "Cần bán đất chính chủ F0 - 3 lô đất tại Thôn Thượng, Xã Đông Xuân, Huyện Sóc Sơn, Hà Nội",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/can-ban-dat-chinh-chu-f0-3-lo-dat-tai-thon-thuong-xa-dong-xuan-huyen-soc-son-ha-noi-18509616.html"
+    },
+    {
+        "prop_id": 5123,
+        "address": ", Xã Đa Phúc , Hà Nội , Xã Xuân Giang, Huyện Sóc Sơn, Hà Nội (cũ)",
+        "price_bil_vnd": 1.65,
+        "sqm": 57,
+        "title": "Chính chủ cần bán lô đất tại thôn Ngọc Hà, xã Xuân Giang, huyện Sóc Sơn, Hà Nội",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-can-ban-lo-dat-tai-thon-ngoc-ha-xa-xuan-giang-huyen-soc-son-ha-noi-18515446.html"
+    },
+    {
+        "prop_id": 5124,
+        "address": "Đường Phan Đăng Lưu , Xã Phù Đổng , Hà Nội Đường Phan Đăng Lưu, Xã Yên Viên, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 6.09,
+        "sqm": 58,
+        "title": "Chính chủ cần bán nhà 4 tầng tại Yên Viên, Gia Lâm",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-can-ban-nha-4-tang-tai-yen-vien-gia-lam-18560355.html"
+    },
+    {
+        "prop_id": 5125,
+        "address": "Đường Ô Chợ Dừa , Phường Ô Chợ Dừa , Hà Nội Đường Ô Chợ Dừa, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 135.0,
+        "sqm": 105,
+        "title": "Bán Tòa Nhà Mặt Phố Ô Chợ Dừa Đống Đa . 105M MT 7.2 Giá Tốt Tòa VP mới Cứng koong",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-mat-pho-o-cho-dua-dong-da-105m-mt-7-2-gia-tot-toa-vp-moi-cung-koong-18580612.html"
+    },
+    {
+        "prop_id": 5126,
+        "address": "Đường Vũ Đức Thận , Phường Việt Hưng , Hà Nội Đường Vũ Đức Thận, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 28.5,
+        "sqm": 100,
+        "title": "Phân lô Việt Hưng, Long Biên, 100m*5 tầng, 28,5 tỷ. GARA, THANG MÁY, BÁN GẤP!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-viet-hung-long-bien-100m-5-tang-28-5-ty-gara-thang-may-ban-gap--17970122.html"
+    },
+    {
+        "prop_id": 5127,
+        "address": "Đường Lê Quang Đạo , Phường Từ Liêm , Hà Nội Đường Lê Quang Đạo, Phường Phú Đô, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 23.0,
+        "sqm": 80,
+        "title": "Bán Toà CHDV Lê Quang Đạo - Ô Tô - 8 Tầng Thang Máy - Đủ PCCC - Doanh Thu 120Tr",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-chdv-le-quang-dao-o-to-8-tang-thang-may-du-pccc-doanh-thu-120tr-15820962.html"
+    },
+    {
+        "prop_id": 5128,
+        "address": ", Phường Tây Hồ , Hà Nội , Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 0.729,
+        "sqm": 796,
+        "title": "🏢 Xuân La – Tây Hồ | 161m² | 9 tầng + hầm | 16 căn hộ | full nội thất – vận hành sẵn 🔥",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/-xuan-la-tay-ho-161m-9-tang-ham-16-can-ho-full-noi-that-van-hanh-san--18623839.html"
+    },
+    {
+        "prop_id": 5129,
+        "address": ", Phường Tây Hồ , Hà Nội , Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 0.354,
+        "sqm": 74,
+        "title": "🔥 BÁN GẤP TOÀ CĂN HỘ DÒNG TIỀN – 8 TẦNG – XUÂN LA, TÂY HỒ 🔥 💰 Sản phẩm hiếm – khai thác",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/-xuan-la-tay-ho-161m-9-tang-ham-16-can-ho-full-noi-that-van-hanh-san--18623716.html"
+    },
+    {
+        "prop_id": 5130,
+        "address": "Đường Trung Văn , Phường Đại Mỗ , Hà Nội Đường Trung Văn, Phường Trung Văn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 9.3,
+        "sqm": 48,
+        "title": ":DT 48m2 _MT3,5m x NHỈNH 9 ĐỒNG TRUNG VĂN . PHÙNG KHOANG Ô TÔ QUA NHÀ #Ngõ nông Ô Tô qua",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-dt-48m2-mt3-5m-x-nhinh-9-dong-trung-van-phung-khoang-o-to-qua-nha-ngo-nong-o-to-qua-18588128.html"
+    },
+    {
+        "prop_id": 5131,
+        "address": "Đường Văn Phú , Phường Kiến Hưng , Hà Nội Đường Văn Phú, Phường Kiến Hưng, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 9.76,
+        "sqm": 35,
+        "title": "VĂN PHÚ _HÀ ĐÔNG _Ô TÔ _5 TẦNG _NHỈNH 9 ĐỒNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/an-phu-ha-dong-o-to-5-tang-nhinh-9-dong-18592679.html"
+    },
+    {
+        "prop_id": 5132,
+        "address": "Đường Nguyễn Văn Linh , Phường Long Biên , Hà Nội Đường Nguyễn Văn Linh, Phường Long Biên, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 15.0,
+        "sqm": 65,
+        "title": "Bán nhà Nguyễn van linh long biên HN 65m2 ngang 5.1m nhỉnh 15 tỷ nhà mới oto đô của",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-nguyen-van-linh-long-bien-hn-65m2-ngang-5-1m-nhinh-15-ty-nha-moi-oto-do-cua-18584480.html"
+    },
+    {
+        "prop_id": 5133,
+        "address": "Đường Ngô Gia Tự , Phường Việt Hưng , Hà Nội Đường Ngô Gia Tự, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 17.0,
+        "sqm": 89,
+        "title": "Bán đất Ngô gia tự long biên HN 98 m2 ngang 6m oto Vào đất nhỉnh 17 tỷ có thương lượng",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-ngo-gia-tu-long-bien-hn-98-m2-ngang-6m-oto-vao-dat-nhinh-17-ty-co-thuong-luong-18577890.html"
+    },
+    {
+        "prop_id": 5134,
+        "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 16.0,
+        "sqm": 50,
+        "title": "Bán nhà thanh am long biên HN 50m2 MT 3m oto Vào nhà 16 tỷ có thương lượng Nhà e mặt phô",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-thanh-am-long-bien-hn-50m2-mt-3m-oto-vao-nha-16-ty-co-thuong-luong-nha-e-mat-pho-18537913.html"
+    },
+    {
+        "prop_id": 5135,
+        "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.0,
+        "sqm": 60,
+        "title": "Bán nhà Thanh am Việt Hưng long biên HN 60m² MT4m 11tỷ Ô tô vào nhà 2thoang",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-thanh-am-viet-hung-long-bien-hn-60m-mt4m-11ty-o-to-vao-nha-2thoang-18520224.html"
+    },
+    {
+        "prop_id": 5136,
+        "address": "Đường Cổ Loa , Xã Thư Lâm , Hà Nội Đường Cổ Loa, Xã Thụy Lâm, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 70,
+        "title": "🔥 BÁN SHOPHOUSE CAO CẤP – CALYX RESIDENCE, ĐÔNG ANH 🔥",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-shophouse-du-an-calyx-residence-18608093.html"
+    },
+    {
+        "prop_id": 5137,
+        "address": "Đường Quang Trung , Phường Hà Đông , Hà Nội Đường Quang Trung, Phường Yết Kiêu, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 5.15,
+        "sqm": 60,
+        "title": "Nhượng căn hộ 2N full đồ nội thất có slot oto tại Thiên Niên Kỷ Hatay Millennium.",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/nhuong-can-ho-2n-full-do-noi-that-co-slot-oto-tai-thien-nien-ky-hatay-millennium--18616617.html"
+    },
+    {
+        "prop_id": 5138,
+        "address": "Đường Lương Thế Vinh , Phường Từ Liêm , Hà Nội Đường Lương Thế Vinh, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 0.9,
+        "sqm": 31,
+        "title": "THẬT 100% BÁN GẤP NHÀ XINH LƯƠNG THẾ VINH - MỄ TRÌ HN 30M MT 4,6M CHỈ 900TR",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/that-100-ban-gap-nha-xinh-luong-the-vinh-me-tri-hn-30m-mt-4-6m-chi-900tr-18616626.html"
+    },
+    {
+        "prop_id": 5139,
+        "address": "Đường Lương Thế Vinh , Phường Từ Liêm , Hà Nội Đường Lương Thế Vinh, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 1.2,
+        "sqm": 6012,
+        "title": "1.2 TỶ SỞ HỮU 60M² LƯƠNG THẾ VINH – CHIA 3 PHÒNG CHO THUÊ – DÒNG TIỀN SẴN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/1-2-ty-so-huu-60m-luong-the-vinh-chia-3-phong-cho-thue-dong-tien-san-18616810.html"
+    },
+    {
+        "prop_id": 5140,
+        "address": "Phố Hồng Tiến , Phường Bồ Đề , Hà Nội Phố Hồng Tiến, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 40.9,
+        "sqm": 120,
+        "title": "Biệt thự Hồng Tiến, Long Biên, 120m*5 tầng, 40,9 tỷ. BÁN MỌI GIÁ!",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-biet-thu-hong-tien-long-bien-120m-5-tang-43-99-ty-dang-cap-thuong-luu--18202691.html"
+    },
+    {
+        "prop_id": 5141,
+        "address": "Đường Trần Bình , Phường Từ Liêm , Hà Nội Đường Trần Bình, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 74,
+        "title": "Bán CH Mỹ Đình Plaza -138 Trần Bình. DT 74m2- 2 PN- 2 WC- Full NT đẹp. Chỉ ~7 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-ch-my-dinh-plaza-138-tran-binh-dt-74m2-2-pn-2-wc-full-nt-dep-nhinh-5-ty-16120882.html"
+    },
+    {
+        "prop_id": 5142,
+        "address": "Đường Nguyễn Văn Cừ , Phường Bồ Đề , Hà Nội Đường Nguyễn Văn Cừ, Phường Gia Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 55,
+        "title": "Ô tô đỗ cửa Nguyễn Văn Cừ, Long Biên, 55m*5T, 11,8 tỷ. TIỆN ÍCH!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/o-to-do-cua-nguyen-van-cu-long-bien-55m-5t-11-8-ty-tien-ich--18619380.html"
+    },
+    {
+        "prop_id": 5143,
+        "address": "Phố Đông Tác , Phường Kim Liên , Hà Nội Phố Đông Tác, Phường Kim Liên, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 14.9,
+        "sqm": 75,
+        "title": "Toà CHDV Đông Tác, 75m2*8T, MT 8M, 18 phòng KK, ngõ ô tô, đủ PCCC, dòng tiền 9%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-dong-tac-75m2-8t-mt-8m-18-phong-kk-ngo-o-to-du-pccc-dong-tien-9-nam--18529197.html"
+    },
+    {
+        "prop_id": 5144,
+        "address": "Đường Nguyễn Trãi , Phường Khương Đình , Hà Nội Đường Nguyễn Trãi, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 19.9,
+        "sqm": 98,
+        "title": "Toà CHDV Nguyễn Trãi, 98m2*7T, MT 5M, 24 phòng KK, đủ GPXD/PCCC, dòng tiền 8%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-nguyen-trai-98m2-7t-mt-5m-24-phong-kk-du-gpxd-pccc-dong-tien-8-nam--18529396.html"
+    },
+    {
+        "prop_id": 5145,
+        "address": "Đường Nguyễn Trãi , Phường Khương Đình , Hà Nội Đường Nguyễn Trãi, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 34.9,
+        "sqm": 170,
+        "title": "Toà CHDV Nguyễn Trãi, 170m2*7T, MT 8M, 36 phòng KK, ngõ ô tô, đủ PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-nguyen-trai-170m2-7t-mt-8m-36-phong-kk-ngo-o-to-du-pccc-dong-tien-7-nam--18535755.html"
+    },
+    {
+        "prop_id": 5146,
+        "address": "Đường Triều Khúc , Phường Thanh Xuân , Hà Nội Đường Triều Khúc, Phường Thanh Xuân Nam, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 15.9,
+        "sqm": 95,
+        "title": "Hiếm! Tòa CHDV Triều Khúc, 95m2*8T, MT 5M, 28 phòng KK, đủ GPXD/PCCC, dòng tiền 8%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-hiem-toa-chdv-trieu-khuc-80m2-9-tang-mt-5m-28-phong-kk-du-pccc-loi-nhuan-11-nam-14415098.html"
+    },
+    {
+        "prop_id": 5147,
+        "address": "Đường Yên Hòa , Phường Yên Hòa , Hà Nội Đường Yên Hòa, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 14.9,
+        "sqm": 75,
+        "title": "Toà CHDV Yên Hoà, 75m2*7T, MT 5M, 18 CH KK, 2 thoáng, sát phố, đủ PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-yen-hoa-75m2-7t-mt-5m-18-ch-kk-2-thoang-sat-pho-du-pccc-dong-tien-7-nam--18596797.html"
+    },
+    {
+        "prop_id": 5148,
+        "address": "Phố Nguyễn Đình Hoàn , Phường Cầu Giấy , Hà Nội Phố Nguyễn Đình Hoàn, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 361.0,
+        "sqm": 600,
+        "title": "Chuyển nhượng tòa nhà văn phòng phố Nguyễn Đình Hoàn, cầu giấy, Hà Nội, mặt tiền 21m",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chuyen-nhuong-toa-nha-pho-nguyen-dinh-hoan-cau-giay-ha-noi-mat-tien-21m-18610596.html"
+    },
+    {
+        "prop_id": 5149,
+        "address": "Đường Bát Khối , Phường Long Biên , Hà Nội Đường Bát Khối, Phường Long Biên, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 62,
+        "title": "BÁT KHỐI – MẢNH ĐẤT ĐẸP Ô TÔ TRÁNH ĐẦU TƯ CỰC TỐT",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/bat-khoi-manh-dat-dep-o-to-tranh-dau-tu-cuc-tot-18618250.html"
+    },
+    {
+        "prop_id": 5150,
+        "address": "Đường Nguyễn Văn Linh , Phường Long Biên , Hà Nội Đường Nguyễn Văn Linh, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 40,
+        "title": "Giảm sốc! Bán nhà 6 tầng thang máy gara ô tô Long biên - Hà nội nhỉnh 11 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/giam-soc-ban-nha-6-tang-thang-may-gara-o-to-long-bien-ha-noi-nhinh-11-ty-18597469.html"
+    },
+    {
+        "prop_id": 5151,
+        "address": "Đường Ngọc Thụy , Phường Bồ Đề , Hà Nội Đường Ngọc Thụy, Phường Ngọc Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.7,
+        "sqm": 66,
+        "title": "Nhà mới, Thang máy Ngọc Thụy, Long Biên, 66m*5T, 12,7 tỷ. GẦN Ô TÔ, Ở NGAY.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-moi-thang-may-ngoc-thuy-long-bien-66m-5t-12-7-ty-gan-o-to-o-ngay--18616946.html"
+    },
+    {
+        "prop_id": 5152,
+        "address": "Đường Cổ Linh , Phường Long Biên , Hà Nội Đường Cổ Linh, Phường Long Biên, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 8.9,
+        "sqm": 45,
+        "title": "Nhà mới Cổ Linh, Long Biên, 45m*5T, 8,9 tỷ. BÁN MỌI GIÁ!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-moi-co-linh-long-bien-45m-5t-8-9-ty-ban-moi-gia--18615290.html"
+    },
+    {
+        "prop_id": 5153,
+        "address": "Đường Hoàng Quốc Việt , Phường Nghĩa Đô , Hà Nội Đường Hoàng Quốc Việt, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 22.0,
+        "sqm": 55,
+        "title": "Bán Nhà Phân Lô ngõ 120 Hoàng Quốc Việt, 2 thoáng, DT sổ 55m, thực tế 76m, mặt tiền rộng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phan-lo-ngo-120-hoang-quoc-viet-2-thoang-dt-so-55m-thuc-te-76m-mat-tien-rong-18615248.html"
+    },
+    {
+        "prop_id": 5154,
+        "address": "Phố Bạch Mai , Phường Bạch Mai , Hà Nội Phố Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 6.5,
+        "sqm": 25,
+        "title": "6.35 TỶ-25/28M2- 5 TẦNG NGÕ NÔNG-BẠCH MAI-CHÙA LIÊN PHÁI-PHỐ HUẾ-HBT",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/5-75-ty-25-28m2-5-tang-ngo-nong-bach-mai-chua-lien-phai-pho-hue-hbt-17243909.html"
+    },
+    {
+        "prop_id": 5155,
+        "address": "Đường Ngọc Lâm , Phường Bồ Đề , Hà Nội Đường Ngọc Lâm, Phường Gia Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 21.0,
+        "sqm": 70,
+        "title": "Mặt phố Ngọc Lâm - Bất chấp đầu tư - Đối diện QH Vinhome tương lai cực sá",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-ngoc-lam-bat-chap-dau-tu-doi-dien-qh-vinhome-tuong-lai-cuc-sa-18385483.html"
+    },
+    {
+        "prop_id": 5156,
+        "address": "Đường Nguyễn Xiển , Phường Hoàng Liệt , Hà Nội Đường Nguyễn Xiển, Phường Đại Kim, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 6.75,
+        "sqm": 82,
+        "title": "Chung cư Nguyễn Xiển - Vinaconex toà mới nhất khu",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/chung-cu-nguyen-xien-vinaconex-toa-moi-nhat-khu-18434984.html"
+    },
+    {
+        "prop_id": 5157,
+        "address": "Đường Nguyễn Văn Huyên , Phường Cầu Giấy , Hà Nội Đường Nguyễn Văn Huyên, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 18.8,
+        "sqm": 50,
+        "title": "NGUYỄN VĂN HUYÊN - LÔ GÓC SÁT MẶT PHỐ - Ô TÔ TRÁNH NHAU - 50M 8 TẦNG THANG MÁY",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nguyen-van-huyen-lo-goc-sat-mat-pho-o-to-tranh-nhau-50m-8-tang-thang-may-18613219.html"
+    },
+    {
+        "prop_id": 5158,
+        "address": "Đường Bờ Sông , Phường Nghĩa Đô , Hà Nội Đường Bờ Sông, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 7.9,
+        "sqm": 34,
+        "title": "BÁN NHÀ CẦU GIẤY - DT 34M2 - 6 TẦNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-cau-giay-dt-34m2-6-tang-18612675.html"
+    },
+    {
+        "prop_id": 5159,
+        "address": "Đường Cổ Nhuế 2 , Phường Đông Ngạc , Hà Nội Đường Cổ Nhuế 2, Phường Cổ Nhuế 2, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 52,
+        "title": "Sốc💥💥 bán nhà siêu vip tại cổ nhuế , nhà đẹp chủ tu sửa rất cẩn thận",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/soc-ban-nha-sieu-vip-tai-co-nhue-nha-dep-chu-tu-sua-rat-can-than-18478355.html"
+    },
+    {
+        "prop_id": 5160,
+        "address": "Đường Giải Phóng , Phường Hoàng Mai , Hà Nội Đường Giải Phóng, Phường Hoàng Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 15.45,
+        "sqm": 63,
+        "title": "63 m2*4T, PHÂN LÔ GIẢI PHÓNG, HOÀNG MAI, Ô TÔ, KINH DOANH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/63-m2-4t-phan-lo-giai-phong-hoang-mai-o-to-kinh-doanh-18609917.html"
+    },
+    {
+        "prop_id": 5161,
+        "address": "Quốc lộ 21A , Xã Phú Cát , Hà Nội Quốc lộ 21A, Xã Hòa Thạch, Huyện Quốc Oai, Hà Nội (cũ)",
+        "price_bil_vnd": 2.4,
+        "sqm": 100,
+        "title": "Chính chủ tôi muốn bán lô đất hòa thạch 100m2 chỉ từ 2tỷ4 mặt tiền hơn 6met",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-toi-muon-ban-lo-dat-hoa-thach-100m2-chi-tu-2ty4-mat-tien-hon-6met-18534361.html"
+    },
+    {
+        "prop_id": 5162,
+        "address": "Đường Hòa Thạch , Xã Phú Cát , Hà Nội Đường Hòa Thạch, Xã Hòa Thạch, Huyện Quốc Oai, Hà Nội (cũ)",
+        "price_bil_vnd": 2.2,
+        "sqm": 100,
+        "title": "cần bán lô đất Phú cát 100m2 mặt tiền hơn 6m chỉ 2tỷ2",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-can-ban-lo-dat-phus-cat-100m2-mat-tien-hon-6m-chi-2ty2-18554223.html"
+    },
+    {
+        "prop_id": 5163,
+        "address": "Đường Thạch Bàn , Phường Long Biên , Hà Nội Đường Thạch Bàn, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.8,
+        "sqm": 70,
+        "title": "Bán nhà Thạch Bàn 70m. .4 tầng. Hơn 10 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-moi-thach-ban-70m-4-tang-hon-10-ty-18577984.html"
+    },
+    {
+        "prop_id": 5164,
+        "address": "Đường Thụy Khuê , Phường Tây Hồ , Hà Nội Đường Thụy Khuê, Phường Bưởi, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 7.8,
+        "sqm": 24,
+        "title": "Nhà Thuỵ Khuê 150m ra Hồ Tây 5 tầng nhà mới kính koong chỉ nhỉnh 7.x Tỷ( x trung học)",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-thuy-khue-150m-ra-ho-tay-5-tang-nha-moi-kinh-koong-chi-nhinh-7-x-ty-x-trung-hoc--18607644.html"
+    },
+    {
+        "prop_id": 5165,
+        "address": "Đường Hậu Ái , Xã Sơn Đồng , Hà Nội Đường Hậu Ái, Xã Vân Canh, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 45,
+        "title": "Bán nhanh gấp _TRẢ NỢ BANK, cực rẻ (rẻ hơn 15%)nhà 45m2, 5 tầng lô góc",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nhanh-gap-cuc-re-nha-45m2-5-tang-lo-goc-18431706.html"
+    },
+    {
+        "prop_id": 5166,
+        "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 7.1,
+        "sqm": 39,
+        "title": "Cần bán nhà 40m2, 5 tầng, nhà đẹp phố Thanh Am, Ngô Gia Tự - Long Biên",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/can-ban-nha-39m2-5-tang-du-do-pho-thanh-am-ngo-gia-tu-long-bien-18603609.html"
+    },
+    {
+        "prop_id": 5167,
+        "address": "Đường Phúc Lợi , Phường Phúc Lợi , Hà Nội Đường Phúc Lợi, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 82,
+        "title": "Bán nhanh Biệt Thự Phúc Lợi, căn góc 80m2 4 tầng ô tô đỗ cửa",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-nhanh-biet-thu-phuc-loi-can-goc-80m2-4-tang-o-to-do-cua-18603512.html"
+    },
+    {
+        "prop_id": 5168,
+        "address": "Đường Tân Bình , Xã Xuân Mai , Hà Nội Đường Tân Bình, Xã Nam Phương Tiến, Huyện Chương Mỹ, Hà Nội (cũ)",
+        "price_bil_vnd": 1.45,
+        "sqm": 80,
+        "title": "Rẻ, đẹp nhất Chương Mỹ DT 81,5m full thổ cư chỉ 1,45 tỷ, cách bến xe Yên nghĩa 10ph",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/re-dep-nhat-chuong-my-dt-81-5m-full-tho-cu-chi-1-45-ty-cach-ben-xe-yen-nghia-10ph-18491975.html"
+    },
+    {
+        "prop_id": 5169,
+        "address": "Đường An Bình , Phường Chương Mỹ , Hà Nội Đường An Bình, Thị trấn Chúc Sơn, Huyện Chương Mỹ, Hà Nội (cũ)",
+        "price_bil_vnd": 1.8,
+        "sqm": 80,
+        "title": "Trục Chính mặt đường Kinh Doanh Chương Mỹ Nhỉnh 1 tỷ 7 đến Nhỉnh 2 tỷ 1",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/truc-chinh-mat-duong-kinh-doanh-chuong-my-nhinh-1-ty-7-den-nhinh-2-ty-1-18491097.html"
+    },
+    {
+        "prop_id": 5170,
+        "address": "Đường Nguyễn Văn Linh , Phường Phúc Lợi , Hà Nội Đường Nguyễn Văn Linh, Phường Sài Đồng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 50,
+        "title": "Nhà trung tâm lô góc sài đồng kinh doanh văn phòng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-trung-tam-lo-goc-sai-dong-kinh-doanh-van-phong-18599069.html"
+    },
+    {
+        "prop_id": 5171,
+        "address": "Phố Xã Đàn , Phường Ô Chợ Dừa , Hà Nội Phố Xã Đàn, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 9.6,
+        "sqm": 40,
+        "title": "Bán nhà Xã Đàn 40m x 5 Tầng, ba gác, hai thoáng giá 9.6 tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-de-la-thanh-xa-dan-40m-x-5-tang-ba-gac-hai-thoang-gia-10-8-ty--18301457.html"
+    },
+    {
+        "prop_id": 5172,
+        "address": ", Xã An Khánh , Hà Nội , Xã An Khánh, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 7.1,
+        "sqm": 59,
+        "title": "Người nhà cần bán gấp 58,9m2 full thổ cư ô tô đỗ cửa gần hồ thôn Ngãi Cầu - An Khánh HN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nguoi-nha-can-ban-gap-58-9m2-full-tc-thon-ngai-cau-an-khanh-hn-18462377.html"
+    },
+    {
+        "prop_id": 5173,
+        "address": "Đường Quốc Lộ 3 , Xã Phúc Thịnh , Hà Nội Đường Quốc Lộ 3, Thị trấn Đông Anh, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 4.4,
+        "sqm": 37,
+        "title": "👉 HÀNG HIẾM NHÀ ĐẸP 5 TẦNG NHỈNH 4 TỶ TT. ĐÔNG ANH,HÀ NỘI",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-nha-dep-4-tang-ngo-rong-o-to-tranh-kem-4-ty-dong-anh-ha-noi-18538642.html"
+    },
+    {
+        "prop_id": 5174,
+        "address": "Đường Tây Hồ , Phường Tây Hồ , Hà Nội Đường Tây Hồ, Phường Quảng An, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 110.0,
+        "sqm": 314,
+        "title": "CHÍNH CHỦ BÁN NHÀ MẶT ĐƯỜNG TÂY HỒ, 314M2, BỂ BƠI, THÁNG MÁY, HĐ THUÊ DÀI HẠN 350TR/THÁNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-mat-duong-tay-ho-314m2-be-boi-thang-may-hop-dong-thue-dai-han-350tr--14798086.html"
+    },
+    {
+        "prop_id": 5175,
+        "address": ", Xã Thiên Lộc , Hà Nội , Xã Đại Mạch, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 17.62,
+        "sqm": 235,
+        "title": "Đất trung tâm thôn Mạch Lũng, Đông Anh ngay gần chân cầu Thượng Cát",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-trung-tam-thon-mach-lung-dong-anh-ngay-gan-chan-cau-thuong-cat-18513011.html"
+    },
+    {
+        "prop_id": 5176,
+        "address": "Đường Nguyễn Chính , Phường Hoàng Mai , Hà Nội Đường Nguyễn Chính, Phường Tân Mai, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 9.5,
+        "sqm": 40,
+        "title": "Bán nhà Tân Mai - 40m² – 5 tầng – thang máy - ngõ ô tô - kinh doanh đỉnh - nhỉnh 9đ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-tan-mai-40m-5-tang-thang-may-ngo-o-to-kinh-doanh-dinh-nhinh-9d-18492266.html"
+    },
+    {
+        "prop_id": 5177,
+        "address": "Đường La Phù , Xã An Khánh , Hà Nội Đường La Phù, Xã An Khánh, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 12.3,
+        "sqm": 59,
+        "title": "Bán chung cư mini tại la phù an khánh hà nội 7 tâng thang máy",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/ban-chung-cu-mini-tai-la-phu-an-khanh-ha-noi-7-tang-thang-may-18469437.html"
+    },
+    {
+        "prop_id": 5178,
+        "address": "Đường Nam Cường , Phường Dương Nội , Hà Nội Đường Nam Cường, Phường Dương Nội, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 38.4,
+        "sqm": 180,
+        "title": "HƠN 30 TỶ ! BIỆT THỰ AN VƯỢNG DƯƠNG NỘI , 180M GẦN CÔNG VIÊN VÀ AEON HÀ ĐÔNG",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/hon-30-ty-biet-thu-an-vuong-duong-noi-180m-gan-cong-vien-va-aeon-ha-dong-18624906.html"
+    },
+    {
+        "prop_id": 5179,
+        "address": "Phố Đội cấn , Phường Ngọc Hà , Hà Nội Phố Đội cấn, Phường Ngọc Hà, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 7.5,
+        "sqm": 160,
+        "title": "Bán nhà ngõ 135 Đội Cấn 32mx 5 tầng 7,5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-ngo-135-doi-can-32mx-5-tang-7-5-ty-18625985.html"
+    },
+    {
+        "prop_id": 5180,
+        "address": "Đường Lê Hữu Trác , Phường Dương Nội , Hà Nội Đường Lê Hữu Trác, Phường Dương Nội, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 30.0,
+        "sqm": 200,
+        "title": "{Chủ cần bán} Biệt thự Sol Lake Villa đẹp long lanh 200m2, mặt tiền 10m, giá 30 tỷ",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/-chu-can-ban-biet-thu-sol-lake-villa-dep-long-lanh-200m2-mat-tien-10m-gia-30-ty-18615474.html"
+    },
+    {
+        "prop_id": 5181,
+        "address": "Đường Trịnh Văn Bô , Phường Xuân Phương , Hà Nội Đường Trịnh Văn Bô, Phường Xuân Phương, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 17.5,
+        "sqm": 61,
+        "title": "Chỉ 17.5 tỷ có ngay căn Liền Kề VP Trung ương Đảng và Báo Nhân dân. Ôto dừng đỗ. Vỉa hè",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-lien-ke-can-bo-vp-trung-uong-dang-va-bao-nhan-dan-phan-lo-oto-tranh-dung-do-via-he-17783353.html"
+    },
+    {
+        "prop_id": 5182,
+        "address": "Phố Lạc Trung , Phường Hai Bà Trưng , Hà Nội Phố Lạc Trung, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.5,
+        "sqm": 50,
+        "title": "Kế Lạc Trung-Dân xây,an ninh tốt-50m2-9 tỷ 19",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ke-lac-trung-dan-xay-an-ninh-tot-50m2-9-ty-19-18626151.html"
+    },
+    {
+        "prop_id": 5183,
+        "address": "Đường Minh Khai , Phường Vĩnh Tuy , Hà Nội Đường Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.2,
+        "sqm": 50,
+        "title": "Ngõ thông,dân trí cao-Minh Khai-50m2-9 tỷ 2",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ngo-thong-dan-tri-cao-minh-khai-50m2-9-ty-2-18626969.html"
+    },
+    {
+        "prop_id": 5184,
+        "address": "Phố Nhân Hòa , Phường Thanh Xuân , Hà Nội Phố Nhân Hòa, Phường Thanh Xuân, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 12.7,
+        "sqm": 45,
+        "title": "🏡 NHÀ ĐẸP NHÂN HÒA - SÁT PHỐ - 7 NGỦ DÒNG TIỀN 240TR/NĂM - 45M2 x 6 TẦNG - 12.7 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-5m-ra-ngo-o-to-nhan-hoa-45m-6-tang-7-ngu-hon-13-75-ty--18354141.html"
+    },
+    {
+        "prop_id": 5185,
+        "address": "Phố Vũ Hữu , Phường Thanh Xuân , Hà Nội Phố Vũ Hữu, Phường Thanh Xuân Bắc, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 32.9,
+        "sqm": 101,
+        "title": "Mặt phố Thanh Xuân, 102m2, mt 5.5m, tương lai toà 7 tầng, nhỉnh 32 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-thanh-xuan-102m2-mt-5-5m-tuong-lai-toa-7-tang-nhinh-32-ty-18625322.html"
+    },
+    {
+        "prop_id": 5186,
+        "address": "Đường Lê Quang Đạo , Phường Từ Liêm , Hà Nội Đường Lê Quang Đạo, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 102.0,
+        "sqm": 770,
+        "title": "Căn Penthuhouse The Matrix One Mỹ Đình Hà Nội",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/can-penthuhouse-the-matrix-one-my-dinh-ha-noi-18628023.html"
+    },
+    {
+        "prop_id": 5187,
+        "address": "Phố Kim Ngưu , Phường Vĩnh Tuy , Hà Nội Phố Kim Ngưu, Phường Thanh Lương, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.5,
+        "sqm": 38,
+        "title": "Bán nhà Phố Minh Khai, Kim Ngưu,Dt 38m2 x 5 tầng ô tô cách 10m, Giá: 9,5 tỷ( có bơt)",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-minh-khai-kim-nguu-dt-38m2-x-5-tang-o-to-cach-10m-gia-9-5-ty-co-bot--18628021.html"
+    },
+    {
+        "prop_id": 5188,
+        "address": "Đường Cổ Đông , Xã Đoài Phương , Hà Nội Đường Cổ Đông, Phường Cổ Đông, Thị xã Sơn Tây, Hà Nội (cũ)",
+        "price_bil_vnd": 3.03,
+        "sqm": 100,
+        "title": "ĐẤT HOÀ LẠC, THẠCH THẤT 100M,ĐƯỜNG 2 XE CÔNG, NGAY SÁT TUYẾN METRO - HOÀ LẠC, NHỈNH 3 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-nen-gia-dau-tu-trai-ho-100m-2-8-ty-hoa-lac-18307711.html"
+    },
+    {
+        "prop_id": 5189,
+        "address": "Phố Tây Sơn , Phường Kim Liên , Hà Nội Phố Tây Sơn, Phường Khương Thượng, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 10.05,
+        "sqm": 50,
+        "title": "Bán toà CHDV Tây Sơn ngõ thông gần ô tô gần ĐH Thuỷ lợi 50m2*6T, TM, 10P KK, PCCC",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-chdv-tay-son-ngo-thong-gan-o-to-gan-dh-thuy-loi-50m2-6t-tm-10p-kk-pccc-18203939.html"
+    },
+    {
+        "prop_id": 5190,
+        "address": "Đường Nguyễn Trãi , Phường Thanh Xuân , Hà Nội Đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 10.28,
+        "sqm": 56,
+        "title": "Bán toà CHDV Nguyễn Trãi sát phố, ngõ 3 gác đối diện ĐH Hà Nội 56m2*6T 14PN, PCCC",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/co-hoi-vang-ban-toa-chdv-moi-gan-ktqd-44m2-5-tang-9pn-dt600tr-nam-pccc-thong-tu-tung-15610545.html"
+    },
+    {
+        "prop_id": 5191,
+        "address": "Đường Hoàng Mai , Phường Tương Mai , Hà Nội Đường Hoàng Mai, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 12.6,
+        "sqm": 78,
+        "title": "Bán cắt lỗ! Toà CHDV phố Hoàng Mai, ngõ ô tô thông tứ tung gần ĐH NEU 78m2*6T, TM, 14PN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-chdv-vinh-tuy-lo-goc-mat-tien-7m-ngo-thong-gan-dh-hubt-78m2-6t-tm-15pn-18269963.html"
+    },
+    {
+        "prop_id": 5192,
+        "address": "Phố Xã Đàn , Phường Đống Đa , Hà Nội Phố Xã Đàn, Phường Nam Đồng, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 10.05,
+        "sqm": 50,
+        "title": "Toà CHDV Xã Đàn ngõ nông sát phố gần ĐH Y HN 50m2*6T 10 phòng xây mới cẩn thận, PCCC đủ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-chdv-truong-dinh-ngo-thong-gan-pho-kd-50m2-5t-9pn-dt720tr-nam-gan-neu-pccc-chuan-17616915.html"
+    },
+    {
+        "prop_id": 5193,
+        "address": "Phố Trần Quốc Hoàn , Phường Cầu Giấy , Hà Nội Phố Trần Quốc Hoàn, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 16.5,
+        "sqm": 40,
+        "title": "PHÂN LÔ TRẦN QUỐC HOÀN, ĐH NGOẠI NGỮ OTO TRÁNH NGÕ THÔNG KINH DOANH, 40m, 4 Tầng, 16.5 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/phan-lo-tran-quoc-hoan-canh-dh-ngoai-ngu-oto-tranh-kinh-doanh-sat-pho-40m-mt-3-6m-13-ty-15432715.html"
+    },
+    {
+        "prop_id": 5194,
+        "address": "Phố Đội cấn , Phường Ngọc Hà , Hà Nội Phố Đội cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 18.8,
+        "sqm": 68,
+        "title": "ĐỘI CẤN, 2 MẶT TIỀN, TÒA 8 TẦNG Ở & CHO THUÊ 60 Tr, OTO ĐỖ CỬA, 68m MT 5.5m 18.8 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/doi-can-2-mat-tien-toa-8-tang-o-cho-thue-60-tr-oto-do-cua-68m-mt-5-5m-20-8-ty-18287245.html"
+    },
+    {
+        "prop_id": 5195,
+        "address": "Đường Phạm Văn Đồng , Phường Nghĩa Đô , Hà Nội Đường Phạm Văn Đồng, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 19.5,
+        "sqm": 35,
+        "title": "MẶT PHỐ PHẠM VĂN ĐỒNG, AN BÌNH CITY, VỈA HÈ 8m, 35m, 8 TẦNG THANG MÁY MT 6m 19.5 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-pham-van-dong-an-binh-city-via-he-8m-35m-8-tang-thang-may-mt-6m-19-5-ty-18266786.html"
+    },
+    {
+        "prop_id": 5196,
+        "address": "Đường Láng Hạ , Phường Láng , Hà Nội Đường Láng Hạ, Phường Láng Hạ, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 59,
+        "title": "Bán nhà Láng Hạ - Hơn 11 Tỷ - DT 59m2 - thang máy, 5 tầng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-ngo-kinh-doanh-cau-giay-hon-12-ty-dt-60m-mat-tien-6m-o-to-18442199.html"
+    },
+    {
+        "prop_id": 5197,
+        "address": "Đường Hoàng Hoa Thám , Phường Ngọc Hà , Hà Nội Đường Hoàng Hoa Thám, Phường Vĩnh Phúc, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 55,
+        "title": "Hơn 12 Tỷ CCMN Vĩnh Phúc - Hoàng Hoa Thám, Lô góc 55m, 6 tầng thang máy",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-nguyen-khanh-toan-nhinh-14-ty-61m-5-tang-de-lai-noi-that-cuc-dep-18442060.html"
+    },
+    {
+        "prop_id": 5198,
+        "address": "Đường Xuân Thủy , Phường Cầu Giấy , Hà Nội Đường Xuân Thủy, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 40,
+        "title": "[12.5 Tỷ] Nhà Phân Lô Xuân Thủy - Lô góc 40m - 5 tầng - ô tô tránh",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-ngo-kinh-doanh-lang-ha-hon-13-ty-dt-55m-vua-kinh-doanh-vua-o-o-to-18442404.html"
+    },
+    {
+        "prop_id": 5199,
+        "address": "Phố Trần Thái Tông , Phường Cầu Giấy , Hà Nội Phố Trần Thái Tông, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 10.2,
+        "sqm": 55,
+        "title": "Bán nhà Ngõ 35 Trần thái tông - 10.2 Tỷ - DT 55m - mặt tiền 6m - Ngõ nông gần ô tô",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/lo-goc-2-mat-ngo-van-cao-kinh-doanh-hon-16-ty-50m-mat-tien-6m-o-to-tranh-18442448.html"
+    },
+    {
+        "prop_id": 5201,
+        "address": ", Xã Kim Anh , Hà Nội , Xã Minh Phú, Huyện Sóc Sơn, Hà Nội (cũ)",
+        "price_bil_vnd": 10.0,
+        "sqm": 234,
+        "title": "BÁN 234M, MT 9M TRỤC CHÍNH KINH DOANH THANH SƠN, KIM ANH. GIÁ ĐẦU TƯ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-234m-mt-9m-truc-chinh-kinh-doanh-thanh-son-kim-anh-gia-dau-tu-18620458.html"
+    },
+    {
+        "prop_id": 5203,
+        "address": "Phố Lạc Trung , Phường Vĩnh Tuy , Hà Nội Phố Lạc Trung, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 6.2,
+        "sqm": 35,
+        "title": "Bán nhà Lạc Trung 35m2 nhà đẹp ngõ thoáng vị trí đẹp đủ tiện ích 6.2 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-lac-trung-35m2-nha-dep-ngo-thoang-vi-tri-dep-du-tien-ich-6-2-ty-18620697.html"
+    },
+    {
+        "prop_id": 5204,
+        "address": "Phố Lạc Trung , Phường Vĩnh Tuy , Hà Nội Phố Lạc Trung, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 14.5,
+        "sqm": 52,
+        "title": "Bán nhà Khương Trung 52m2 nhà đẹp mặt tiền rộng ô tô đỗ cửa khu dân trí cao 14.5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-khuong-trung-52m2-nha-dep-mat-tien-rong-o-to-do-cua-khu-dan-tri-cao-14-5-ty-18620702.html"
+    },
+    {
+        "prop_id": 5205,
+        "address": "Phố Bồ Đề , Phường Bồ Đề , Hà Nội Phố Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 9.0,
+        "sqm": 30,
+        "title": "Bán nhà Bồ Đề 30m2 dân xây Ô Tô Tránh đỗ trước cửa nhà 9 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-bo-de-30m2-dan-xay-o-to-tranh-do-truoc-cua-nha-9-ty-18492396.html"
+    },
+    {
+        "prop_id": 5206,
+        "address": "Đường Kim Chung , Xã Thiên Lộc , Hà Nội Đường Kim Chung, Xã Kim Chung, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 5.6,
+        "sqm": 47,
+        "title": "🌺 LÔ GÓC 2 MẶT TIỀN - VIEW HỒ ĐIỀU HÒA SIÊU ĐẸP 🌺",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-lo-goc-2-mat-tien-view-ho-dieu-hoa-sieu-dep--18627826.html"
+    },
+    {
+        "prop_id": 5207,
+        "address": "Đường Ngọc Lâm , Phường Bồ Đề , Hà Nội Đường Ngọc Lâm, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 8.9,
+        "sqm": 36,
+        "title": "🔥BÁN NHÀ HÓT NHẤT NGỌC LÂM – LÔ GÓC 3 THOÁNG – 5 PHÚT SANG PHỐ CỔ – HIẾM CÓ KHÓ TÌM 🔥50M",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-ban-nha-long-bien-kv-nam-duong-dt78m-mt6-7m-4-tang-12-ty-200tr-o-to-tranh-o-suon-18141065.html"
+    },
+    {
+        "prop_id": 5208,
+        "address": "Đường Nguyễn Văn Cừ , Phường Bồ Đề , Hà Nội Đường Nguyễn Văn Cừ, Phường Gia Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 14.5,
+        "sqm": 60,
+        "title": "Khuôn tiền hiếm 14.x tỷ - Đất mặt ngõ 640 nguyễn văn cừ, vỉa hè 3 oto tránh kinh doanh",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/khuon-tien-hiem-14-x-ty-dat-mat-ngo-640-nguyen-van-cu-via-he-3-oto-tranh-kinh-doanh-18627764.html"
+    },
+    {
+        "prop_id": 5209,
+        "address": "Đường Hồ Tùng Mậu , Phường Từ Liêm , Hà Nội Đường Hồ Tùng Mậu, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 7.9,
+        "sqm": 38,
+        "title": "HỒ TÙNG MẬU-DÂN XÂY CHẮC CHẮN_ CÁCH ĐƯỜNG OTO TRÁNH 20M",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ho-tung-mau-dan-xay-chac-chan-cach-duong-oto-tranh-20m-17958916.html"
+    },
+    {
+        "prop_id": 5210,
+        "address": "Đường Hồ Tùng Mậu , Phường Từ Liêm , Hà Nội Đường Hồ Tùng Mậu, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 9.345,
+        "sqm": 35,
+        "title": "HỒ TÙNG MẬU – NHÀ DÂN XÂY – CÁCH 1 NHÀ RA Ô TÔ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ho-tung-mau-nha-dan-xay-cach-1-nha-ra-o-to-18293728.html"
+    },
+    {
+        "prop_id": 5211,
+        "address": "Đường Hồ Tùng Mậu , Phường Từ Liêm , Hà Nội Đường Hồ Tùng Mậu, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 7.89,
+        "sqm": 36,
+        "title": "HỒ TÙNG MẬU – PHÂN LÔ – SÁT Ô TÔ – HÀNG HIẾM",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ho-tung-mau-phan-lo-sat-o-to-hang-hiem-18293740.html"
+    },
+    {
+        "prop_id": 5212,
+        "address": "Đường Lê Quang Đạo , Phường Từ Liêm , Hà Nội Đường Lê Quang Đạo, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 8.356,
+        "sqm": 35,
+        "title": "SÂN VẬN ĐỘNG MỸ ĐÌNH – NHÀ DÂN XÂY – NỞ HẬU – FULL NỘI THẤT XỊN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/san-van-dong-my-dinh-nha-dan-xay-no-hau-full-noi-that-xin-18328688.html"
+    },
+    {
+        "prop_id": 5213,
+        "address": "Đường Hồ Tùng Mậu , Phường Từ Liêm , Hà Nội Đường Hồ Tùng Mậu, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 9.123,
+        "sqm": 40,
+        "title": "HỒ TÙNG MẬU – Ô TÔ VÀO NHÀ – 40M – DÂN XÂY 4 TẦNG – GIÁ CỰC MỀM",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ho-tung-mau-o-to-vao-nha-40m-dan-xay-4-tang-gia-cuc-mem-18542489.html"
+    },
+    {
+        "prop_id": 5214,
+        "address": "Đường Lai Xá , Xã Hoài Đức , Hà Nội Đường Lai Xá, Xã Di Trạch, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 5.68,
+        "sqm": 35,
+        "title": "HIẾM – LAI XÁ – Ô TÔ ĐỖ SÁT NHÀ – NHỈNH 5 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-lai-xa-o-to-do-sat-nha-nhinh-5-ty-18543462.html"
+    },
+    {
+        "prop_id": 5215,
+        "address": "Đường Lai Xá , Xã Hoài Đức , Hà Nội Đường Lai Xá, Xã Di Trạch, Huyện Hoài Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 6.68,
+        "sqm": 40,
+        "title": "LAI XÁ-Ô TÔ VF3 VÀO TẬN CỬA – LÔ GÓC 3 THOÁNG – NHÀ ĐẸP Ở LUÔN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/lai-xa-o-to-vf3-vao-tan-cua-lo-goc-3-thoang-nha-dep-o-luon-18474061.html"
+    },
+    {
+        "prop_id": 5216,
+        "address": "Đường Lương Thế Vinh , Phường Đại Mỗ , Hà Nội Đường Lương Thế Vinh, Phường Trung Văn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 10.59,
+        "sqm": 70,
+        "title": "HIẾM – LƯƠNG THẾ VINH – 70M – MT 4.5M – Ô TÔ SÁT NHÀ – TIỀM NĂNG LÊN 6 TẦNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-luong-the-vinh-70m-mt-4-5m-o-to-sat-nha-tiem-nang-len-6-tang-18538796.html"
+    },
+    {
+        "prop_id": 5217,
+        "address": "Đường Lương Thế Vinh , Phường Đại Mỗ , Hà Nội Đường Lương Thế Vinh, Phường Trung Văn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 10.59,
+        "sqm": 66,
+        "title": "TRUNG VĂN-LƯƠNG THẾ VINH – 70M – MT 4.5M – Ô TÔ SÁT NHÀ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/trung-van-luong-the-vinh-70m-mt-4-5m-o-to-sat-nha-18538935.html"
+    },
+    {
+        "prop_id": 5218,
+        "address": ", Xã Gia Lâm , Hà Nội , Xã Kiêu Kỵ, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 5.3,
+        "sqm": 59,
+        "title": "Siêu đẹp, siêu rẻ - Đất trung tâm Gia Lâm 60m Kiêu Kị đương oto thông",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/sieu-dep-sieu-re-dat-trung-tam-gia-lam-60m-kieu-ki-duong-oto-thong-18149352.html"
+    },
+    {
+        "prop_id": 5219,
+        "address": "Đường Việt Hưng , Phường Việt Hưng , Hà Nội Đường Việt Hưng, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.267,
+        "sqm": 47,
+        "title": "🏡 Nhà mới Việt Hưng – Long Biên – 5 tầng – oto đỗ cửa- nhỉnh 7 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-nha-dep-duc-giang-long-bien-58m-5-tang-gia-7-3-ty-18268066.html"
+    },
+    {
+        "prop_id": 5220,
+        "address": "Đường Võ Chí Công , Phường Phú Thượng , Hà Nội Đường Võ Chí Công, Phường Phú Thượng, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 96.6,
+        "sqm": 230,
+        "title": "Bán liền kề, biệt thự Ciputra chỉ từ 43 tỷ view công viên 65ha, dt 120m2 đến 900m2",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-lien-ke-biet-thu-ciputra-chi-tu-43-ty-view-cong-vien-65ha-dt-120m2-den-900m2-18064113.html"
+    },
+    {
+        "prop_id": 5221,
+        "address": "Đường Nguyễn Văn Huyên , Phường Phú Thượng , Hà Nội Đường Nguyễn Văn Huyên, Phường Xuân Tảo, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 92.0,
+        "sqm": 230,
+        "title": "Bán liền kề, biệt thự Khu Ngoại Giao Đoàn 100m2 đến 427m2 giá tốt",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-lien-ke-biet-thu-khu-ngoai-giao-doan-100m2-den-427m2-gia-tot-17377797.html"
+    },
+    {
+        "prop_id": 5222,
+        "address": "Đường Phạm Văn Đồng , Phường Xuân Đỉnh , Hà Nội Đường Phạm Văn Đồng, Phường Xuân Đỉnh, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 21.5,
+        "sqm": 55,
+        "title": "Bán nhà 7 tầng đường Phạm Văn Đồng, cạnh KĐT Ciputra, lô góc 54,5m2 hướng Đông Nam",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-7-tang-duong-pham-van-dong-canh-kdt-ciputra-lo-goc-54-5m2-huong-dong-nam-18091355.html"
+    },
+    {
+        "prop_id": 5223,
+        "address": "Đường Nguyễn Trãi , Phường Thanh Xuân , Hà Nội Đường Nguyễn Trãi, Phường Thanh Xuân, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 92,
+        "title": "7TỶ CHUNG CƯ MỚI TINH,LÔ GÓC 92 M2/3P.NGỦ/2VS-FULL NỘI THẤT NGÃ TƯ SỞ-NGAY CẠNH VICOM Q.TX",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/cuc-hiem-7tyx-chung-cu-moi-tinh-lo-goc-90m2-3p-ngu-2vs-full-noi-that-nga-tu-so-thanh-xuan-18221477.html"
+    },
+    {
+        "prop_id": 5224,
+        "address": "Đường Cổ Linh , Phường Long Biên , Hà Nội Đường Cổ Linh, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 6.0,
+        "sqm": 36,
+        "title": "6TỶ HƠN NHÀ LÔ GÓC NGÕ Ô TÔ TRUNG TÂM THẠCH BÀN RẤT GẦN CẦU VĨNH TUY ,TTTM AEON ,CÔNG VIÊN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/6ty-hon-tt-viet-hung-long-bien-nha-dep-xay-moi-6tx45m2-sau-1-ra-pho-mt-4m-phong-thuy-dep--18131811.html"
+    },
+    {
+        "prop_id": 5225,
+        "address": "Phố Trần Quốc Toản , Phường Cửa Nam , Hà Nội Phố Trần Quốc Toản, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội (cũ)",
+        "price_bil_vnd": 11.9,
+        "sqm": 45,
+        "title": "Bán nhà phố Trần Quốc Toản 45m, 4 tầng, lô góc thoáng sáng, giá chào 11.9tỷ",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-tran-quoc-toan-45m-4-tang-lo-goc-thoang-sang-gia-chao-11-9ty-18527182.html"
+    },
+    {
+        "prop_id": 5226,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 230.0,
+        "sqm": 268,
+        "title": "🔥 CẬP NHẬT QUỸ CĂN BIỆT THỰ KĐT VƯỜN ĐÀO – TÂY HỒ – HÀ NỘI – RẤT GẦN HỒ T",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/-cap-nhat-quy-can-biet-thu-kdt-vuon-dao-tay-ho-ha-noi-rat-gan-ho-t-18269160.html"
+    },
+    {
+        "prop_id": 5227,
+        "address": "Đường Tô Ngọc Vân , Phường Tây Hồ , Hà Nội Đường Tô Ngọc Vân, Phường Quảng An, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 100.0,
+        "sqm": 100,
+        "title": "QUỸ NHÀ ĐẸP TÂY HỒ – THANG MÁY – Ô TÔ – GẦN HỒ TÂY",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/quy-nha-dep-tay-ho-thang-may-o-to-gan-ho-tay-18626753.html"
+    },
+    {
+        "prop_id": 5228,
+        "address": "Đường Phúc Lợi , Phường Phúc Lợi , Hà Nội Đường Phúc Lợi, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 7.4,
+        "sqm": 36,
+        "title": "🔥 HIẾM PHÚC LỢI – Ô TÔ ĐỖ CỬA – NHÀ 5 TẦNG – NGÕ NÔNG – Ở SƯỚNG 🔥",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-hiem-phuc-loi-o-to-do-cua-nha-5-tang-ngo-nong-o-suong--18627415.html"
+    },
+    {
+        "prop_id": 5229,
+        "address": "Phố Bồ Đề , Phường Bồ Đề , Hà Nội Phố Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.0,
+        "sqm": 50,
+        "title": "HƠN 9 TỶ, 50M2 ĐẤT PHỐ BỒ ĐỀ, Ô TÔ VÀO ĐẤT, NGÕ THÔNG PHỐ HỒNG TIẾN, GIÁ ĐẦU TƯ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/hon-9-ty-50m2-dat-pho-bo-de-o-to-vao-dat-ngo-thong-pho-hong-tien-gia-dau-tu-18614341.html"
+    },
+    {
+        "prop_id": 5230,
+        "address": "Đường Cầu Giấy , Phường Cầu Giấy , Hà Nội Đường Cầu Giấy, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 12.8,
+        "sqm": 45,
+        "title": "BÁN NHÀ CẦU GIẤY 45 M GIÁ NHỈNH 12TỶ NHÀ ĐẸP KINH DOANH GẦN OHOS TIỆN ÍCH FULL",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-cau-giay-45-m-gia-nhinh-12ty-nha-dep-kinh-doanh-gan-ohos-tien-ich-full-18627334.html"
+    },
+    {
+        "prop_id": 5231,
+        "address": "Phố Phan Kế Bính , Phường Ngọc Hà , Hà Nội Phố Phan Kế Bính, Phường Cống Vị, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 13.0,
+        "sqm": 42,
+        "title": "BÁN NHÀ ĐẸP - PHAN KẾ BÍNH - BA ĐÌNH - 42/50 M- 5 TẦNG - MẶT TIỀN 5.2 M- GIÁ 13 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-dep-phan-ke-binh-ba-dinh-42-50-m-5-tang-mat-tien-5-2-m-gia-13-ty-18627286.html"
+    },
+    {
+        "prop_id": 5232,
+        "address": "Đường Võ Chí Công , Phường Cầu Giấy , Hà Nội Đường Võ Chí Công, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 16.8,
+        "sqm": 65,
+        "title": "HIẾM NHÀ ĐẸP - VÕ CHÍ CÔNG - CẦU GIẤY - 61/ 65M - 6 TẦNG - MT 5,6M - 16,8 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-nha-dep-vo-chi-cong-cau-giay-61-65m-6-tang-mt-5-6m-16-8-ty-18627115.html"
+    },
+    {
+        "prop_id": 5233,
+        "address": "Đường Trần Duy Hưng , Phường Yên Hòa , Hà Nội Đường Trần Duy Hưng, Phường Trung Hòa, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 31.4,
+        "sqm": 70,
+        "title": "SIÊU ĐẸP - TRẦN DUY HƯNG - CẦU GIẤY - 70M - 8 TẦNG - MT 4.2 M - GIÁ 31.4 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-dep-tran-duy-hung-cau-giay-70m-8-tang-mt-4-2-m-gia-31-4-ty-18627157.html"
+    },
+    {
+        "prop_id": 5234,
+        "address": "Đường Đê La Thành , Phường Giảng Võ , Hà Nội Đường Đê La Thành, Phường Giảng Võ, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 17.68,
+        "sqm": 55,
+        "title": "BÁN NHÀ - ĐÊ LA THÀNH - BA ĐÌNH - 55M - 4 TẦNG - MẶT TIỀN 4 M - 17,68 TỶ SỔ ĐỎ CHÍNH CHỦ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-de-la-thanh-ba-dinh-55m-4-tang-mat-tien-4-m-17-68-ty-so-do-chinh-chu-18623513.html"
+    },
+    {
+        "prop_id": 5235,
+        "address": "Đường Trần Phú , Phường Hà Đông , Hà Nội Đường Trần Phú, Phường Văn Quán, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 9.9,
+        "sqm": 45,
+        "title": "BÁN NHÀ TRẦN PHÚ HÀ ĐÔNG-LÔ GÓC Ô TÔ TRÁNH 2 BÊN - KINH DOANH -45M2 4 TẦNG-CHỈ NHỈNH 9 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-tran-phu-ha-dong-lo-goc-o-to-tranh-kinh-doanh-phan-lo-40m2-4-tang-gia-11-ty-18125247.html"
+    },
+    {
+        "prop_id": 5236,
+        "address": "Đường Linh Đàm , Phường Hoàng Liệt , Hà Nội Đường Linh Đàm, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 16.8,
+        "sqm": 60,
+        "title": "Đất phân lô ô tô tránh, vỉa hè kinh doanh, Kđt Linh Đàm",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-phan-lo-o-to-tranh-via-he-kinh-doanh-kdt-linh-dam-17517168.html"
+    },
+    {
+        "prop_id": 5237,
+        "address": "Đường Kim Giang , Phường Thanh Liệt , Hà Nội Đường Kim Giang, Phường Thanh Liệt, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 7.15,
+        "sqm": 31,
+        "title": "Bán nhà riêng chính chủ 31m2 phố Kim Giang,Linh Đàm",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-rieng-chinh-chu-31m2-pho-kim-giang-thanh-liet-17665297.html"
+    },
+    {
+        "prop_id": 5238,
+        "address": "Đường Cổ Linh , Phường Long Biên , Hà Nội Đường Cổ Linh, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.5,
+        "sqm": 70,
+        "title": "Bán nhà đường Cổ Linh 70m 4 tầng 2 thoáng ô tôi 7 chỗ nhỉnh 10 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-duong-co-linh-70m-4-tang-2-thoang-o-toi-7-cho-nhinh-10-ty-18616893.html"
+    },
+    {
+        "prop_id": 5239,
+        "address": "Phố Hàng Bài , Phường Cửa Nam , Hà Nội Phố Hàng Bài, Phường Hàng Bài, Quận Hoàn Kiếm, Hà Nội (cũ)",
+        "price_bil_vnd": 1215.0,
+        "sqm": 450,
+        "title": "Bán khách sạn Phố Cổ 450m 9 tầng 2 hầm MT10m",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-khach-san-pho-co-450m-9-tang-2-ham-mt10m-18616855.html"
+    },
+    {
+        "prop_id": 5240,
+        "address": "Đường Mỹ Đình , Phường Từ Liêm , Hà Nội Đường Mỹ Đình, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 6.0,
+        "sqm": 31,
+        "title": "Bán nhà riêng Phố Mỹ Đình, 31m2, 4 tầng, MT 3,5m, nhỉnh 6 tỷ- Cực hiếm",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-rieng-pho-my-dinh-31m2-4-tang-mt-3-5m-nhinh-6-ty-cuc-hiem-18615123.html"
+    },
+    {
+        "prop_id": 5241,
+        "address": "Đường Hồ Tùng Mậu , Phường Phú Diễn , Hà Nội Đường Hồ Tùng Mậu, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 8.7,
+        "sqm": 42,
+        "title": "Bán nhà riêng Phố Hồ Tùng Mậu, 42m2, 5 tầng, gần phố, nhỉnh 8 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-rieng-pho-ho-tung-mau-42m2-5-tang-gan-pho-nhinh-8-ty-18620634.html"
+    },
+    {
+        "prop_id": 5242,
+        "address": "Đường Xuân Thủy , Phường Cầu Giấy , Hà Nội Đường Xuân Thủy, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 35,
+        "title": "Bức tranh đẹp CẦU Giấy - giá êm -- Hàng đập hộp",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/buc-tranh-dep-cau-giay-gia-em-hang-dap-hop-18625508.html"
+    },
+    {
+        "prop_id": 5243,
+        "address": "Đường Tản Lĩnh , Xã Suối Hai , Hà Nội Đường Tản Lĩnh, Xã Tản Lĩnh, Huyện Ba Vì, Hà Nội (cũ)",
+        "price_bil_vnd": 3.3,
+        "sqm": 600,
+        "title": "Tôi Cần bán đất Tản Lĩnh, Ba Vì: DT 600m2, có 150m2 đất ở, chỉ 3.3 Tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/toi-can-ban-dat-tan-linh-ba-vi-dt-600m2-co-150m2-dat-o-chi-3-3-ty-18494050.html"
+    },
+    {
+        "prop_id": 5244,
+        "address": "Phố Thái Hà , Phường Đống Đa , Hà Nội Phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 31.3,
+        "sqm": 73,
+        "title": "Bán Nhà Phân Lô Thái Hà - Đống Đa- 73M MT 5.2 Giá 31.3 tỷ Hiếm.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-phan-lo-thai-ha-dong-da-73m-mt-5-2-gia-31-3-ty-hiem--18145022.html"
+    },
+    {
+        "prop_id": 5245,
+        "address": "Đường Nguyễn Văn Cừ , Phường Bồ Đề , Hà Nội Đường Nguyễn Văn Cừ, Phường Gia Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 15.8,
+        "sqm": 100,
+        "title": "Nhà mới chìa khóa trao tay Nguyễn Văn Cừ, Long Biên, 100m*6T, 15,8 tỷ. THANG MÁY!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-moi-chia-khoa-trao-tay-nguyen-van-cu-long-bien-100m-6t-15-8-ty-thang-may--18624107.html"
+    },
+    {
+        "prop_id": 5246,
+        "address": "Đường Văn Hội , Phường Đông Ngạc , Hà Nội Đường Văn Hội, Phường Đức Thắng, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 3538.0,
+        "sqm": 122,
+        "title": "Bán tòa nhà mặt phố Văn Hộ: DT 122M2, MT 5m, 6 Tầng + 1 Hầm, Cho thuê gần 200tr, Gía 29 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-mat-pho-van-ho-dt-122m2-mt-5m-6-tang-1-ham-cho-thue-gan-200tr-gia-29-ty-18619719.html"
+    },
+    {
+        "prop_id": 5247,
+        "address": "Đường Thanh Am , Phường Việt Hưng , Hà Nội Đường Thanh Am, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 40,
+        "title": "Bán nhà thanh am Việt Hưng Long Biên HN 40m² MT3.5m nhỉnh 12tỷ lô góc Oto Chánh đô xe đêm",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-thanh-am-viet-hung-long-bien-hn-40m-mt3-5m-nhinh-12ty-lo-goc-oto-chanh-do-xe-dem-18520214.html"
+    },
+    {
+        "prop_id": 5248,
+        "address": "Đường Chu Huy Mân , Phường Long Biên , Hà Nội Đường Chu Huy Mân, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 54,
+        "title": "🏠 Bán nhà siêu phẩm long biên hn54m² ,Mặt Tiền 3,8m. 5 Tầng Oto vào nhà 12xx tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-ban-nha-sieu-pham-long-bien-hn54m-mat-tien-3-8m-5-tang-oto-vao-nha-12xx-ty-18508190.html"
+    },
+    {
+        "prop_id": 5249,
+        "address": "Đường Lương Thế Vinh , Phường Đại Mỗ , Hà Nội Đường Lương Thế Vinh, Phường Trung Văn, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 7.6,
+        "sqm": 38,
+        "title": "Bán nhà Mặt Phố Lương Thế Vinh, Nam Từ Liêm, 38m, 5 tầng kinh doanh sầm uất 7.6 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-mat-pho-luong-the-vinh-nam-tu-liem-38m-5-tang-kinh-doanh-sam-uat-7-6-ty-18618898.html"
+    },
+    {
+        "prop_id": 5250,
+        "address": "Đường Minh Khai , Phường Vĩnh Tuy , Hà Nội Đường Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.5,
+        "sqm": 34,
+        "title": "Quận Hai Bà Trưng 6Tầng ThangMáy 3Ngủ Nhỉnh 9tỷ TươngLai 1 mặt phố,1 mặtngõ cách ôto 20m",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/quan-hai-ba-trung-6tang-thangmay-3ngu-nhinh-9ty-tuonglai-1-mat-pho-1-matngo-cach-oto-20m-18571042.html"
+    },
+    {
+        "prop_id": 5251,
+        "address": "Đường Tiên Kha , Xã Phúc Thịnh , Hà Nội Đường Tiên Kha, Xã Tiên Dương, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 3.05,
+        "sqm": 36,
+        "title": "💲TC 3 tỷ nhập khẩu Tiên Dương ,Đông Anh ( Phúc Thịnh mới)( tặng nhà c4)",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-tc-3-ty-nhap-khau-tien-duong-dong-anh-phuc-thinh-moi-tang-nha-c4--18431328.html"
+    },
+    {
+        "prop_id": 5252,
+        "address": "Đường Ngọc Lâm , Phường Bồ Đề , Hà Nội Đường Ngọc Lâm, Phường Ngọc Lâm, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 8.9,
+        "sqm": 35,
+        "title": "Tôi chủ bán nhà 5tầng phố cổ quận Long biên",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toi-chu-ban-nha-5tang-pho-co-quan-long-bien-17880216.html"
+    },
+    {
+        "prop_id": 5253,
+        "address": "Đường Thụy Khuê , Phường Tây Hồ , Hà Nội Đường Thụy Khuê, Phường Bưởi, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 21.6,
+        "sqm": 85,
+        "title": "Toà CHDV Thụy Khuê, 85m2*7T, MT 5M, 22 phòng KK, 2 thoáng, đủ GPXD/PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-thuy-khue-85m2-7t-mt-5m-22-phong-kk-2-thoang-du-gpxd-pccc-dong-tien-7-nam--17870593.html"
+    },
+    {
+        "prop_id": 5254,
+        "address": "Đường Hồ Ba Mẫu , Phường Văn Miếu - Quốc Tử Giám , Hà Nội Đường Hồ Ba Mẫu, Phường Khâm Thiên, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 34.9,
+        "sqm": 150,
+        "title": "Toà CHDV Hồ Ba Mẫu, 150m2*8T, MT 7.1M, 28 căn hộ 1N1K, đủ GPXD/PCCC, dòng tiền 7%/năm!",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-ho-ba-mau-150m2-8t-mt-7-1m-28-can-ho-1n1k-du-gpxd-pccc-dong-tien-7-nam--18535169.html"
+    },
+    {
+        "prop_id": 5255,
+        "address": "Đường Khương Trung , Phường Khương Đình , Hà Nội Đường Khương Trung, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 14.9,
+        "sqm": 70,
+        "title": "Toà CHDV Khương Trung, 70m2*7T, MT 5.6M, lô góc, 17 phòng KK, đủ PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-khuong-trung-70m2-7t-mt-5-6m-lo-goc-17-phong-kk-du-pccc-dong-tien-7-nam--18535505.html"
+    },
+    {
+        "prop_id": 5256,
+        "address": "Đường Hoàng Quốc Việt , Phường Nghĩa Đô , Hà Nội Đường Hoàng Quốc Việt, Phường Nghĩa Tân, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 26.9,
+        "sqm": 145,
+        "title": "Toà CHDV Hoàng Quốc Việt, 145m2*7T, MT 6M, 35 PKK, ngõ ô tô, đủ PCCC, dòng tiền ~7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-hoang-quoc-viet-145m2-7t-mt-6m-35-pkk-ngo-o-to-du-pccc-dong-tien-7-nam--17691830.html"
+    },
+    {
+        "prop_id": 5257,
+        "address": "Đường Minh Khai , Phường Bạch Mai , Hà Nội Đường Minh Khai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 14.9,
+        "sqm": 65,
+        "title": "Toà CHDV Minh Khai, 65m2*6T, MT 5.5M, 18 phòng KK, ngõ thông, đủ PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-minh-khai-65m2-6t-mt-5-5m-18-phong-kk-ngo-thong-du-pccc-dong-tien-7-nam--18529497.html"
+    },
+    {
+        "prop_id": 5258,
+        "address": "Phố Vũ Ngọc Phan , Phường Láng , Hà Nội Phố Vũ Ngọc Phan, Phường Láng Hạ, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 25.9,
+        "sqm": 110,
+        "title": "Toà CHDV Vũ Ngọc Phan, 110m2*8T, MT 5M, 28 phòng KK, ngõ 3M, đủ PCCC, dòng tiền 7%/năm!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/toa-chdv-vu-ngoc-phan-110m2-8t-mt-5m-28-phong-kk-ngo-3m-du-pccc-dong-tien-7-nam--18529158.html"
+    },
+    {
+        "prop_id": 5259,
+        "address": "Đường Cầu Bây , Phường Phúc Lợi , Hà Nội Đường Cầu Bây, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.5,
+        "sqm": 40,
+        "title": "Nhà mới, xe 16C đỗ cửa Đường 5, Long Biên, 40m*6T, 11,5 tỷ. THANG MÁY, Ở NGAY!",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-moi-xe-16c-do-cua-duong-5-long-bien-40m-6t-11-5-ty-thang-may-o-ngay--18617031.html"
+    },
+    {
+        "prop_id": 5260,
+        "address": "Đường Bát Phúc , Xã Ô Diên , Hà Nội Đường Bát Phúc, Xã Tân Lập, Huyện Đan Phượng, Hà Nội (cũ)",
+        "price_bil_vnd": 9.6,
+        "sqm": 80,
+        "title": "Cần bán -Đất phân lô - sổ thô cư giá Đầu tư- Diện tích 80m2 -Mặt tiền , hậu 5m( Trong khu",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/can-ban-dat-phan-lo-so-tho-cu-gia-dau-tu-dien-tich-80m2-mat-tien-hau-5m-trong-khu-18613685.html"
+    },
+    {
+        "prop_id": 5261,
+        "address": "Đường Phúc La - Văn Phú , Phường Hà Đông , Hà Nội Đường Phúc La - Văn Phú, Phường Phúc La, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 2.15,
+        "sqm": 35,
+        "title": "Bán nhà tầng 1 MB 35m2 – MT 5m - DT sử dụng 60m2,GI 2,15tỷ. CT2B KĐT Xa La – Hà Đông.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-can-ho-kinh-doanh-tang-1-ct2b-khu-do-thi-xa-la-ha-dong--14247794.html"
+    },
+    {
+        "prop_id": 5262,
+        "address": "Đường Giải Phóng , Phường Hoàng Mai , Hà Nội Đường Giải Phóng, Phường Thịnh Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 8.68,
+        "sqm": 36,
+        "title": "NHÀ ĐẸP GIẢI PHÓNG - 6T THANG MÁY - FULL NỘI THẤT - NGÕ Ô TÔ THÔNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-giai-phong-6t-thang-may-full-noi-that-ngo-o-to-thong-18431826.html"
+    },
+    {
+        "prop_id": 5263,
+        "address": "Đường Lạc Long Quân , Phường Tây Hồ , Hà Nội Đường Lạc Long Quân, Phường Tây Hồ, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 86.0,
+        "sqm": 170,
+        "title": "Mặt Đường Lạc Long Quân, 170m-1T, Mặt Tiền 6m, 86tỷ, VIEW HỒ TÂY, Lotte Mall",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-duong-lac-long-quan-170m-1t-mat-tien-6m-86ty-view-ho-tay-lotte-mall-18610171.html"
+    },
+    {
+        "prop_id": 5264,
+        "address": "Phố Thái Hà , Phường Đống Đa , Hà Nội Phố Thái Hà, Phường Trung Liệt, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 16.0,
+        "sqm": 60,
+        "title": "Nhà đẹp ở ngay phố Thái Hà, ô tô đỗ cửa, nhà tự xây,2 thoáng trước sau, gần mặt phố.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-o-ngay-pho-thai-ha-o-to-do-cua-nha-tu-xay-2-thoang-truoc-sau-gan-mat-pho--18200223.html"
+    },
+    {
+        "prop_id": 5265,
+        "address": "Phố Vương Thừa Vũ , Phường Khương Đình , Hà Nội Phố Vương Thừa Vũ, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 29.52,
+        "sqm": 72,
+        "title": "GĐ CC bán nhà mặt phố Vương Thừa Vũ, Thanh Xuân, HN",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/gd-cc-ban-nha-mat-pho-vuong-thua-vu-thanh-xuan-hn-18587072.html"
+    },
+    {
+        "prop_id": 5266,
+        "address": "Đường Quang Trung , Phường Hà Đông , Hà Nội Đường Quang Trung, Phường Quang Trung, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 19.0,
+        "sqm": 75,
+        "title": "Mặt phố Quang Trung đối diện viện Đa Khoa 5 tầng 75m mặt tiền 5m 19 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/mat-pho-quang-trung-doi-dien-vien-da-khoa-5-tang-75m-mat-tien-5m-19-ty-17955626.html"
+    },
+    {
+        "prop_id": 5267,
+        "address": "Phố Huỳnh Thúc Kháng , Phường Láng , Hà Nội Phố Huỳnh Thúc Kháng, Phường Láng Thượng, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 7.0,
+        "sqm": 70,
+        "title": "7 TỶ CHUNG CƯ MỚI TINH MẶT PHỐ HUỲNH THÚC KHÁNG, LÔ GÓC -FULL NỘI THẤT- DÂN TRÍ CAO",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/can-goc-sieu-thoang-view-truc-dien-huynh-thuc-khang-canh-cong-vien-thu-le-18484364.html"
+    },
+    {
+        "prop_id": 5268,
+        "address": "Đường Phạm Văn Đồng , Phường Nghĩa Đô , Hà Nội Đường Phạm Văn Đồng, Phường Nghĩa Đô, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 32.5,
+        "sqm": 65,
+        "title": "chính chủ cần bán nhà đẹp phố phạm văn đồng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-can-ban-nha-dep-pho-pham-van-dong-18541676.html"
+    },
+    {
+        "prop_id": 5269,
+        "address": "Đường Kim Mã , Phường Ngọc Hà , Hà Nội Đường Kim Mã, Phường Ngọc Hà, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 7.5,
+        "sqm": 30,
+        "title": "Chính chủ bán nhà Kim Mã, Ba Đình - 30m/ 6 tầng/ 7.5 tỷ - hiện đang cho thuê 20tr/ tháng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-kim-ma-ba-dinh-30m-6-tang-7-5-ty-hien-dang-cho-thue-20tr-thang-18539510.html"
+    },
+    {
+        "prop_id": 5270,
+        "address": "Đường Quang Trung , Phường Hà Đông , Hà Nội Đường Quang Trung, Phường Văn Quán, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 10.8,
+        "sqm": 51,
+        "title": "Quỹ căn hộ dịch vụ, nhà dòng tiền giá 10 đến 40 tỷ. Khu vực Hà Đông Mỗ Lao Văn Quán",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/quy-can-ho-dich-vu-nha-dong-tien-gia-10-den-40-ty-khu-vuc-ha-dong-mo-lao-van-quan-18304343.html"
+    },
+    {
+        "prop_id": 5271,
+        "address": "Đường Tân Triều , Phường Thanh Liệt , Hà Nội Đường Tân Triều, Xã Tân Triều, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 10.3,
+        "sqm": 40,
+        "title": "Quỹ căn hộ dịch vụ, nhà dòng tiền giá 10 đến 40 tỷ. Khu vực Yên Xá Tân Triều Triều Khúc",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/quy-can-ho-dich-vu-nha-dong-tien-gia-10-den-40-ty-khu-vuc-yen-xa-tan-trieu-trieu-khuc-18304666.html"
+    },
+    {
+        "prop_id": 5272,
+        "address": "Đường Định Công , Phường Thanh Xuân , Hà Nội Đường Định Công, Phường Thanh Xuân, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 13.9,
+        "sqm": 56,
+        "title": "Quỹ căn hộ dịch vụ, nhà dòng tiền giá 10 đến 40 tỷ. Khu vực Thanh Xuân dọc trục Nguyễn Trã",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/quy-can-ho-dich-vu-nha-dong-tien-gia-10-den-40-ty-khu-vuc-thanh-xuan-doc-truc-nguyen-tra-18304963.html"
+    },
+    {
+        "prop_id": 5273,
+        "address": "Đường Tây Hồ , Phường Tây Hồ , Hà Nội Đường Tây Hồ, Phường Quảng An, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 75.0,
+        "sqm": 193,
+        "title": "CHÍNH CHỦ BÁN TÒA NHÀ 6 TẦNG ĐƯỜNG TÂY HỒ - QUẢNG AN, 193M2, ĐANG CHO THUÊ 250TR/THÁNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-toa-nha-6-tang-duong-tay-ho-quang-an-193m2-dang-cho-thue-250tr-thang-7768603.html"
+    },
+    {
+        "prop_id": 5274,
+        "address": "Đường Lê Trọng Tấn , Phường Dương Nội , Hà Nội Đường Lê Trọng Tấn, Phường La Khê, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 50,
+        "title": "12 tỷ phân lô vỉa hè La Khê , nhà đẹp 5 tầng ở luôn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/12-ty-phan-lo-via-he-la-khe-nha-dep-5-tang-o-luon-15454770.html"
+    },
+    {
+        "prop_id": 5275,
+        "address": "Tỉnh lộ 76 , Xã Hồng Sơn , Hà Nội Tỉnh lộ 76, Xã Hồng Sơn, Huyện Mỹ Đức, Hà Nội (cũ)",
+        "price_bil_vnd": 1.6,
+        "sqm": 97,
+        "title": "🔥 BÁN MẢNH ĐẤT ĐẸP – NGAY NHÀ VĂN HOÁ – GẦN HỒ QUAN SƠN, HỒNG SƠN, MỸ ĐỨC, HÀ NỘI 🔥",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/-ban-manh-dat-dep-ngay-nha-van-hoa-gan-ho-quan-son-hong-son-my-duc-ha-noi--18624996.html"
+    },
+    {
+        "prop_id": 5276,
+        "address": "Đường Ngọc Lâm , Phường Bồ Đề , Hà Nội Đường Ngọc Lâm, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 19.45,
+        "sqm": 41,
+        "title": "NGỌC LÂM, LONG BIÊN - HÀNG HIẾM TRONG TẦM GIÁ 19 TỶ, 7 TẦNG THANG MÁY, Ô TÔ TRÁNH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-pho-ngoc-lam-hang-hiem-trong-tam-gia-19-ty-7-tang-thang-may-o-to-tranh-18620624.html"
+    },
+    {
+        "prop_id": 5277,
+        "address": "Đường Hoàng Như Tiếp , Phường Bồ Đề , Hà Nội Đường Hoàng Như Tiếp, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 19.4,
+        "sqm": 40,
+        "title": "BÁN NHÀ GẦN CẦU CHƯƠNG DƯƠNG 40M2 7T THANG MÁY, Ô TÔ TRÁNH - CHỈ 1X TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/trung-tam-bo-de-long-bien-40m2-7t-thang-may-o-to-tranh-full-noi-that-chi-1x-ty-18623695.html"
+    },
+    {
+        "prop_id": 5278,
+        "address": ", Xã Thuận An , Hà Nội , Xã Kim Sơn, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 5.85,
+        "sqm": 100,
+        "title": "Bán đất 100m2 tại Linh Quy Đông , Phú Sơn đường trải nhựa ô tô 7 chỗ chạy thông giá 5.85tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-100m2-tai-linh-quy-dong-phu-son-duong-trai-nhua-o-to-7-cho-chay-thong-gia-5-7-ty-16924049.html"
+    },
+    {
+        "prop_id": 5279,
+        "address": "Đường Đức Diễn , Phường Phú Diễn , Hà Nội Đường Đức Diễn, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 17.9,
+        "sqm": 60,
+        "title": "Bán nhà ĐỨC DIỄN. MẶT NGÕ, Oto tránh dừng đỗ. Nhà đẹp 7 tầng THANG MÁY, Nội thất long lanh",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-duc-dien-mat-ngo-oto-tranh-dung-do-nha-dep-7-tang-thang-may-noi-that-long-lanh-18147409.html"
+    },
+    {
+        "prop_id": 5280,
+        "address": "Đường Thành Thái , Phường Cầu Giấy , Hà Nội Đường Thành Thái, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 6.79,
+        "sqm": 67,
+        "title": "Bán căn hộ toà N06 THÀNH THÁI KĐT Mới Dịch Vọng. Tầng trung, 2 Ngủ, 2 WC. Nhà đẹp, ở ngay",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/ban-can-ho-toa-n06-thanh-thai-kdt-moi-dich-vong-tang-trung-2-ngu-2-wc-nha-dep-o-ngay-18536117.html"
+    },
+    {
+        "prop_id": 5281,
+        "address": "Đường Thụy Phương , Phường Đông Ngạc , Hà Nội Đường Thụy Phương, Phường Đông Ngạc, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 8.7,
+        "sqm": 50,
+        "title": "Bán đất THUỴ PHƯƠNG. Ngõ thông, oto vào đất. GẦN HỒ, gần hồ. Thửa đất đẹp.",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-thuy-phuong-ngo-thong-oto-vao-dat-gan-ho-gan-ho-thua-dat-dep--18342677.html"
+    },
+    {
+        "prop_id": 5282,
+        "address": "Đường Phúc Diễn , Phường Xuân Phương , Hà Nội Đường Phúc Diễn, Phường Phương Canh, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 8.85,
+        "sqm": 30,
+        "title": "Bán lô đất hiếm còn sót lại PHÚC DIỄN, Phương Canh. Phân lô Cán bộ, oto tránh, dừng đỗ.",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-lo-dat-hiem-con-sot-lai-phuc-dien-phuong-canh-phan-lo-can-bo-oto-tranh-dung-do--18581223.html"
+    },
+    {
+        "prop_id": 5283,
+        "address": "Đường Hồ Tùng Mậu , Phường Xuân Phương , Hà Nội Đường Hồ Tùng Mậu, Phường Phương Canh, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 45,
+        "title": "Bán nhà Hồ Tùng Mậu, Phúc Diễn. Phân lô, Oto tránh, dừng đỗ. Vào nhà. Lô góc 2 mặt đường.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-ho-tung-mau-phuc-dien-phan-lo-oto-tranh-dung-do-vao-nha-lo-goc-2-mat-duong--17365106.html"
+    },
+    {
+        "prop_id": 5284,
+        "address": "Đường Võ Nguyên Giáp , Xã Phúc Thịnh , Hà Nội Đường Võ Nguyên Giáp, Xã Bắc Hồng, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 3.5,
+        "sqm": 91,
+        "title": "Đón sóng Vin bắc hồng 91m Bắc Hồng , Phúc Thịnh , đường thông ô tô Rộng 4m",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/don-song-vin-bac-hong-91m-bac-hong-phuc-thinh-duong-thong-o-to-rong-4m-18627555.html"
+    },
+    {
+        "prop_id": 5285,
+        "address": "Đường Phú Cát , Xã Phú Cát , Hà Nội Đường Phú Cát, Xã Phú Cát, Huyện Quốc Oai, Hà Nội (cũ)",
+        "price_bil_vnd": 3.1,
+        "sqm": 100,
+        "title": "BÁN ĐẤT VAI RÉO, PHÚ CÁT, HOÀ LẠC - LÔ GÓC 100M, MT6M, 3,1 TỶ KHU TIỀM NĂNG TĂNG GIÁ MẠNH",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-vai-reo-phu-cat-lo-goc-100m-mt6m-vi-tri-tiem-nang-tang-gia-manh-18391140.html"
+    },
+    {
+        "prop_id": 5286,
+        "address": "Phố Phương Mai , Phường Kim Liên , Hà Nội Phố Phương Mai, Phường Phương Mai, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 18.6,
+        "sqm": 51,
+        "title": "Mặt đường chính chủ khu Phương Mai - Kim Liên, lô góc, mặt tiền lớn, vỉa hè 2 bên.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chinh-chu-ban-nha-dat-so-56-mat-duong-ven-song-lu-48m2-mt-8m-19-6-ty--18342575.html"
+    },
+    {
+        "prop_id": 5287,
+        "address": "Đường 19 tháng 5 , Phường Hà Đông , Hà Nội Đường 19 tháng 5, Phường Văn Quán, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 14.0,
+        "sqm": 70,
+        "title": "CẦN BÁN GẤP ĐẤT KĐT VĂN QUÁN LÔ GÓC 70M2 MT 5M GIÁ ĐẦU TƯ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/can-ban-gap-dat-kdt-van-quan-lo-goc-70m2-mt-5m-gia-dau-tu-18578506.html"
+    },
+    {
+        "prop_id": 5288,
+        "address": "Đường Yên Xá , Phường Thanh Liệt , Hà Nội Đường Yên Xá, Xã Tân Triều, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 10.2,
+        "sqm": 46,
+        "title": "CCMN Tân triều ,yên xá ,căn góc ,xây mới ,11p kk ,full nội thất ,pccc Giá 10.2 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ccmn-tan-trieu-yen-xa-can-goc-xay-moi-11p-kk-full-noi-that-pccc-gia-10-2-ty-18611554.html"
+    },
+    {
+        "prop_id": 5289,
+        "address": "Đường Tân Triều , Phường Thanh Liệt , Hà Nội Đường Tân Triều, Xã Tân Triều, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 12.5,
+        "sqm": 50,
+        "title": "DOANH THU KHỦNG ,VỊ TRÍ ĐẸP ,CĂN CCMN TỔNG CỤC 5 ,16P KK Giá 12.5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/doanh-thu-khung-vi-tri-dep-can-ccmn-tong-cuc-5-16p-kk-gia-12-5-ty-18611718.html"
+    },
+    {
+        "prop_id": 5290,
+        "address": "Đường Triều Khúc , Phường Thanh Xuân , Hà Nội Đường Triều Khúc, Phường Thanh Xuân Nam, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 28.0,
+        "sqm": 120,
+        "title": "🏠 QUÁ ĐỈNH .BÁN TOÀ CCMN NGÕ 68 TRIỀU KHÚC 115M VỚI 45PKK ,DT CỤC KHỦNG GIÁ 28 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-qua-dinh-ban-toa-ccmn-ngo-68-trieu-khuc-115m-voi-45pkk-dt-cuc-khung-gia-28-ty-18616777.html"
+    },
+    {
+        "prop_id": 5291,
+        "address": "Đường Phạm Văn Đồng , Phường Nghĩa Đô , Hà Nội Đường Phạm Văn Đồng, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 24.0,
+        "sqm": 78,
+        "title": "ĐẤT PHẠM VĂN ĐỒNG, AN BÌNH CITY, NGÕ THÔNG OTO TRÁNH KINH DOANH SÁT PHỐ, 78m MT 6m 24 Tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/dat-pham-van-dong-an-binh-city-ngo-thong-oto-tranh-kinh-doanh-sat-pho-78m-mt-6m-22-ty-18266818.html"
+    },
+    {
+        "prop_id": 5292,
+        "address": "Phố Phó Đức Chính , Phường Ba Đình , Hà Nội Phố Phó Đức Chính, Phường Trúc Bạch, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 12.0,
+        "sqm": 32,
+        "title": "VỚI PHÂN KHÚC 12 TỶ CÓ NHÀ CỰC ĐẸP TRÊN PHỐ CỔ - PHÓ ĐỨC CHÍNH 32M2 - 5 TẦNG - 5M MT- HIẾM",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/voi-phan-khuc-12-ty-co-nha-cuc-dep-tren-pho-co-pho-duc-chinh-32m2-5-tang-5m-mt-hiem-18220919.html"
+    },
+    {
+        "prop_id": 5293,
+        "address": "Phố Nguyên Hồng , Phường Láng , Hà Nội Phố Nguyên Hồng, Phường Láng Hạ, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 43.5,
+        "sqm": 70,
+        "title": "BÁN TÒA NHÀ NGUYÊN HỒNG 70M2 - 8.5 TẦNG XÂY MỚI - 5M MẶT TIỀN - VỈA HÈ ÔTÔ TRÁNH - 43.5 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-nguyen-hong-70m2-8-5-tang-xay-moi-5m-mat-tien-via-he-oto-tranh-43-5-ty-18205938.html"
+    },
+    {
+        "prop_id": 5294,
+        "address": "Phố Giang Văn Minh , Phường Giảng Võ , Hà Nội Phố Giang Văn Minh, Phường Giảng Võ, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 19.5,
+        "sqm": 55,
+        "title": "HIẾM 19.5 TỶ!! GARA Ô TÔ PHỐ GIANG VĂN MINH - 55M2 - 6M MẶT TIỀN - 5 TẦNG - 2 MẶT THOÁNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-19-5-ty-gara-o-to-pho-giang-van-minh-55m2-6m-mat-tien-5-tang-2-mat-thoang-18624139.html"
+    },
+    {
+        "prop_id": 5295,
+        "address": "Đường Đàm Quang Trung , Phường Bồ Đề , Hà Nội Đường Đàm Quang Trung, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.85,
+        "sqm": 40,
+        "title": "BÁN NHÀ ĐÀM QUANG TRUNG 40M , DÂN XÂY GARA Ô TÔ , THANG MÁY CHỈ HƠN 11 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-dam-quang-trung-40m-dan-xay-gara-o-to-thang-may-chi-hon-11-ty-18244101.html"
+    },
+    {
+        "prop_id": 5296,
+        "address": "Phố Bồ Đề , Phường Bồ Đề , Hà Nội Phố Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 12.8,
+        "sqm": 45,
+        "title": "Bán nhà Bồ Đề để chuyển lên Penthouses,dt 45m2 , xe thông tứ tung ,2 thoáng,nhỉnh 12 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-bo-de-de-chuyen-len-penthouses-dt-45m2-xe-thong-tu-tung-2-thoang-nhinh-12-ty-18205874.html"
+    },
+    {
+        "prop_id": 5297,
+        "address": ", Xã Yên Bài , Hà Nội , Xã Thạch Hòa, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 2.14,
+        "sqm": 100,
+        "title": "ĐẤT LÁNG HÒA LẠC , 100M, MT6,8M, GIÁ 2,14 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-lang-hoa-lac-100m-mt6-8m-gia-2-14-ty-18451487.html"
+    },
+    {
+        "prop_id": 5298,
+        "address": "Đường Quốc lộ 21 , Xã Hạ Bằng , Hà Nội Đường Quốc lộ 21, Xã Bình Yên, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.7,
+        "sqm": 100,
+        "title": "ĐẤT HÒA LẠC, CẠNH KHU CÔNG NGHỆ CAO, 100M2, MT5,6M, GIÁ 3,7 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-hoa-lac-canh-khu-cong-nghe-cao-100m2-mt5-6m-gia-3-7-ty-18618176.html"
+    },
+    {
+        "prop_id": 5299,
+        "address": ", Xã Hạ Bằng , Hà Nội , Xã Bình Yên, Huyện Thạch Thất, Hà Nội (cũ)",
+        "price_bil_vnd": 3.12,
+        "sqm": 123,
+        "title": "ĐẤT NỀN LÁNG HÒA LẠC, 124M, MT6M, GIÁ 3,12 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/dat-nen-lang-hoa-lac-124m-mt6m-gia-3-12-ty-18389792.html"
+    },
+    {
+        "prop_id": 5300,
+        "address": "Đường Đông Dư Thượng , Xã Bát Tràng , Hà Nội Đường Đông Dư Thượng, Xã Đông Dư, Huyện Gia Lâm, Hà Nội (cũ)",
+        "price_bil_vnd": 14.6,
+        "sqm": 125,
+        "title": "Lô đất view hồ điều hoà - Vỉa hè Oto tránh - DT 125m2 mt 7m - 14.x tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/lo-dat-view-ho-dieu-hoa-via-he-oto-tranh-dt-125m2-mt-7m-14-x-ty-18627843.html"
+    },
+    {
+        "prop_id": 5301,
+        "address": "Đường Bằng Lăng , Phường Phúc Lợi , Hà Nội Đường Bằng Lăng, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 350.0,
+        "sqm": 800,
+        "title": "Bán dinh thự Bằng Lăng Vinhomes Riverside 800m2 ngã ba sông hoàn thiện đẹp",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-dinh-thu-bang-lang-vinhomes-riverside-800m2-nga-ba-song-hoan-thien-dep-18411216.html"
+    },
+    {
+        "prop_id": 5302,
+        "address": "Đường Anh Đào , Phường Phúc Lợi , Hà Nội Đường Anh Đào, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 115.0,
+        "sqm": 315,
+        "title": "Bán gấp biệt thự Anh Đào Vinhomes Riverside lô góc nhà thô giá 115 tỷ",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-gap-biet-thu-anh-dao-vinhomes-riverside-lo-goc-nha-tho-gia-115-ty-18410391.html"
+    },
+    {
+        "prop_id": 5303,
+        "address": "Đường Nguyệt Quế , Phường Phúc Lợi , Hà Nội Đường Nguyệt Quế, Phường Phúc Lợi, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 88.0,
+        "sqm": 324,
+        "title": "Bán biệt thự đơn lập Nguyệt Quế Vinhomes The Harmony 324m2 gần hồ 12ha",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-biet-thu-don-lap-nguyet-que-vinhomes-the-harmony-324m2-gan-ho-12ha-18416020.html"
+    },
+    {
+        "prop_id": 5304,
+        "address": "Đường Lê Đại Hành , Phường Hai Bà Trưng , Hà Nội Đường Lê Đại Hành, Phường Lê Đại Hành, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 20.0,
+        "sqm": 48,
+        "title": "HIẾM MẶT PHỐ LÊ ĐẠI HÀNH 48m2 x 5 Tầng Mt4m 20 tỷ VỈ HÈ RỘNG, NHÀ ĐẸP, KINH DOANH TỐT",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-mat-pho-le-dai-hanh-48m2-x-5-tang-mt4m-20-ty-vi-he-rong-nha-dep-kinh-doanh-tot-17957832.html"
+    },
+    {
+        "prop_id": 5305,
+        "address": "Đường Bát Khối , Phường Long Biên , Hà Nội Đường Bát Khối, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 6.0,
+        "sqm": 35,
+        "title": "BÁN NHÀ PHỐ Thạch Bàn Long Biên 6 tỷ 35m,5 tầng,Ô tô, gần Cầu Vĩnh Tuy",
+        "property_type": "Shophouse",
+        "source_url": "https://alonhadat.com.vn/ban-nha-pho-thach-ban-long-bien-nhinh-4-ty-35m-5-tang-o-to-gan-cau-vinh-tuy-16451674.html"
+    },
+    {
+        "prop_id": 5306,
+        "address": "Đường Bát Khối , Phường Long Biên , Hà Nội Đường Bát Khối, Phường Cự Khối, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 6.0,
+        "sqm": 36,
+        "title": "BÁN NHÀ BÁT KHỐI LONG BIÊN 6 TỶ 36m 5 TẦNG Ô TÔ KINH DOANH GẦN AEON",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-bat-khoi-long-bien-6-ty-36m-5-tang-o-to-kinh-doanh-gan-aeon-17649914.html"
+    },
+    {
+        "prop_id": 5307,
+        "address": "Đường Nguyễn Văn Linh , Phường Long Biên , Hà Nội Đường Nguyễn Văn Linh, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.0,
+        "sqm": 48,
+        "title": "BÁN NHÀ LÔ GÓC THẠCH BÀN LONG BIÊN 11 TỶ 6 TẦNG 48m MT 5 m Ô TÔ KINH DOANH GẦN CHỢ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-lo-goc-thach-ban-long-bien-11-ty-6-tang-48m-mt-5-m-o-to-kinh-doanh-gan-cho-17267356.html"
+    },
+    {
+        "prop_id": 5308,
+        "address": "Đường Thạch Bàn , Phường Long Biên , Hà Nội Đường Thạch Bàn, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 6.0,
+        "sqm": 34,
+        "title": "Bán nhà gần cấp 3 Thạch Bàn, Long Biên 6 tỷ, ô tô vào, dòng tiền 16 Triệu /1T",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-gan-cap-3-thach-ban-long-bien-nhinh-5-ty-o-to-vao-dong-tien-16-trieu-1t-15284403.html"
+    },
+    {
+        "prop_id": 5309,
+        "address": "Phố Bồ Đề , Phường Bồ Đề , Hà Nội Phố Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 16.7,
+        "sqm": 90,
+        "title": "Bán đất tặng nhà Hồng Tiến - Oto thông bàn cờ - DT 90m2 mt 7m 16.x tỷ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-dat-tang-nha-hong-tien-oto-thong-ban-co-dt-90m2-mt-7m-16-x-ty-18626389.html"
+    },
+    {
+        "prop_id": 5310,
+        "address": "Đường Khương Đình , Phường Khương Đình , Hà Nội Đường Khương Đình, Phường Khương Đình, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 13.8,
+        "sqm": 50,
+        "title": "6 tầng thang máy ngõ 162 Khương Đình gần oto ngõ rộng full nội thất 5 sao 50m2 gấp 13.8 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/6-tang-thang-may-ngo-162-khuong-dinh-gan-oto-ngo-rong-full-noi-that-5-sao-50m2-gap-13-8-ty-18433326.html"
+    },
+    {
+        "prop_id": 5311,
+        "address": "Đường Khương Trung , Phường Khương Đình , Hà Nội Đường Khương Trung, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 7.95,
+        "sqm": 32,
+        "title": "Nhà đẹp ngõ 211 Khương Trung oto tránh 50m, ngõ thoáng 32m2 full nội thất. Giá 7.95 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-ngo-211-khuong-trung-oto-tranh-50m-ngo-thoang-32m2-full-noi-that-gia-7-95-ty-18333590.html"
+    },
+    {
+        "prop_id": 5312,
+        "address": "Phố Chùa Bộc , Phường Kim Liên , Hà Nội Phố Chùa Bộc, Phường Khương Thượng, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 18.8,
+        "sqm": 58,
+        "title": "6 tầng thang máy ngõ thông oto gần Chùa Bộc, full nội thất 58m2 x mtiền 5m. Giá 18.8 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/6-tang-thang-may-ngo-thong-oto-gan-chua-boc-full-noi-that-58m2-x-mtien-5m-gia-19-3-ty-17798444.html"
+    },
+    {
+        "prop_id": 5313,
+        "address": "Đường Nguyễn Hoàng , Phường Từ Liêm , Hà Nội Đường Nguyễn Hoàng, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 12.7,
+        "sqm": 40,
+        "title": "Quá hiếm 12.7 tỷ Sở hữu nhà đẹp phân lô vip Nguyễn Hoàng, 1 nhà oto tránh x 40m2 x 6 sàn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/qua-hiem-12-9-ty-so-huu-nha-dep-phan-lo-vip-nguyen-hoang-1-nha-oto-tranh-x-40m2-x-6-san-18104956.html"
+    },
+    {
+        "prop_id": 5314,
+        "address": "Phố Phạm Ngọc Thạch , Phường Kim Liên , Hà Nội Phố Phạm Ngọc Thạch, Phường Phương Liên, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 13.9,
+        "sqm": 45,
+        "title": "6 tầng Phạm Ngọc Thạch oto đỗ 10m vị trí rất đẹp nhà chất KTS làm 45m2. Giá 13.9 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/6-tang-pham-ngoc-thach-oto-do-10m-vi-tri-rat-dep-nha-chat-kts-lam-45m2-gia-15-6-ty-18605227.html"
+    },
+    {
+        "prop_id": 5315,
+        "address": "Đường Vĩnh Ninh , Xã Đại Thanh , Hà Nội Đường Vĩnh Ninh, Xã Đại Thanh, Huyện Thanh Trì, Hà Nội (cũ)",
+        "price_bil_vnd": 10.68,
+        "sqm": 66,
+        "title": "Siêu phẩm nhà đẹp mới 5 tầng thang máy oto Vĩnh Ninh, 66m2 sổ ngủ khép kín. Giá 10.68 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-nha-dep-moi-5-tang-thang-may-oto-vinh-ninh-66m2-so-ngu-khep-kin-gia-10-68-ty-18389935.html"
+    },
+    {
+        "prop_id": 5316,
+        "address": "Đường Hoàng Quốc Việt , Phường Nghĩa Đô , Hà Nội Đường Hoàng Quốc Việt, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 26.5,
+        "sqm": 68,
+        "title": "Phân lô oto vào gần Phố Hoàng Quốc Việt, dân trí 68m2 sổ x mtiền 6m dân xây Giá 26.5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/phan-lo-oto-vao-gan-pho-hoang-quoc-viet-dan-tri-68m2-so-x-mtien-6m-dan-xay-gia-26-5-ty-18606833.html"
+    },
+    {
+        "prop_id": 5317,
+        "address": "Đường Phạm Văn Đồng , Phường Nghĩa Đô , Hà Nội Đường Phạm Văn Đồng, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 76.5,
+        "sqm": 170,
+        "title": "Bán Lô góc biệt thự TT4 Thành Phố Giao Lưu 170m2 x 4 tầng, nội thất đẹp",
+        "property_type": "Villa",
+        "source_url": "https://alonhadat.com.vn/ban-lo-goc-biet-thu-tt4-thanh-pho-giao-luu-170m2-x-4-tang-noi-that-dep-18225680.html"
+    },
+    {
+        "prop_id": 5318,
+        "address": "Đường Hoa Lâm , Phường Việt Hưng , Hà Nội Đường Hoa Lâm, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 11.8,
+        "sqm": 45,
+        "title": "BÁN NHÀ ĐẸP VIỆT HƯNG - 45M X 6 TẦNG, THANG MÁY - FULL NỘI THẤT - GIÁ GẦN 12 TỈ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-dep-viet-hung-45m-x-6-tang-thang-may-full-noi-that-gia-gan-12-ti-18612824.html"
+    },
+    {
+        "prop_id": 5319,
+        "address": "Đường Hoa Lâm , Phường Việt Hưng , Hà Nội Đường Hoa Lâm, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 9.7,
+        "sqm": 36,
+        "title": "BÁN NHÀ HOA LÂM, VIỆT HƯNG - NHÀ MỚI, FULL NỘI THẤT - LÔ GÓC - Ô TÔ ĐỖ NGAY GẦN CỬA",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-hoa-lam-viet-hung-nha-moi-full-noi-that-lo-goc-o-to-do-ngay-gan-cua-18621440.html"
+    },
+    {
+        "prop_id": 5320,
+        "address": "Đường Giang Biên , Phường Việt Hưng , Hà Nội Đường Giang Biên, Phường Giang Biên, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 13.5,
+        "sqm": 50,
+        "title": "BÁN NHÀ LONG BIÊN , LÔ GÓC- 50M X 6 TẦNG, XÂY MỚI- THANG MÁY - Ô TÔ ĐỖ CỬA - FULL NỘI THẤT",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-long-bien-lo-goc-50m-x-6-tang-xay-moi-thang-may-o-to-do-cua-full-noi-that-18593406.html"
+    },
+    {
+        "prop_id": 5321,
+        "address": "Đường Kim Quan Thượng , Phường Việt Hưng , Hà Nội Đường Kim Quan Thượng, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 18.0,
+        "sqm": 55,
+        "title": "SIÊU PHẨM VIỆT HƯNG - DÂN TỰ THIẾT KẾ VÀ XÂY - KHẲNG ĐỊNH ĐẲNG CẤP - VỪA Ở VỪA KINH DOANH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-viet-hung-dan-tu-thiet-ke-va-xay-khang-dinh-dang-cap-vua-o-vua-kinh-doanh-18530738.html"
+    },
+    {
+        "prop_id": 5322,
+        "address": "Đường Ngọc Thụy , Phường Bồ Đề , Hà Nội Đường Ngọc Thụy, Phường Ngọc Thụy, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 9.9,
+        "sqm": 65,
+        "title": "SIÊU PHẨM DÂN XÂY TRUNG TÂM NGỌC THUỴ KIÊN CỐ HIẾM",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-dan-xay-trung-tam-ngoc-thuy-kien-co-hiem-18625088.html"
+    },
+    {
+        "prop_id": 5323,
+        "address": "Đường Thượng Thanh , Phường Việt Hưng , Hà Nội Đường Thượng Thanh, Phường Thượng Thanh, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.8,
+        "sqm": 39,
+        "title": "Siêu Phẩm Thượng Thanh Ô Tô 6Tầng Thang Máy Giá Chỉ 10ti8 CTL",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-thuong-thanh-o-to-6tang-thang-may-gia-chi-11ti200-ctl-18051822.html"
+    },
+    {
+        "prop_id": 5324,
+        "address": "Đường Việt Hưng , Phường Việt Hưng , Hà Nội Đường Việt Hưng, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 7.6,
+        "sqm": 76,
+        "title": "BÁN THỬA ĐẤT 75,8M2 GIÁ CỰC RẺ VIỆT HƯNG - SÁT VINHOMES RIVERSIDE LONG BIÊN HƠN 7 TỶ",
+        "property_type": "Land",
+        "source_url": "https://alonhadat.com.vn/ban-thua-dat-75-8m2-gia-cuc-re-viet-hung-sat-vinhomes-riverside-long-bien-hon-7-ty-18627581.html"
+    },
+    {
+        "prop_id": 5325,
+        "address": "Đường Đức Giang , Phường Việt Hưng , Hà Nội Đường Đức Giang, Phường Đức Giang, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 7.2,
+        "sqm": 46,
+        "title": "BÁN NHÀ ĐỨC GIANG LONG BIÊN - ĐT 46,4m2 GIÁ 7X. Tỷ.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-duc-giang-long-bien-dt-46-4m2-gia-hon-6-ty--17534471.html"
+    },
+    {
+        "prop_id": 5326,
+        "address": "Đường Đức Giang , Phường Việt Hưng , Hà Nội Đường Đức Giang, Phường Việt Hưng, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 8.5,
+        "sqm": 45,
+        "title": "💎 BÁN Nhà Đức Giang, Long Biên – 45m² – lô góc – gần ô tô tránh – hơn 8 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-ban-nha-duc-giang-long-bien-45m-lo-goc-gan-o-to-tranh-hon-8-ty-18590256.html"
+    },
+    {
+        "prop_id": 5327,
+        "address": "Đường Đình Thôn , Phường Từ Liêm , Hà Nội Đường Đình Thôn, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 14.5,
+        "sqm": 42,
+        "title": "Nhà đẹp Đình Thôn 42m²x5T, full NT, KD – ô tô, chỉ 14.5 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-dinh-thon-42m-5-tang-full-nt-vi-tri-kd-sam-uat-o-to-tranh-chi-14-5-ty-17268281.html"
+    },
+    {
+        "prop_id": 5328,
+        "address": "Phố Lò Đúc , Phường Hai Bà Trưng , Hà Nội Phố Lò Đúc, Phường Phạm Đình Hổ, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 2.8,
+        "sqm": 32,
+        "title": "Giảm 2.8 tỷ nhà Lò Đúc, 32m view mặt phố, sổ đỏ xịn",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/chi-3-6-ty-nha-lo-duc-32m-ban-cong-mat-pho-so-rieng-17900463.html"
+    },
+    {
+        "prop_id": 5329,
+        "address": "Phố Ngọc Khánh , Phường Giảng Võ , Hà Nội Phố Ngọc Khánh, Phường Ngọc Khánh, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 3.6,
+        "sqm": 14,
+        "title": "☘️3.6 tỷ - căn góc 5 tầng, 3 ngủ khu 84 Ngọc Khánh, 3 Đình gần Vinhomes Giảng Võ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-chua-den-4-ty-ban-nhanh-can-goc-5-tang-3-ngu-khu-84-ngoc-khanh-3-dinh-gan-vinhomes-18558017.html"
+    },
+    {
+        "prop_id": 5330,
+        "address": "Đường Nguyễn Khánh Toàn , Phường Cầu Giấy , Hà Nội Đường Nguyễn Khánh Toàn, Phường Cầu Giấy, Quận Cầu Giấy, Hà Nội (cũ)",
+        "price_bil_vnd": 12.1,
+        "sqm": 40,
+        "title": "Bán nhà Nguyễn Khánh Toàn, Cầu Giấy, Ngõ thông, kinh doanh, ô tô, dân xây, 40m,nhỉnh 12 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-nguyen-khanh-toan-cau-giay-ngo-thong-kinh-doanh-o-to-dan-xay-40m-nhinh-12-ty-18626210.html"
+    },
+    {
+        "prop_id": 5331,
+        "address": "Đường Kim Mã , Phường Ngọc Hà , Hà Nội Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 3.55,
+        "sqm": 12,
+        "title": "Nhỉnh 3 tỷ☘️ngõ 371 Kim Mã gần Đài THVN, căn góc 5 tầng, 3 ngủ, Bán Gấp.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-ngo-317-kim-ma-gan-dai-thvn-can-goc-5-tang-3-ngu-an-sinh-cuc-tot--18537560.html"
+    },
+    {
+        "prop_id": 5332,
+        "address": "Đường Phú Xá , Phường Phú Thượng , Hà Nội Đường Phú Xá, Phường Phú Thượng, Quận Tây Hồ, Hà Nội (cũ)",
+        "price_bil_vnd": 9.0,
+        "sqm": 130,
+        "title": "CHUNG CƯ PACKEXIM LÔ GÓC, VIEW SÔNG, CẦU NHẬT TÂN, HÀNG XÓM CIPUTRA, NHIỀU TIỆN ÍCH 💥 D",
+        "property_type": "Apartment",
+        "source_url": "https://alonhadat.com.vn/chung-cu-packexim-lo-goc-view-song-cau-nhat-tan-hang-xom-ciputra-nhieu-tien-ich-d-18619778.html"
+    },
+    {
+        "prop_id": 5333,
+        "address": "Đường Nguyễn Duy Trinh , Phường Hoàng Liệt , Hà Nội Đường Nguyễn Duy Trinh, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội (cũ)",
+        "price_bil_vnd": 67.5,
+        "sqm": 260,
+        "title": "BÁN BT KHU BT3, BÁN ĐẢO LINH ĐÀM, 260M2, 5 TẦNG, HẠ 30TỶ, LÔ GÓC, VIE HỒ, ĐƯỜNG ĐÔI.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-bt-khu-bt3-ban-dao-linh-dam-260m2-5-tang-ha-30ty-lo-goc-vie-ho-duong-doi--18604274.html"
+    },
+    {
+        "prop_id": 5334,
+        "address": "Phố Hoàng Văn Thái , Phường Khương Đình , Hà Nội Phố Hoàng Văn Thái, Phường Khương Trung, Quận Thanh Xuân, Hà Nội (cũ)",
+        "price_bil_vnd": 17.9,
+        "sqm": 50,
+        "title": "Phố VIP Hoàng Văn Thái, Phân lô Bộ Công an, 6 tầng thang máy, ô tô vào nhà",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/pho-vip-hoang-van-thai-phan-lo-bo-cong-an-6-tang-thang-may-o-to-vao-nha-18620422.html"
+    },
+    {
+        "prop_id": 5335,
+        "address": "Đường Liên Hà , Xã Thư Lâm , Hà Nội Đường Liên Hà, Xã Thư Lâm, Huyện Đông Anh, Hà Nội (cũ)",
+        "price_bil_vnd": 2.7,
+        "sqm": 51,
+        "title": "Nhỉnh 2 tỷ ngõ nông 20m ra ô tô tránh -Thư Lâm Đông Anh",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nhinh-2-ty-ngo-nong-20m-ra-o-to-tranh-thu-lam-dong-anh-18627069.html"
+    },
+    {
+        "prop_id": 5336,
+        "address": "Phố Ngọc Trì , Phường Long Biên , Hà Nội Phố Ngọc Trì, Phường Thạch Bàn, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 10.5,
+        "sqm": 72,
+        "title": "Bán nhà đường Ngọc Trì 72m 2 thoáng ô tôi nhỉnh 10 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-nha-duong-ngoc-tri-72m-2-thoang-o-toi-nhinh-10-ty-18546201.html"
+    },
+    {
+        "prop_id": 5337,
+        "address": "Phố Tạ Quang Bửu , Phường Hai Bà Trưng , Hà Nội Phố Tạ Quang Bửu, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 10.88,
+        "sqm": 52,
+        "title": "10.88 tỷ - 52m² - 5 tầng Tạ Quang Bửu - Hai Bà Trưng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/10-88-ty-52m-5-tang-ta-quang-buu-hai-ba-trung-18509178.html"
+    },
+    {
+        "prop_id": 5338,
+        "address": "Phố Tạ Quang Bửu , Phường Hai Bà Trưng , Hà Nội Phố Tạ Quang Bửu, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 12.6,
+        "sqm": 63,
+        "title": "12.6 tỷ – 63m² - 5 tầng – Tạ Quang Bửu – Hai Bà Trưng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/12-6-ty-63m-5-tang-ta-quang-buu-hai-ba-trung-18554695.html"
+    },
+    {
+        "prop_id": 5339,
+        "address": "Phố Tạ Quang Bửu , Phường Hai Bà Trưng , Hà Nội Phố Tạ Quang Bửu, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 11.2,
+        "sqm": 58,
+        "title": "NHÀ ĐẸP GIÁ RẺ – 11.2 TỶ – 58M² – 5 TẦNG – TẠ QUANG BỬU – HAI BÀ TRƯNG",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dep-gia-re-11-2-ty-58m-5-tang-ta-quang-buu-hai-ba-trung-18567289.html"
+    },
+    {
+        "prop_id": 5340,
+        "address": "Đường Văn Tiến Dũng , Phường Phú Diễn , Hà Nội Đường Văn Tiến Dũng, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội (cũ)",
+        "price_bil_vnd": 17.8,
+        "sqm": 55,
+        "title": "🚨NHÀ BÁN VĂN TIẾN DŨNG – BẮC TỪ LIÊM | PHÂN LÔ Ô TÔ TRÁNH – 7 TẦNG THANG MÁY, CHỈ 17.8 TỶ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/-nha-ban-van-tien-dung-bac-tu-liem-phan-lo-o-to-tranh-7-tang-thang-may-chi-17-8-ty-18625045.html"
+    },
+    {
+        "prop_id": 5341,
+        "address": "Đường Yên Lộ , Phường Yên Nghĩa , Hà Nội Đường Yên Lộ, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội (cũ)",
+        "price_bil_vnd": 5.8,
+        "sqm": 38,
+        "title": "Yên Nghĩa, Hà Đông_Ô Tô Tránh 20m_ Đẹp Ở Ngay_ Thoáng Trước Sau_38.2m x 5 tầng. Giá 5.8 tỷ",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/yen-nghia-ha-dong-o-to-tranh-20m-dep-o-ngay-thoang-truoc-sau-38-2m-x-5-tang-gia-5-9-ty-18610461.html"
+    },
+    {
+        "prop_id": 5342,
+        "address": ", Xã Quang Minh , Hà Nội , Xã Quang Minh, Huyện Mê Linh, Hà Nội (cũ)",
+        "price_bil_vnd": 3.6,
+        "sqm": 57,
+        "title": "KHÔNG CÒN NĂNG LỰC TRẢ NỢ – CHỦ BÁN GẤP CƠ HỘI SỞ HỮU LÔ 57M2 Ô TÔ TRÁNH QUANG MINH",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/khong-con-nang-luc-tra-no-chu-ban-gap-co-hoi-so-huu-lo-57m2-o-to-tranh-quang-minh-18617680.html"
+    },
+    {
+        "prop_id": 5343,
+        "address": "Ngõ Gốc Đề , Phường Tương Mai , Hà Nội Ngõ Gốc Đề, Phường Tương Mai, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 14.5,
+        "sqm": 66,
+        "title": "Nhà dân xây phố Gốc Đề, diện tích rộng 65m2, gần phố, ngõ rộng thoáng, có ô chờ thang máy",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dan-xay-pho-goc-de-dien-tich-rong-65m2-gan-pho-ngo-rong-thoang-co-o-cho-thang-may-18624756.html"
+    },
+    {
+        "prop_id": 5344,
+        "address": "Phố Đại La , Phường Bạch Mai , Hà Nội Phố Đại La, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 30.9,
+        "sqm": 42,
+        "title": "Siêu phẩm mặt phố kinh doanh sầm uất, vỉa hề rộng thênh thang, full nội thất sang xịn .",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-mat-pho-kinh-doanh-sam-uat-via-he-rong-thenh-thang-full-noi-that-sang-xin--18624468.html"
+    },
+    {
+        "prop_id": 5345,
+        "address": "Đường Đê La Thành , Phường Giảng Võ , Hà Nội Đường Đê La Thành, Phường Giảng Võ, Quận Ba Đình, Hà Nội (cũ)",
+        "price_bil_vnd": 16.6,
+        "sqm": 44,
+        "title": "Nhà dân xây vip Đống Đa, vị trí trung tâm, 30m ra phố, ngõ thông thoáng rộng, tiềm năng .",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nha-dan-xay-vip-dong-da-vi-tri-trung-tam-30m-ra-pho-ngo-thong-thoang-rong-tiem-nang--18624586.html"
+    },
+    {
+        "prop_id": 5346,
+        "address": "Đường Thọ Lão , Phường Hai Bà Trưng , Hà Nội Đường Thọ Lão, Phường Hai Bà Trưng, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 25.0,
+        "sqm": 50,
+        "title": "Siêu phẩm lô góc Hai Bà Trưng, gần phố, thang máy xịn, thiết kế và nội thất xịn đẳng cấp",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-lo-goc-hai-ba-trung-gan-pho-thang-may-xin-thiet-ke-va-noi-that-xin-dang-cap-18618879.html"
+    },
+    {
+        "prop_id": 5347,
+        "address": "Đường Vĩnh Tuy , Phường Vĩnh Tuy , Hà Nội Đường Vĩnh Tuy, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội (cũ)",
+        "price_bil_vnd": 17.5,
+        "sqm": 65,
+        "title": "Siêu phẩm Hai Bà Trưng, 65m2 x 5 tầng thang máy xịn, nhiều ngủ, full nội thất sang trọng",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/sieu-pham-hai-ba-trung-65m2-x-5-tang-thang-may-xin-nhieu-ngu-full-noi-that-sang-trong-18619177.html"
+    },
+    {
+        "prop_id": 5348,
+        "address": "Phố Lê Thánh Tông , Phường Cửa Nam , Hà Nội Phố Lê Thánh Tông, Phường Phan Chu Trinh, Quận Hoàn Kiếm, Hà Nội (cũ)",
+        "price_bil_vnd": 5.5,
+        "sqm": 50,
+        "title": "Hiếm Có !! TT Lê Thánh Tông, gần Nhà Hát Lớn: 50m x 2 ngủ, sạch sáng thoáng, nhỉnh 5t",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/hiem-co-tt-le-thanh-tong-gan-nha-hat-lon-50m-x-2-ngu-sach-sang-thoang-nhinh-5t-18473407.html"
+    },
+    {
+        "prop_id": 5349,
+        "address": "Phố Tôn Đức Thắng , Phường Ô Chợ Dừa , Hà Nội Phố Tôn Đức Thắng, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội (cũ)",
+        "price_bil_vnd": 3.45,
+        "sqm": 15,
+        "title": "Nhỉnh 3t, Nhà đẹp khu Tôn Đức Thắng gần ngã 5 Ô Chợ Dừa: 5 tầng, 3 ngủ vào ở ngay.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/nhinh-3t-nha-dep-khu-ton-duc-thang-gan-nga-5-o-cho-dua-5-tang-3-ngu-vao-o-ngay--18537516.html"
+    },
+    {
+        "prop_id": 5350,
+        "address": "Đường Nguyễn Sơn , Phường Bồ Đề , Hà Nội Đường Nguyễn Sơn, Phường Bồ Đề, Quận Long Biên, Hà Nội (cũ)",
+        "price_bil_vnd": 268.0,
+        "sqm": 1060,
+        "title": "Bán Toà nhà Building Mặt phố Nguyễn Sơn, 1060m2, 11 tầng, dòng tiền 8 tỷ/năm.",
+        "property_type": "House",
+        "source_url": "https://alonhadat.com.vn/ban-toa-nha-building-mat-pho-nguyen-son-1060m2-11-tang-dong-tien-8-ty-nam--18563636.html"
     }
 ]
