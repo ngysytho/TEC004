@@ -1,5 +1,6 @@
 import io
 from pathlib import Path
+import sqlite3
 
 import matplotlib
 matplotlib.use("Agg")
@@ -8,15 +9,33 @@ import pandas as pd
 
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_FILE = BASE_DIR.parent / "week6lab" / "scraped_data.json"
+DB_FILE = BASE_DIR.parent / "week10lab" / "housing_market.db"
 SEGMENT_BAR_FILE = BASE_DIR / "segment_bar.png"
 SCATTER_FILE = BASE_DIR / "sqm_price_scatter.png"
 
 
-def load_market_data(file_path):
-    df = pd.read_json(file_path)
-    df = df.set_index("prop_id")
+def load_market_data(db_path):
+    conn = sqlite3.connect(db_path)
+    df = pd.read_sql_query("SELECT * FROM listings", conn, index_col="prop_id")
+    conn.close()
+    df = df.rename(columns={"price": "price_bil_vnd"})
     return df
+
+
+def load_expensive_villas(db_path):
+    conn = sqlite3.connect(db_path)
+    df_villas = pd.read_sql_query(
+        """
+        SELECT *
+        FROM listings
+        WHERE property_type = 'Villa' AND price > 10.0
+        """,
+        conn,
+        index_col="prop_id",
+    )
+    conn.close()
+    df_villas = df_villas.rename(columns={"price": "price_bil_vnd"})
+    return df_villas
 
 
 def print_dataframe_info(df):
@@ -111,7 +130,7 @@ def save_sqm_price_scatter(df):
 
 
 def main():
-    df = load_market_data(DATA_FILE)
+    df = load_market_data(DB_FILE)
     print_dataframe_info(df)
 
     df = add_engineered_columns(df)
@@ -122,7 +141,11 @@ def main():
     premium_large_homes = build_premium_large_homes(df)
     print_segmentation_outputs(grouped_summary, premium_large_homes)
 
-    print("\nSTEP 5: Saving Plots")
+    print("\nSTEP 5: SQL-Powered Pandas")
+    df_villas = load_expensive_villas(DB_FILE)
+    print(df_villas.head())
+
+    print("\nSTEP 6: Saving Plots")
     save_segment_bar_chart(df)
     save_sqm_price_scatter(df)
     print(f"Saved: {SEGMENT_BAR_FILE.name}")

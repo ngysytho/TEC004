@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+week11lab/.env
+
+.DS_Store
