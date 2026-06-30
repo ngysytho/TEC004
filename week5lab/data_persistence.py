@@ -99,7 +99,6 @@ def import_from_json(filename):
             rehydrated_listings.append(
                 Apartment(
                     item["prop_id"],
-                    item["address"],
                     item["price_bil_vnd"],
                     item["sqm"],
                     item["floor_level"],

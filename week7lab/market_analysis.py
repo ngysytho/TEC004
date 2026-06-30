@@ -14,7 +14,7 @@ SEGMENT_BAR_FILE = BASE_DIR / "segment_bar.png"
 SCATTER_FILE = BASE_DIR / "sqm_price_scatter.png"
 
 
-def load_market_data(db_path):
+def  load_market_data(db_path):
     conn = sqlite3.connect(db_path)
     df = pd.read_sql_query("SELECT * FROM listings", conn, index_col="prop_id")
     conn.close()
@@ -57,6 +57,7 @@ def label_market_segment(price_bil_vnd):
 
 
 def add_engineered_columns(df):
+    
     df["unit_price_mil"] = (df["price_bil_vnd"] * 1000) / df["sqm"]
     df["market_segment"] = df["price_bil_vnd"].apply(label_market_segment)
     return df

@@ -1,4 +1,5 @@
 import argparse
+import platform
 import time
 import unicodedata
 from pathlib import Path
@@ -44,7 +45,19 @@ def normalize_text(text):
     return " ".join(stripped.lower().split())
 
 
-def create_driver(headless=False):
+def log_step(message):
+    print(f"[STEP] {message}")
+
+
+def demo_pause(seconds, reason=None):
+    if seconds <= 0:
+        return
+    if reason:
+        print(f"[PAUSE] {reason} ({seconds:.1f}s)")
+    time.sleep(seconds)
+
+
+def create_driver(headless=False, detach=False):
     options = ChromeOptions()
     options.add_argument("--disable-blink-features=AutomationControlled")
     options.add_argument("--disable-dev-shm-usage")
@@ -53,6 +66,7 @@ def create_driver(headless=False):
     options.add_argument("--window-size=1600,1000")
     options.add_experimental_option("excludeSwitches", ["enable-automation"])
     options.add_experimental_option("useAutomationExtension", False)
+    options.add_experimental_option("detach", detach)
 
     if headless:
         options.add_argument("--headless=new")
@@ -89,7 +103,8 @@ def wait_for_listings(wait):
 
 def clear_and_type_search(location_input, district_name):
     location_input.click()
-    location_input.send_keys(Keys.COMMAND, "a")
+    select_all_key = Keys.COMMAND if platform.system() == "Darwin" else Keys.CONTROL
+    location_input.send_keys(select_all_key, "a")
     location_input.send_keys(Keys.DELETE)
     location_input.send_keys(district_name)
 
@@ -112,24 +127,29 @@ def select_matching_district(driver, district_name):
     raise ValueError(f"Could not find district option matching: {district_name}")
 
 
-def search_district(driver, wait, district_name):
+def search_district(driver, wait, district_name, demo_delay=0):
     close_popup_if_present(driver)
 
     location_input = wait.until(
         EC.visibility_of_element_located((By.CSS_SELECTOR, SEARCH_INPUT_SELECTOR))
     )
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", location_input)
+    log_step(f"Typing district: {district_name}")
     clear_and_type_search(location_input, district_name)
+    demo_pause(demo_delay, "Watch the district search field")
 
     selected_option = select_matching_district(driver, district_name)
+    demo_pause(demo_delay, "Watch the district dropdown selection")
 
     search_button = wait.until(
         EC.element_to_be_clickable((By.CSS_SELECTOR, SEARCH_BUTTON_SELECTOR))
     )
+    log_step(f"Clicking search for: {selected_option}")
     driver.execute_script("arguments[0].click();", search_button)
 
     wait_for_listings(wait)
     print(f"Search results loaded for: {selected_option}")
+    demo_pause(demo_delay, "Watch the search results load")
     return selected_option
 
 
@@ -148,20 +168,26 @@ def scroll_results(driver, scroll_rounds=5, pause_seconds=1.5):
     return counts
 
 
-def run_single_district_demo(driver, wait, district_name):
+def run_single_district_demo(driver, wait, district_name, demo_delay=0):
+    log_step("Opening the real estate website")
     driver.get(REAL_ESTATE_URL)
-    search_district(driver, wait, district_name)
+    demo_pause(demo_delay, "Watch Chrome open the website")
+
+    search_district(driver, wait, district_name, demo_delay=demo_delay)
     save_screenshot(driver, "deliverable_9_1_tay_ho_results.png")
 
-    scroll_results(driver)
+    log_step("Scrolling through the results")
+    scroll_results(driver, pause_seconds=max(1.0, demo_delay or 1.5))
     save_screenshot(driver, "deliverable_9_3_scroll_results.png")
 
 
-def run_multi_district_demo(driver, wait, districts):
+def run_multi_district_demo(driver, wait, districts, demo_delay=0):
+    log_step("Reloading the website for the multi-district loop")
     driver.get(REAL_ESTATE_URL)
+    demo_pause(demo_delay, "Watch the page reload before the loop")
 
     for district_name in districts:
-        selected_option = search_district(driver, wait, district_name)
+        selected_option = search_district(driver, wait, district_name, demo_delay=demo_delay)
         listing_count = count_listings(driver)
         print(f"{selected_option}: {listing_count} listings found")
 
@@ -188,17 +214,41 @@ def parse_args():
         default=20,
         help="Explicit wait timeout in seconds.",
     )
+    parser.add_argument(
+        "--demo-delay",
+        type=float,
+        default=1.5,
+        help="Pause between visible browser steps so you can watch Chrome work.",
+    )
+    parser.add_argument(
+        "--keep-open",
+        action="store_true",
+        help="Keep Chrome open after the script finishes until you press Enter.",
+    )
     return parser.parse_args()
 
 
 def main():
     args = parse_args()
-    driver = create_driver(headless=args.headless)
+    effective_demo_delay = 0 if args.headless else args.demo_delay
+    driver = create_driver(headless=args.headless, detach=args.keep_open)
     wait = WebDriverWait(driver, args.wait_seconds)
 
     try:
-        run_single_district_demo(driver, wait, args.single_district)
-        run_multi_district_demo(driver, wait, DISTRICTS)
+        run_single_district_demo(
+            driver,
+            wait,
+            args.single_district,
+            demo_delay=effective_demo_delay,
+        )
+        run_multi_district_demo(
+            driver,
+            wait,
+            DISTRICTS,
+            demo_delay=effective_demo_delay,
+        )
+        if args.keep_open and not args.headless:
+            input("Chrome is still open. Press Enter to close it...")
     finally:
         driver.quit()
 
