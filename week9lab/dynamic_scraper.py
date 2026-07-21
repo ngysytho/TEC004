@@ -57,7 +57,7 @@ def demo_pause(seconds, reason=None):
     time.sleep(seconds)
 
 
-def create_driver(headless=False, detach=False):
+def create_driver(headless=False, detach=True):
     options = ChromeOptions()
     options.add_argument("--disable-blink-features=AutomationControlled")
     options.add_argument("--disable-dev-shm-usage")
