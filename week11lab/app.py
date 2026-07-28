@@ -17,6 +17,7 @@ def load_dashboard_data():
 
 
 def build_filtered_dataframe(df):
+    
     property_types = ["All"] + sorted(df["property_type"].dropna().unique().tolist())
     selected_property_type = st.sidebar.selectbox(
         "Filter by property type",
@@ -69,3 +70,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+#python3 -m streamlit run app.py
